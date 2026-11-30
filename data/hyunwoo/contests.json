@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-26T09:21+09:00",
+ "as_of": "2026-11-30T09:24+09:00",
  "items": [
   {
    "id": "smartcity-ai",
@@ -130,22 +130,6 @@
    "new_today": false
   },
   {
-   "id": "sto-prompthon",
-   "title": "서울관광 프롬프톤",
-   "url": "https://prompt2026.sto.or.kr/",
-   "host": "서울관광재단",
-   "category": "IT·해커톤",
-   "deadline": "2026-11-29",
-   "prize": "최우수 500만원",
-   "eligibility": "현업 개발자도 참가 가능",
-   "region_limit": "본선 서울",
-   "grade": "A",
-   "reason": "본선이 12/11~12 서울 24시간 해커톤이라 일정 확보 필요",
-   "source": "공식 사이트",
-   "first_seen": "2026-11-18",
-   "new_today": false
-  },
-  {
    "id": "dg-localai",
    "title": "대구 로컬AI그라운드",
    "url": "https://www.dgucenter.or.kr/bbs/board.php?bo_table=notice&wr_id=744",
@@ -158,22 +142,6 @@
    "grade": "A",
    "reason": "지역 제한은 없지만 2~5인 팀을 꾸려야 함",
    "source": "공식 공지",
-   "first_seen": "2026-11-18",
-   "new_today": false
-  },
-  {
-   "id": "nongmin-sinchun",
-   "title": "농민신문 신춘문예",
-   "url": "https://www.nongmin.com/article/20261102500603",
-   "host": "농민신문",
-   "category": "글쓰기·수기",
-   "deadline": "2026-11-27",
-   "prize": "단편소설 700만원",
-   "eligibility": "누구나",
-   "region_limit": "없음",
-   "grade": "A",
-   "reason": "원고 2부를 우편(소인 기준)으로 보내야 함",
-   "source": "농민신문",
    "first_seen": "2026-11-18",
    "new_today": false
   },
@@ -222,22 +190,6 @@
    "grade": "A",
    "reason": "장편 원고가 있어야 해서 준비가 많음(소인 기준)",
    "source": "현대경제신문",
-   "first_seen": "2026-11-18",
-   "new_today": false
-  },
-  {
-   "id": "workingvoice-essay",
-   "title": "비정규노동 수기공모전",
-   "url": "https://workingvoice.net/posts/rDtR5Y1",
-   "host": "",
-   "category": "글쓰기·수기",
-   "deadline": "2026-11-27",
-   "prize": "대상 200만원",
-   "eligibility": "누구나",
-   "region_limit": "없음",
-   "grade": "A",
-   "reason": "수기 한 편이지만 경험 기반 글이 필요",
-   "source": "공식 공지",
    "first_seen": "2026-11-18",
    "new_today": false
   },
@@ -353,7 +305,7 @@
    "first_seen": "2026-11-19",
    "new_today": false,
    "recommended": true,
-   "recommend_reason": "에이전트 웹 백엔드 성격이라 Spring 포트폴리오로 딱"
+   "recommend_reason": "에이전트 웹 백엔드 성격이라 Spring 포트폴리오로 좋음, 1/11까지"
   },
   {
    "id": "reddit-daily-game-2026",
@@ -484,22 +436,6 @@
    "new_today": false
   },
   {
-   "id": "yonhap-hanam-trailrun-2026",
-   "title": "2026 연합뉴스 하남 국제 트레일런 페스티벌",
-   "url": "https://www.yna.co.kr/view/AKR20261007119400007",
-   "host": "연합뉴스 · 하남시 · 한국체대",
-   "category": "운동",
-   "deadline": "2026-11-26",
-   "prize": "코스별 남녀 1위 상금 28km 200만 원, 15km 100만 원, 10km 30만 원, 5km 20만 원 + 완주 메달, 추첨 경품(1등 기아 PV5 캠핑카)",
-   "eligibility": "공고 미기재(일반 참가 접수, 선착순 총 5,000명). 참가비 5km 3만 원, 10km 5만 원, 15km 8만 원, 28km 10만 원",
-   "region_limit": "없음 (대회는 12/12~13 경기 하남 미사경정공원·검단산·남한산성 일대)",
-   "grade": "A",
-   "reason": "선착순이라 빨리 마감될 수 있어. 주최 공고는 11/27까지인데 런레이더엔 11/26이라 보수적으로 잡았어",
-   "source": "연합뉴스(주최사) 공고 기사 + 런레이더 확인. 공식 홈페이지 yhitf.co.kr은 접속 차단(403)으로 직접 확인 못 함",
-   "first_seen": "2026-11-19",
-   "new_today": false
-  },
-  {
    "id": "sjcu-ai-bulssi-2026",
    "title": "세종사이버대 전 국민 AI 공모전 'AI 불씨'",
    "url": "https://www.sjcu.ac.kr/aispark/main/index.asp",
@@ -515,7 +451,7 @@
    "first_seen": "2026-11-23",
    "new_today": false,
    "recommended": true,
-   "recommend_reason": "만든 AI 웹앱·자동화를 3분 영상으로 소개, 마감 12/20"
+   "recommend_reason": "만든 AI 웹앱·자동화를 3분 영상으로 소개하면 끝, 마감 12/20"
   },
   {
    "id": "relate-neo4j-2026",
@@ -646,22 +582,6 @@
    "new_today": false
   },
   {
-   "id": "seoul-intro-shortform-2026",
-   "title": "2026 내가 소개하는 서울 숏폼 공모전",
-   "url": "https://mediahub.seoul.go.kr/gongmo/2000791",
-   "host": "서울특별시",
-   "category": "디자인·영상",
-   "deadline": "2026-11-27",
-   "prize": "대상 300만원, 최우수 150만원 등 11명",
-   "eligibility": "국내 거주 내외국인 누구나",
-   "region_limit": "없음",
-   "grade": "A",
-   "reason": "60초 숏폼, AI 활용 가능하지만 마감 4일",
-   "source": "씽유·서울시",
-   "first_seen": "2026-11-23",
-   "new_today": false
-  },
-  {
    "id": "amt-ai-music-2026",
    "title": "제3회 AMT AI 작곡대회 – KILLING DANCE 챌린지",
    "url": "https://www.aimusictown.com/",
@@ -673,22 +593,6 @@
    "region_limit": "없음",
    "grade": "B",
    "reason": "AI로 댄스곡 하나 올리면 끝이라 쉽지만 상금 작음",
-   "source": "씽유",
-   "first_seen": "2026-11-23",
-   "new_today": false
-  },
-  {
-   "id": "daum-ai-shortdrama-2026",
-   "title": "다음 제1회 AI 숏드라마 시나리오 공모전",
-   "url": "https://thinkyou.co.kr/contest/67984/",
-   "host": "다음",
-   "category": "글쓰기·수기",
-   "deadline": "2026-11-26",
-   "prize": "최대 20편, 편당 100만원",
-   "eligibility": "만 19세 이상 국내 거주 개인(팀 불가)",
-   "region_limit": "없음(국내 거주)",
-   "grade": "B",
-   "reason": "15부작 시나리오가 필요하고 마감 3일, 써둔 원고 있으면만",
    "source": "씽유",
    "first_seen": "2026-11-23",
    "new_today": false
@@ -723,9 +627,9 @@
    "reason": "아이디어 1건 온라인 제출, AX 방안 부문이라 업무 경험 살리기 좋음",
    "source": "공식 사이트",
    "first_seen": "2026-11-26",
-   "new_today": true,
+   "new_today": false,
    "recommended": true,
-   "recommend_reason": "AX 방안 아이디어 한 건이면 끝, 마감 12/10"
+   "recommend_reason": "AX 아이디어 한 건이면 끝, 마감 12/10"
   },
   {
    "id": "capted-coastal-safety-2026",
@@ -741,9 +645,7 @@
    "reason": "혼자 아이디어 제출 가능, 해양 쪽 관심과 맞음",
    "source": "링커리어",
    "first_seen": "2026-11-26",
-   "new_today": true,
-   "recommended": true,
-   "recommend_reason": "해양 관심과 맞고 혼자 아이디어 제출, 마감 12/13"
+   "new_today": false
   },
   {
    "id": "forwardthon-2026",
@@ -759,9 +661,7 @@
    "reason": "신청 마감 4일, 12/12 오프라인 하루 PT",
    "source": "공식 사이트",
    "first_seen": "2026-11-26",
-   "new_today": true,
-   "recommended": true,
-   "recommend_reason": "AX·FDE 제안 PT라 지금 업무 경험 그대로 씀, 신청 11/30"
+   "new_today": false
   },
   {
    "id": "jeonse-zero-essay-2026",
@@ -777,7 +677,7 @@
    "reason": "마감 넉넉하고 상금 큼, 단 만 34세 이하만",
    "source": "링커리어",
    "first_seen": "2026-11-26",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "tongil-song-2026",
@@ -793,7 +693,7 @@
    "reason": "비전문가 부문 있음, 곡 만드는 부담 큼",
    "source": "동아 기사",
    "first_seen": "2026-11-26",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "ugps-shortform-2026",
@@ -809,7 +709,7 @@
    "reason": "30초~1분 숏폼, 마감 8일",
    "source": "링커리어",
    "first_seen": "2026-11-26",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "cmbc-ai-video-2026",
@@ -825,7 +725,7 @@
    "reason": "강원 관광·지역 주제 AI 영상",
    "source": "AI공모모아",
    "first_seen": "2026-11-26",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "missing-child-shortform-2026",
@@ -841,7 +741,7 @@
    "reason": "40~90초 세로 숏폼, 상금 작음",
    "source": "AI공모모아",
    "first_seen": "2026-11-26",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "jejueo-ai-music-2026",
@@ -857,7 +757,7 @@
    "reason": "AI 생성 음원 하나로 접수, 주최 정보는 적음",
    "source": "공식 사이트",
    "first_seen": "2026-11-26",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "polarbear-marathon-2027",
@@ -873,29 +773,241 @@
    "reason": "겨울 러닝 대회, 접수 1/17까지",
    "source": "런파인더",
    "first_seen": "2026-11-26",
+   "new_today": false
+  },
+  {
+   "id": "be-my-agent-2026",
+   "title": "2026 비 마이 에이전트(Be My Agent) 공모전",
+   "url": "https://aifactory.space/ko/competitions/9323",
+   "host": "과학기술정보통신부·NIA",
+   "category": "IT·해커톤",
+   "deadline": "2026-12-11",
+   "prize": "총 4,000만원 (최대 20팀, 팀당 200만원)",
+   "eligibility": "만 19세 이상 누구나(학생·개발자·기업 관계자), 개인 또는 팀(최대 10인)",
+   "region_limit": "없음(온라인 개발·제출, 시상식만 카카오 판교)",
+   "grade": "S",
+   "reason": "업무·생활 문제 푸는 AI 에이전트/MCP를 빌더에 배포해 제안서·시연영상 제출, 혼자 가능하고 20팀이나 시상(마감 12/11 15:00)",
+   "source": "씽유·AIFactory",
+   "first_seen": "2026-11-30",
+   "new_today": true,
+   "recommended": true,
+   "recommend_reason": "AI 에이전트·MCP를 직접 배포하는 대회라 백엔드+AI 포트폴리오로 딱, 20팀 시상"
+  },
+  {
+   "id": "kps-ai-maintenance-idea-2026",
+   "title": "한전KPS AI 활용 전력설비 정비·안전지원 서비스 아이디어 공모전",
+   "url": "https://thinkyou.co.kr/contest/68298/",
+   "host": "한전KPS",
+   "category": "지자체·기관 공모",
+   "deadline": "2026-12-06",
+   "prize": "최우수·우수·장상 각 100만원",
+   "eligibility": "대국민 개인 또는 팀",
+   "region_limit": "없음(네이버폼 접수)",
+   "grade": "A",
+   "reason": "설비 고장예측·작업자 안전 AI 아이디어라 지금 산업 자동제어 AE 경험 그대로 씀, 다만 마감 6일",
+   "source": "씽유",
+   "first_seen": "2026-11-30",
+   "new_today": true,
+   "recommended": true,
+   "recommend_reason": "설비 정비·안전 AI라 지금 산업 자동제어 현장 경험이 바로 무기"
+  },
+  {
+   "id": "kwater-ai-2026",
+   "title": "제5회 대국민 K-water AI 경진대회",
+   "url": "https://hackathon.imaginationgroup.co.kr/kwater/",
+   "host": "한국수자원공사",
+   "category": "IT·해커톤",
+   "deadline": "2026-12-06",
+   "prize": "총 500만원 (대상 300만원)",
+   "eligibility": "대한민국 국민 누구나, 개인 또는 최대 5인 팀",
+   "region_limit": "없음(온라인 리더보드)",
+   "grade": "A",
+   "reason": "현장 사진 위험요인 판단 에이전트, 신청 12/6·리더보드 제출 12/13까지라 모델링 부담 있음",
+   "source": "씽유·공식 사이트",
+   "first_seen": "2026-11-30",
+   "new_today": true
+  },
+  {
+   "id": "kotra-post-export-idea-2026",
+   "title": "KOTRA Post 수출 1조 달러 청년 아이디어 공모전",
+   "url": "https://thinkyou.co.kr/contest/68329/",
+   "host": "대한무역투자진흥공사",
+   "category": "지자체·기관 공모",
+   "deadline": "2026-12-13",
+   "prize": "대상 100만원 외 총 7팀",
+   "eligibility": "만 19~34세 청년, 개인 또는 3인 이내",
+   "region_limit": "없음(최종 PT는 12/22 코트라 본사)",
+   "grade": "A",
+   "reason": "A4 10쪽 제안서라 혼자 가능, 본선 7팀은 서울 오프라인 PT",
+   "source": "씽유",
+   "first_seen": "2026-11-30",
+   "new_today": true
+  },
+  {
+   "id": "danjong-slogan-2027",
+   "title": "2027 제60회 단종문화제 슬로건 공모전",
+   "url": "https://www.ywcf.or.kr/notices/3542",
+   "host": "영월문화관광재단",
+   "category": "기타",
+   "deadline": "2026-12-17",
+   "prize": "총 200만원 (대상 100만원)",
+   "eligibility": "단종문화제에 관심 있는 국민 누구나",
+   "region_limit": "없음",
+   "grade": "S",
+   "reason": "10자 이내 슬로건+300자 설명이면 끝, 퇴근 후 30분짜리",
+   "source": "씽유·공식 공지",
+   "first_seen": "2026-11-30",
+   "new_today": true
+  },
+  {
+   "id": "heritage-disaster-safety-2027",
+   "title": "2027 국가유산 재난안전 공모전(영상·포스터)",
+   "url": "https://www.xn--o39a5rglg9hq5qvyiili2xdbobhzaca.com",
+   "host": "국가유산청",
+   "category": "디자인·영상",
+   "deadline": "2026-12-28",
+   "prize": "총 1,000만원 (영상 최우수 200만원, 포스터 최우수 170만원)",
+   "eligibility": "대한민국 국민 누구나, 개인 또는 3인 이내 팀",
+   "region_limit": "없음",
+   "grade": "S",
+   "reason": "AI 기반 재난안전 아이디어를 포스터나 영상으로, 마감 넉넉하고 상금 비과세",
+   "source": "씽유·공식 사이트",
+   "first_seen": "2026-11-30",
+   "new_today": true
+  },
+  {
+   "id": "newtake-ai-video-2027",
+   "title": "뉴테이크 AI 영상 공모전 (NEW TAKE ON AI)",
+   "url": "https://aikive.com/event/801d4e8cf26949ddba0ed968517f1e05",
+   "host": "뉴테이크·AI-Kive",
+   "category": "디자인·영상",
+   "deadline": "2027-01-05",
+   "prize": "총 5,024만원 상당 (현금 2,200만원, 대상 현금 1,000만원)",
+   "eligibility": "만 14세 이상 개인 또는 팀",
+   "region_limit": "없음",
+   "grade": "S",
+   "reason": "15~60초 AI 숏폼 광고 부문이면 주말 하루로 가능, 접수 12/7부터",
+   "source": "씽유·AI-Kive",
+   "first_seen": "2026-11-30",
+   "new_today": true
+  },
+  {
+   "id": "storyleague-ai-trailer-2027",
+   "title": "2026–27 스토리리그 AI 영상 예고편 공모전",
+   "url": "https://storyleague.co.kr/",
+   "host": "TNJ INTERNATIONAL",
+   "category": "디자인·영상",
+   "deadline": "2027-01-30",
+   "prize": "총 400만원 (대상 200만원)",
+   "eligibility": "만 14세 이상, 국적·거주지 무관, 개인 또는 팀",
+   "region_limit": "없음",
+   "grade": "B",
+   "reason": "2분 이내 AI 예고편, 중복 출품 허용이라 다른 AI 영상 작업 재활용용",
+   "source": "씽유·공식 사이트",
+   "first_seen": "2026-11-30",
+   "new_today": true
+  },
+  {
+   "id": "naksi-culture-content-2026",
+   "title": "2026 건전한 낚시문화 콘텐츠 공모전(영상·수필)",
+   "url": "https://thinkyou.co.kr/contest/68279/",
+   "host": "해양수산부",
+   "category": "글쓰기·수기",
+   "deadline": "2026-12-14",
+   "prize": "총 2,000만원 (부문별 대상 500만원)",
+   "eligibility": "건전한 낚시문화·수산자원 보호에 관심 있는 국민",
+   "region_limit": "없음",
+   "grade": "S",
+   "reason": "수필 부문은 글 한 편이면 되고 부문당 3점만 뽑아 상금이 큼",
+   "source": "씽유",
+   "first_seen": "2026-11-30",
+   "new_today": true
+  },
+  {
+   "id": "halla-sinchun-2027",
+   "title": "2027 한라일보 신춘문예",
+   "url": "https://yesulgadeul.com/opportunities/literature/2027-ihalla-sinchun",
+   "host": "한라일보",
+   "category": "글쓰기·수기",
+   "deadline": "2026-12-11",
+   "prize": "단편소설 300만원, 시·시조 각 200만원",
+   "eligibility": "미등단 신인(일간지 신춘문예·문학상 당선 부문 제외), 미발표작",
+   "region_limit": "없음(우편·방문, 12/11 18시 도착분)",
+   "grade": "A",
+   "reason": "시 5편이면 응모 가능하지만 우편 도착 기준이라 실제 여유는 열흘 안쪽",
+   "source": "예술가들(공고 원문 전재)",
+   "first_seen": "2026-11-30",
+   "new_today": true
+  },
+  {
+   "id": "jnu-local-problem-startup-2026",
+   "title": "지역사회 문제해결 창업아이디어 경진대회",
+   "url": "https://thinkyou.co.kr/contest/68328/",
+   "host": "전남대학교 창업중심대학사업단",
+   "category": "창업·지원사업",
+   "deadline": "2026-12-07",
+   "prize": "총 3,300만원 (대상 상금 300만원+사업화·인증 1,000만원)",
+   "eligibility": "지역문제 해결 아이디어를 가진 누구나(예비창업자 개인·팀, 창업기업)",
+   "region_limit": "모집 제한 없음(12/22 발표평가, 장소 공고 확인)",
+   "grade": "A",
+   "reason": "사업계획서 이메일 제출, 10팀 본선 발표평가가 있어 연차 필요할 수 있음",
+   "source": "씽유",
+   "first_seen": "2026-11-30",
+   "new_today": true
+  },
+  {
+   "id": "daegu-namgu-ai-admin-2026",
+   "title": "대구광역시 남구 AI 행정혁신 경진대회",
+   "url": "https://linkareer.com/activity/367037",
+   "host": "대구 남구청·계명대 창업지원단",
+   "category": "창업·지원사업",
+   "deadline": "2026-12-09",
+   "prize": "3팀 선정, 팀당 3,000만원 상당 사업화 자금(2027 청년창업루키랩 연계)",
+   "eligibility": "전국 만 19~39세 청년, 개인 또는 3인 이내 팀",
+   "region_limit": "전국 모집, 발표심사 12/18 대구 계명대",
+   "grade": "B",
+   "reason": "AI 행정 아이디어 신청서만 내면 되지만 사업화 연계라 실제 창업 의향 있을 때만 의미",
+   "source": "링커리어",
+   "first_seen": "2026-11-30",
+   "new_today": true
+  },
+  {
+   "id": "bucheon-10k-2027",
+   "title": "2027 부천국제10km로드레이스",
+   "url": "https://bskrun.co.kr",
+   "host": "부천시육상연맹",
+   "category": "운동",
+   "deadline": "2027-01-06",
+   "prize": "참가 기념(10km 참가비 5만원)",
+   "eligibility": "참가 제한 없음(등록선수 등은 시상 제외)",
+   "region_limit": "없음(대회 2027-03-07 부천시청 일대)",
+   "grade": "S",
+   "reason": "10km 선착순 1만명, 1/6까지 접수라 봄 첫 목표 대회로 좋음",
+   "source": "런파인더·공식 사이트",
+   "first_seen": "2026-11-30",
    "new_today": true
   }
  ],
  "top5": [
   {
-   "id": "forwardthon-2026",
-   "why": "AX·FDE 제안 PT라 지금 업무 경험 그대로 씀, 신청 11/30"
+   "id": "be-my-agent-2026",
+   "why": "AI 에이전트 만들어 배포, 팀당 200만원·20팀, 마감 12/11"
+  },
+  {
+   "id": "kps-ai-maintenance-idea-2026",
+   "why": "AE 현장 경험 그대로 쓰는 설비 AI 아이디어, 마감 12/6"
   },
   {
    "id": "kalis-ai-idea-2026",
-   "why": "AX 방안 아이디어 한 건이면 끝, 마감 12/10"
-  },
-  {
-   "id": "capted-coastal-safety-2026",
-   "why": "해양 관심과 맞고 혼자 아이디어 제출, 마감 12/13"
-  },
-  {
-   "id": "cognizant-open-agentic-web",
-   "why": "에이전트 웹 백엔드 성격이라 Spring 포트폴리오로 딱"
+   "why": "AX 방안 아이디어 한 건, 마감 12/10"
   },
   {
    "id": "sjcu-ai-bulssi-2026",
-   "why": "만든 AI 웹앱·자동화를 3분 영상으로 소개, 마감 12/20"
+   "why": "사이드 프로젝트 3분 영상 소개, 마감 12/20"
+  },
+  {
+   "id": "cognizant-open-agentic-web",
+   "why": "에이전트 웹 백엔드 포트폴리오, 1/11까지"
   }
  ]
 }

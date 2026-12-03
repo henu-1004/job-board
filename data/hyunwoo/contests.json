@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-30T09:24+09:00",
+ "as_of": "2026-12-03T09:20+09:00",
  "items": [
   {
    "id": "smartcity-ai",
@@ -30,38 +30,6 @@
    "grade": "S",
    "reason": "포스터나 60초 숏폼(AI 가능)이라 퇴근 후 부담 적음",
    "source": "충청남도 공모전",
-   "first_seen": "2026-11-18",
-   "new_today": false
-  },
-  {
-   "id": "pipc-shortform",
-   "title": "개인정보 보호 숏폼 콘텐츠 공모전",
-   "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12625",
-   "host": "개인정보보호위원회",
-   "category": "디자인·영상",
-   "deadline": "2026-11-30",
-   "prize": "최우수 100만원 상당",
-   "eligibility": "누구나",
-   "region_limit": "없음",
-   "grade": "S",
-   "reason": "60초 숏폼 하나를 이메일로 내면 끝",
-   "source": "개인정보보호위원회",
-   "first_seen": "2026-11-18",
-   "new_today": false
-  },
-  {
-   "id": "fowi-proposal",
-   "title": "산림복지 국민제안 공모전",
-   "url": "https://fowi.or.kr/user/bbs/bbsView.do?bbsManageId=12&bbsId=9335",
-   "host": "한국산림복지진흥원",
-   "category": "지자체·기관 공모",
-   "deadline": "2026-11-30",
-   "prize": "총 300만원",
-   "eligibility": "누구나",
-   "region_limit": "없음",
-   "grade": "S",
-   "reason": "온라인 설문으로 제안만 내면 돼서 가벼움",
-   "source": "한국산림복지진흥원",
    "first_seen": "2026-11-18",
    "new_today": false
   },
@@ -98,22 +66,6 @@
    "new_today": false
   },
   {
-   "id": "ksponco-data",
-   "title": "한국체육산업개발 공공데이터 활용 경진대회",
-   "url": "https://www.ksponco.or.kr/contestParticipation/62?mid=a10201030000",
-   "host": "한국체육산업개발",
-   "category": "IT·해커톤",
-   "deadline": "2026-12-01",
-   "prize": "최우수 300만원 상당",
-   "eligibility": "누구나",
-   "region_limit": "없음",
-   "grade": "S",
-   "reason": "공공데이터로 웹·앱 만드는 거라 백엔드 경험 살리기 좋음",
-   "source": "한국체육산업개발",
-   "first_seen": "2026-11-18",
-   "new_today": false
-  },
-  {
    "id": "codegeist-2026",
    "title": "Codegeist 2026",
    "url": "https://codegeist2026.devpost.com/",
@@ -126,70 +78,6 @@
    "grade": "A",
    "reason": "Forge 앱을 새로 익혀야 하지만 상금이 크고 온라인",
    "source": "Devpost",
-   "first_seen": "2026-11-18",
-   "new_today": false
-  },
-  {
-   "id": "dg-localai",
-   "title": "대구 로컬AI그라운드",
-   "url": "https://www.dgucenter.or.kr/bbs/board.php?bo_table=notice&wr_id=744",
-   "host": "",
-   "category": "IT·해커톤",
-   "deadline": "2026-11-30",
-   "prize": "총 1,000만원 규모",
-   "eligibility": "2~5인 팀",
-   "region_limit": "없음",
-   "grade": "A",
-   "reason": "지역 제한은 없지만 2~5인 팀을 꾸려야 함",
-   "source": "공식 공지",
-   "first_seen": "2026-11-18",
-   "new_today": false
-  },
-  {
-   "id": "mk-aiad",
-   "title": "매경 AI 광고 공모전",
-   "url": "https://www.aimk.ai/",
-   "host": "매일경제",
-   "category": "디자인·영상",
-   "deadline": "2026-11-30",
-   "prize": "총 5,300만원",
-   "eligibility": "누구나",
-   "region_limit": "없음",
-   "grade": "A",
-   "reason": "AI 영상광고 제작이 필요하지만 총상금이 매우 큼",
-   "source": "공식 사이트",
-   "first_seen": "2026-11-18",
-   "new_today": false
-  },
-  {
-   "id": "nrf50-emblem",
-   "title": "한국연구재단 50주년 엠블럼 공모전",
-   "url": "https://event.dcafein.com/2026-nrf50-emblem",
-   "host": "한국연구재단",
-   "category": "디자인·영상",
-   "deadline": "2026-12-01",
-   "prize": "총 690만원",
-   "eligibility": "누구나",
-   "region_limit": "없음",
-   "grade": "A",
-   "reason": "엠블럼 디자인 작업량이 있음",
-   "source": "이벤트 페이지",
-   "first_seen": "2026-11-18",
-   "new_today": false
-  },
-  {
-   "id": "finomy-sinchun",
-   "title": "현대경제신문 신춘문예",
-   "url": "http://www.finomy.com/news/articleView.html?idxno=264548",
-   "host": "현대경제신문",
-   "category": "글쓰기·수기",
-   "deadline": "2026-11-30",
-   "prize": "장편소설 1,000만원",
-   "eligibility": "누구나",
-   "region_limit": "없음",
-   "grade": "A",
-   "reason": "장편 원고가 있어야 해서 준비가 많음(소인 기준)",
-   "source": "현대경제신문",
    "first_seen": "2026-11-18",
    "new_today": false
   },
@@ -254,22 +142,6 @@
    "grade": "S",
    "reason": "온라인이고 혼자 해도 되고 상금도 커. 마감은 12/4 14:00 PT, 한국시간 12/5 07:00",
    "source": "devpost.com 공식 페이지 직접 확인(참가 자격·마감·상금)",
-   "first_seen": "2026-11-19",
-   "new_today": false
-  },
-  {
-   "id": "firebase-buildhybridai",
-   "title": "#BuildHybridAI 2026 (Firebase AI Logic 하이브리드 추론 해커톤)",
-   "url": "https://firebasehybridaihackathon.devpost.com/",
-   "host": "Google Firebase · Devpost",
-   "category": "IT·해커톤",
-   "deadline": "2026-12-01",
-   "prize": "총 $30,000 (대상 $10,000, 2등 $7,000, 3등 $4,000, 플랫폼별 최우수 각 $3,000)",
-   "eligibility": "거주국 성년 이상 개인·팀·조직. 신규 앱 또는 대회 기간 중 크게 업데이트한 기존 앱도 가능",
-   "region_limit": "없음 (온라인, 한국 참가 가능. 이탈리아·브라질 등 일부 국가 제외)",
-   "grade": "S",
-   "reason": "기존 앱 개조해도 돼서 부담 적어. 마감 11/30 14:00 PT, 한국시간 12/1 07:00",
-   "source": "devpost.com 공식 페이지 직접 확인",
    "first_seen": "2026-11-19",
    "new_today": false
   },
@@ -384,22 +256,6 @@
    "grade": "S",
    "reason": "혼자 AI 툴로 만들면 되고 마감까지 3주 넘게 남았어",
    "source": "vivid.ing/contest 공식 페이지 직접 확인(진행 중, D-24) + 인크루트 공모전 상세",
-   "first_seen": "2026-11-19",
-   "new_today": false
-  },
-  {
-   "id": "sff-character-2026",
-   "title": "서울미래인재재단 대표 캐릭터 공모전 '서울의 미래, 새로운 얼굴'",
-   "url": "https://sffcharacter.kr/once.html",
-   "host": "서울미래인재재단",
-   "category": "디자인·영상",
-   "deadline": "2026-11-30",
-   "prize": "6명(팀) 총 440만 원",
-   "eligibility": "개인 또는 4인 이하 팀 누구나, 1인(팀) 1작품. 캐릭터 기본 디자인 + 스토리텔링(네이밍) + 활용 아이디어",
-   "region_limit": "없음 (지역·연령 제한 없음)",
-   "grade": "S",
-   "reason": "누구나 되고 혼자 가능, 마감 11일 남았어",
-   "source": "sffcharacter.kr 공식 접수 페이지 + 내 손안에 서울 공모 게시(2000792) 직접 확인",
    "first_seen": "2026-11-19",
    "new_today": false
   },
@@ -550,38 +406,6 @@
    "new_today": false
   },
   {
-   "id": "onewindow-idea-2026",
-   "title": "2026 통합데이터플랫폼(원-윈도우) 활용 아이디어 기획 공모전",
-   "url": "https://thinkyou.co.kr/contest/68218/",
-   "host": "과학기술정보통신부·NIA",
-   "category": "IT·해커톤",
-   "deadline": "2026-11-30",
-   "prize": "공모요강 확인",
-   "eligibility": "대한민국 국민 누구나, 개인 참가",
-   "region_limit": "없음",
-   "grade": "A",
-   "reason": "데이터 결합 서비스 기획이라 백엔드 감각 살리기 좋지만 마감 일주일",
-   "source": "씽유",
-   "first_seen": "2026-11-23",
-   "new_today": false
-  },
-  {
-   "id": "nitto-noic-2026",
-   "title": "제2회 Nitto Open Innovation Challenge",
-   "url": "https://blog.naver.com/nitto_official/224458090500",
-   "host": "Nitto",
-   "category": "기타",
-   "deadline": "2026-11-30",
-   "prize": "부문별 1등 300만원/200만원 외",
-   "eligibility": "누구나, 최대 3인 팀",
-   "region_limit": "없음",
-   "grade": "A",
-   "reason": "워드 양식 아이디어 제안이라 가볍지만 마감 일주일",
-   "source": "씽유·공식 블로그",
-   "first_seen": "2026-11-23",
-   "new_today": false
-  },
-  {
    "id": "amt-ai-music-2026",
    "title": "제3회 AMT AI 작곡대회 – KILLING DANCE 챌린지",
    "url": "https://www.aimusictown.com/",
@@ -594,22 +418,6 @@
    "grade": "B",
    "reason": "AI로 댄스곡 하나 올리면 끝이라 쉽지만 상금 작음",
    "source": "씽유",
-   "first_seen": "2026-11-23",
-   "new_today": false
-  },
-  {
-   "id": "powerrun-marathon-2026",
-   "title": "제3회 긍정의 힘 마라톤 (12/12 서울 신정교)",
-   "url": "https://powerrun.kr/info/",
-   "host": "한국유튜브방송협회",
-   "category": "운동",
-   "deadline": "2026-12-02",
-   "prize": "참가비 5만원 (5K·10K·하프)",
-   "eligibility": "누구나",
-   "region_limit": "없음(서울 영등포 개최)",
-   "grade": "B",
-   "reason": "연말 러닝 하나 뛰고 싶으면, 조기 마감 가능",
-   "source": "공식 사이트",
    "first_seen": "2026-11-23",
    "new_today": false
   },
@@ -627,9 +435,7 @@
    "reason": "아이디어 1건 온라인 제출, AX 방안 부문이라 업무 경험 살리기 좋음",
    "source": "공식 사이트",
    "first_seen": "2026-11-26",
-   "new_today": false,
-   "recommended": true,
-   "recommend_reason": "AX 아이디어 한 건이면 끝, 마감 12/10"
+   "new_today": false
   },
   {
    "id": "capted-coastal-safety-2026",
@@ -644,22 +450,6 @@
    "grade": "S",
    "reason": "혼자 아이디어 제출 가능, 해양 쪽 관심과 맞음",
    "source": "링커리어",
-   "first_seen": "2026-11-26",
-   "new_today": false
-  },
-  {
-   "id": "forwardthon-2026",
-   "title": "ForwardThon 2026 (FDE 해커톤)",
-   "url": "https://forwardthon.com/",
-   "host": "위시켓·AIDP",
-   "category": "IT·해커톤",
-   "deadline": "2026-11-30",
-   "prize": "상금 확정 후 안내, 기업 키맨 심사",
-   "eligibility": "대학생·직장인·일반인 누구나(100명 선발)",
-   "region_limit": "없음",
-   "grade": "A",
-   "reason": "신청 마감 4일, 12/12 오프라인 하루 PT",
-   "source": "공식 사이트",
    "first_seen": "2026-11-26",
    "new_today": false
   },
@@ -789,9 +579,9 @@
    "reason": "업무·생활 문제 푸는 AI 에이전트/MCP를 빌더에 배포해 제안서·시연영상 제출, 혼자 가능하고 20팀이나 시상(마감 12/11 15:00)",
    "source": "씽유·AIFactory",
    "first_seen": "2026-11-30",
-   "new_today": true,
+   "new_today": false,
    "recommended": true,
-   "recommend_reason": "AI 에이전트·MCP를 직접 배포하는 대회라 백엔드+AI 포트폴리오로 딱, 20팀 시상"
+   "recommend_reason": "AI 에이전트·MCP 직접 배포, 20팀 시상, 마감 12/11"
   },
   {
    "id": "kps-ai-maintenance-idea-2026",
@@ -807,9 +597,7 @@
    "reason": "설비 고장예측·작업자 안전 AI 아이디어라 지금 산업 자동제어 AE 경험 그대로 씀, 다만 마감 6일",
    "source": "씽유",
    "first_seen": "2026-11-30",
-   "new_today": true,
-   "recommended": true,
-   "recommend_reason": "설비 정비·안전 AI라 지금 산업 자동제어 현장 경험이 바로 무기"
+   "new_today": false
   },
   {
    "id": "kwater-ai-2026",
@@ -825,7 +613,7 @@
    "reason": "현장 사진 위험요인 판단 에이전트, 신청 12/6·리더보드 제출 12/13까지라 모델링 부담 있음",
    "source": "씽유·공식 사이트",
    "first_seen": "2026-11-30",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "kotra-post-export-idea-2026",
@@ -841,7 +629,7 @@
    "reason": "A4 10쪽 제안서라 혼자 가능, 본선 7팀은 서울 오프라인 PT",
    "source": "씽유",
    "first_seen": "2026-11-30",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "danjong-slogan-2027",
@@ -857,7 +645,7 @@
    "reason": "10자 이내 슬로건+300자 설명이면 끝, 퇴근 후 30분짜리",
    "source": "씽유·공식 공지",
    "first_seen": "2026-11-30",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "heritage-disaster-safety-2027",
@@ -873,7 +661,7 @@
    "reason": "AI 기반 재난안전 아이디어를 포스터나 영상으로, 마감 넉넉하고 상금 비과세",
    "source": "씽유·공식 사이트",
    "first_seen": "2026-11-30",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "newtake-ai-video-2027",
@@ -889,7 +677,7 @@
    "reason": "15~60초 AI 숏폼 광고 부문이면 주말 하루로 가능, 접수 12/7부터",
    "source": "씽유·AI-Kive",
    "first_seen": "2026-11-30",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "storyleague-ai-trailer-2027",
@@ -905,7 +693,7 @@
    "reason": "2분 이내 AI 예고편, 중복 출품 허용이라 다른 AI 영상 작업 재활용용",
    "source": "씽유·공식 사이트",
    "first_seen": "2026-11-30",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "naksi-culture-content-2026",
@@ -921,7 +709,7 @@
    "reason": "수필 부문은 글 한 편이면 되고 부문당 3점만 뽑아 상금이 큼",
    "source": "씽유",
    "first_seen": "2026-11-30",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "halla-sinchun-2027",
@@ -937,7 +725,7 @@
    "reason": "시 5편이면 응모 가능하지만 우편 도착 기준이라 실제 여유는 열흘 안쪽",
    "source": "예술가들(공고 원문 전재)",
    "first_seen": "2026-11-30",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "jnu-local-problem-startup-2026",
@@ -953,7 +741,7 @@
    "reason": "사업계획서 이메일 제출, 10팀 본선 발표평가가 있어 연차 필요할 수 있음",
    "source": "씽유",
    "first_seen": "2026-11-30",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "daegu-namgu-ai-admin-2026",
@@ -969,7 +757,7 @@
    "reason": "AI 행정 아이디어 신청서만 내면 되지만 사업화 연계라 실제 창업 의향 있을 때만 의미",
    "source": "링커리어",
    "first_seen": "2026-11-30",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "bucheon-10k-2027",
@@ -985,21 +773,217 @@
    "reason": "10km 선착순 1만명, 1/6까지 접수라 봄 첫 목표 대회로 좋음",
    "source": "런파인더·공식 사이트",
    "first_seen": "2026-11-30",
+   "new_today": false
+  },
+  {
+   "id": "twilio-voice-ai-2027",
+   "title": "Twilio Voice AI Hackathon",
+   "url": "https://twilio.devpost.com/",
+   "host": "Twilio · Devpost",
+   "category": "IT·해커톤",
+   "deadline": "2027-01-26",
+   "prize": "총 $30,000 (트랙별 1등 $7,500·2등 $3,000, 특별상 $1,500×6)",
+   "eligibility": "거주국 성년 이상 개인·팀·조직 누구나",
+   "region_limit": "없음 (온라인, 표준 제외국만 제외·한국 가능)",
+   "grade": "S",
+   "reason": "말 거는 AI 음성 에이전트(트랙1) 또는 음성 NPC(트랙2) 만들어 제출, 혼자 온라인으로 가능. 마감 1/25 17:00 PST = 한국시간 1/26 10:00",
+   "source": "devpost.com 공식 페이지·규정 직접 확인",
+   "first_seen": "2026-12-03",
+   "new_today": true,
+   "recommended": true,
+   "recommend_reason": "음성 AI 에이전트 백엔드라 Spring+AI 포트폴리오로 딱, 혼자 온라인·1/26까지"
+  },
+  {
+   "id": "aladdinx-ai-startup-2026",
+   "title": "매경 AladdinX AI 창업경진대회",
+   "url": "https://challenge.aladdinx.app/abouts",
+   "host": "매일경제 · 고투엑스(GotoX)",
+   "category": "창업·지원사업",
+   "deadline": "2026-12-20",
+   "prize": "총 1,700만원 (1위 1,000만원·2위 500만원·3위 200만원) + 앱 제작 크레딧·투자 피칭 기회",
+   "eligibility": "나이·직업·전공·개발 경험 무관 누구나, 개인 참가, 선착순 1,000명",
+   "region_limit": "없음 (온라인)",
+   "grade": "S",
+   "reason": "AI로 내 아이디어를 앱으로 만들어 출시하는 대회, 개인 참가·무료. 1차 1/4~1/17, 2차 2/1~2/14, 파이널 3/12",
+   "source": "씽유(68386)·공식 사이트",
+   "first_seen": "2026-12-03",
+   "new_today": true,
+   "recommended": true,
+   "recommend_reason": "아이디어를 실제 앱으로 출시까지, 개인 참가·총 1,700만원, 신청 12/20까지"
+  },
+  {
+   "id": "dacon-human-in-the-loop-2027",
+   "title": "[데이콘] 월간 해커톤: HUMAN IN THE LOOP",
+   "url": "https://teaser.daker.ai/dacon-human-in-the-loop",
+   "host": "데이콘",
+   "category": "IT·해커톤",
+   "deadline": "2027-01-04",
+   "prize": "총 100만원 (1등 60만·2등 30만·3등 10만) + 우수자 데이콘 채용 전형 기회",
+   "eligibility": "일반인·학생 누구나, 1인 팀",
+   "region_limit": "없음 (단계별 온라인 제출, 최종 발표 1/29 오프라인)",
+   "grade": "A",
+   "reason": "AI·바이브코딩으로 대회 서비스 개선 기획→UX→프로토타입까지 단계별 제출이라 1월 내내 손이 감, 최종 발표 오프라인. 접수 1/4 10:00",
+   "source": "씽유(68418)·공식 페이지",
+   "first_seen": "2026-12-03",
+   "new_today": true
+  },
+  {
+   "id": "kvic-startup-ai-video-2026",
+   "title": "한국벤처투자 '스타트업에 날개를!' 대국민 AI 영상 공모전",
+   "url": "https://thinkyou.co.kr/contest/68415/",
+   "host": "한국벤처투자",
+   "category": "디자인·영상",
+   "deadline": "2026-12-29",
+   "prize": "총 500만원 (2개 부문 10편, 온누리상품권)",
+   "eligibility": "대한민국 국민 누구나, 개인 또는 3인 이하 팀, 1편",
+   "region_limit": "없음 (구글폼 접수)",
+   "grade": "S",
+   "reason": "모태펀드·벤처투자 주제로 생성형 AI 1분 세로 영상 하나, 퇴근 후 혼자 가능",
+   "source": "씽유(68415)",
+   "first_seen": "2026-12-03",
+   "new_today": true
+  },
+  {
+   "id": "women-policy-shortform-2026",
+   "title": "2026 여성정책 숏폼 공모전",
+   "url": "https://www.xn--2026-eh4ps17dtok0ubj3pjnfifu80cvny.com/",
+   "host": "국민의힘",
+   "category": "디자인·영상",
+   "deadline": "2026-12-31",
+   "prize": "씽유 요강에 시상 내역 기재(공식 사이트 확인 필요)",
+   "eligibility": "대한민국 국민 누구나(성별·연령 무관), 개인 또는 3인 이하 팀, 최대 2건",
+   "region_limit": "없음 (유튜브 일부공개 URL 제출)",
+   "grade": "A",
+   "reason": "45초 세로 영상으로 생활 속 여성·가족 정책 경험이나 아이디어 소개. 직접 촬영·편집 부담 있음",
+   "source": "씽유(68385)·공식 사이트",
+   "first_seen": "2026-12-03",
+   "new_today": true
+  },
+  {
+   "id": "honam-semicon-naming-2026",
+   "title": "호남권 반도체 첨단국가산업단지 브랜드 명칭 공모전",
+   "url": "https://thinkyou.co.kr/contest/68399/",
+   "host": "(재)전남테크노파크",
+   "category": "지자체·기관 공모",
+   "deadline": "2026-12-11",
+   "prize": "대상 1점 100만원",
+   "eligibility": "대한민국 국민 누구나",
+   "region_limit": "없음 (이메일 접수)",
+   "grade": "A",
+   "reason": "이름 하나+제안사유만 쓰면 돼서 가볍지만 마감 8일(12/11 18:00), 대상 1점만",
+   "source": "씽유(68399)",
+   "first_seen": "2026-12-03",
+   "new_today": true
+  },
+  {
+   "id": "koreg-character-2026",
+   "title": "신용보증재단중앙회 캐릭터 공모전",
+   "url": "https://thinkyou.co.kr/contest/68355/",
+   "host": "신용보증재단중앙회",
+   "category": "디자인·영상",
+   "deadline": "2026-12-14",
+   "prize": "총 400만원 (대상 200만원·최우수 100만원·우수 50만원×2)",
+   "eligibility": "대한민국 국민 누구나(개인·팀), 최대 3작품",
+   "region_limit": "없음 (구글폼 접수)",
+   "grade": "A",
+   "reason": "정면·측면·후면+표정 3종 캐릭터 디자인이라 그림 작업 부담 큼",
+   "source": "씽유(68355)",
+   "first_seen": "2026-12-03",
+   "new_today": true
+  },
+  {
+   "id": "gb-solidarity-ai-mv-2026",
+   "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전",
+   "url": "https://thinkyou.co.kr/contest/68427/",
+   "host": "경상북도 · 경북 사회적경제지원센터",
+   "category": "디자인·영상",
+   "deadline": "2026-12-13",
+   "prize": "총 750만원 상당 온누리상품권 (대상 150만원, 22점 시상)",
+   "eligibility": "대한민국 국민 누구나, 개인 또는 4인 이하 팀",
+   "region_limit": "없음 (이메일 접수, 주제는 경북 사회연대경제 사례)",
+   "grade": "A",
+   "reason": "AI로 2분 내외 뮤직비디오 제작, 22점이나 시상하지만 경북 사례 조사·영상 작업 필요",
+   "source": "씽유(68427)",
+   "first_seen": "2026-12-03",
+   "new_today": true
+  },
+  {
+   "id": "positive-life-literature-22",
+   "title": "좋은생각 제22회 생활문예대상",
+   "url": "https://thinkyou.co.kr/contest/68430/",
+   "host": "㈜좋은생각",
+   "category": "글쓰기·수기",
+   "deadline": "2027-02-15",
+   "prize": "대상 300만원, 금상 200만원×2 등 장려상·입선까지 160명 넘게 시상",
+   "eligibility": "제한 없음",
+   "region_limit": "없음 (홈페이지·우편·팩스 접수)",
+   "grade": "S",
+   "reason": "원고지 10매 안팎 생활 수기 한 편, 마감 2/15라 여유 충분",
+   "source": "씽유(68430)",
+   "first_seen": "2026-12-03",
+   "new_today": true
+  },
+  {
+   "id": "yeosu-marine-marathon-2027",
+   "title": "2027 제21회 여수해양마라톤",
+   "url": "https://runraider.co.kr/race/408",
+   "host": "여수신문",
+   "category": "운동",
+   "deadline": "2026-12-18",
+   "prize": "참가비 풀 6만·하프 4만·10km 3만·5km 2만원",
+   "eligibility": "누구나 (종목별 선착순)",
+   "region_limit": "대회 장소 여수 진남경기장 (1/10)",
+   "grade": "B",
+   "reason": "1/10 여수 대회라 이동 부담, 선착순이라 정원 차면 조기 마감",
+   "source": "런레이더(공식 사이트 최종 확인 필요)",
+   "first_seen": "2026-12-03",
+   "new_today": true
+  },
+  {
+   "id": "gifthada-slogan-2026",
+   "title": "제1회 기프트하다 슬로건 공모전",
+   "url": "https://thinkyou.co.kr/contest/68341/",
+   "host": "기프트하다",
+   "category": "지자체·기관 공모",
+   "deadline": "2026-12-31",
+   "prize": "대상 1명 5만원",
+   "eligibility": "제한 없음, 1인 최대 3건",
+   "region_limit": "없음 (이메일 접수)",
+   "grade": "B",
+   "reason": "20자 슬로건만 보내면 되지만 상금 작고 1명만 뽑음",
+   "source": "씽유(68341)",
+   "first_seen": "2026-12-03",
+   "new_today": true
+  },
+  {
+   "id": "bori-children-story-8",
+   "title": "제8회 보리 개똥이네 놀이터 창작동화 공모전",
+   "url": "https://thinkyou.co.kr/contest/68426/",
+   "host": "보리출판사",
+   "category": "글쓰기·수기",
+   "deadline": "2027-02-26",
+   "prize": "당선 1편 500만원 + 연재·단행본 출간",
+   "eligibility": "누구나 (기성·신인 무관)",
+   "region_limit": "없음 (이메일 접수)",
+   "grade": "B",
+   "reason": "원고지 300매 장편동화라 분량 부담 크고 당선 1편뿐",
+   "source": "씽유(68426)",
+   "first_seen": "2026-12-03",
    "new_today": true
   }
  ],
  "top5": [
   {
+   "id": "twilio-voice-ai-2027",
+   "why": "음성 AI 에이전트 해커톤 $30K, 혼자 온라인, 1/26 10:00까지"
+  },
+  {
    "id": "be-my-agent-2026",
    "why": "AI 에이전트 만들어 배포, 팀당 200만원·20팀, 마감 12/11"
   },
   {
-   "id": "kps-ai-maintenance-idea-2026",
-   "why": "AE 현장 경험 그대로 쓰는 설비 AI 아이디어, 마감 12/6"
-  },
-  {
-   "id": "kalis-ai-idea-2026",
-   "why": "AX 방안 아이디어 한 건, 마감 12/10"
+   "id": "aladdinx-ai-startup-2026",
+   "why": "AI로 앱 만들어 출시하는 창업대회, 총 1,700만원, 신청 12/20"
   },
   {
    "id": "sjcu-ai-bulssi-2026",

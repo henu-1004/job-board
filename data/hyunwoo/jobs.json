@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02T09:20+09:00",
+ "as_of": "2026-12-03T09:16+09:00",
  "items": [
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55648516",
@@ -27,7 +27,7 @@
    "salary": null,
    "tags": [],
    "first_seen": "2026-11-24T09:26:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -38,7 +38,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55648516",
    "change": null,
    "deadline_kst": "2026-12-22T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.wanted.co.kr/wd/394433",
@@ -47,7 +47,7 @@
    "job_id": "wanted-394433",
    "deadline": "상시",
    "first_seen": "2026-10-24T09:50+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "S",
    "source": "원티드",
@@ -64,7 +64,7 @@
    "new_today": false,
    "new": false,
    "never_seen": false,
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "position": "백엔드 엔지니어(신입)",
    "link": "https://www.wanted.co.kr/wd/394433",
    "region": "서울 강남구(강남역)",
@@ -87,7 +87,7 @@
    "caution": "상시라 조기마감 가능, 경력 우선일 수 있음",
    "status": "open",
    "first_seen": "2026-10-09T10:28:27+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "category": "중견·공공",
    "role": "[경력/신입] DBaaS Backend 연구 및 개발",
    "exp_original": "경력/신입",
@@ -102,7 +102,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "경기 성남(판교), 신입·경력 모두, 상시 채용(채용되면 마감)이에요. 국산 DB 티베로를 만드는 회사에서 DBaaS 백엔드를 연구·개발해요. Java/Spring Boot에 Linux·분산시스템을 다뤄서 기술적으로 깊은데, 상시 채용이라 일찍 닫힐 수 있고 경력자를 먼저 볼 수도 있어요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "경기 성남(판교), 신입·경력 모두, 상시 채용(채용되면 마감)이에요. 국산 DB 티베로를 만드는 회사에서 DBaaS 백엔드를 연구·개발해요. Java/Spring Boot에 Linux·분산시스템을 다뤄서 기술적으로 깊은데, 상시 채용이라 일찍 닫힐 수 있고 경력자를 먼저 볼 수도 있어요.",
    "position": "[경력/신입] DBaaS Backend 연구 및 개발 (전문연구요원 가능)",
@@ -136,7 +136,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-11-27T09:24:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -147,7 +147,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55682069",
    "change": null,
    "deadline_kst": "2026-12-26T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55668733",
@@ -175,7 +175,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-11-26T09:12:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -186,7 +186,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55668733",
    "change": null,
    "deadline_kst": "채용시",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55631252",
@@ -218,7 +218,7 @@
    ],
    "process_source": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55631252",
    "first_seen": "2026-11-21T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -229,7 +229,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55631252",
    "change": null,
    "deadline_kst": "2026-12-03T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55493282",
@@ -238,7 +238,7 @@
    "job_id": "saramin-55493282",
    "deadline": "2026-12-05T23:59:00+09:00",
    "first_seen": "2026-11-07T09:30:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "A",
    "source": "사람인",
@@ -264,7 +264,7 @@
    "ai_integration": true,
    "no_test": true,
    "change": null,
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.wanted.co.kr/wd/393178",
@@ -273,7 +273,7 @@
    "job_id": "wanted-393178",
    "deadline": null,
    "first_seen": "2026-11-07T09:30:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "A",
    "source": "원티드",
@@ -299,7 +299,7 @@
    "ai_integration": false,
    "no_test": true,
    "change": null,
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://estfamily.career.greetinghr.com/ko/o/107360",
@@ -308,7 +308,7 @@
    "job_id": "greeting-estfamily-107360",
    "deadline": null,
    "first_seen": "2026-10-21T09:27:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "A",
    "source": "이스트패밀리 채용(그리팅)/Pathsdog",
@@ -329,7 +329,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "서초구, 신입, 상시 채용(채용되면 마감)이에요. 이스트소프트 계열 게임사에서 게임 웹서비스·결제를 Spring Boot로 만들고 TS/Next.js 프론트도 같이 해요. 포트폴리오가 필수고, 상시 채용이라 일찍 닫힐 수 있어요.",
-   "verify": "1202 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지",
+   "verify": "1203 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지",
    "ai_integration": false,
    "한줄설명": "서초구, 신입, 상시 채용(채용되면 마감)이에요. 이스트소프트 계열 게임사에서 게임 웹서비스·결제를 Spring Boot로 만들고 TS/Next.js 프론트도 같이 해요. 포트폴리오가 필수고, 상시 채용이라 일찍 닫힐 수 있어요.",
    "position": "웹 개발자 (TypeScript, Next.js, Java, Spring)",
@@ -341,6 +341,84 @@
    "process_source": "https://estfamily.career.greetinghr.com/ko/o/107360",
    "recommended": true,
    "recommend_reason": "결제·과금 Spring Boot 백엔드 신입 정규직"
+  },
+  {
+   "url": "https://recruit.kakaobank.com/jobs/274032",
+   "company": "카카오뱅크",
+   "title": "사내 서비스 백엔드 엔지니어 (채용연계형 인턴)",
+   "job_id": "kakaobank-internal-be-intern-274032",
+   "deadline_now": "2026-12-16",
+   "deadline": "2026-12-16T23:59:00+09:00",
+   "grade": "A",
+   "source": "공식 채용페이지(직행·Pathsdog·링커리어 교차확인)",
+   "exp_tier": "신입",
+   "exp_original": "경력무관(신입 지원 가능), 학력무관, 3개월 정규직 전환형 인턴",
+   "region": "경기 성남시 분당구(판교)",
+   "stack": "Java·Kotlin/Spring, JavaScript·TypeScript/Node.js, Python 중 백엔드 프로젝트 경험 · HTTP·DB·인증 기초 · 클라우드/컨테이너 배포(우대)",
+   "group": "인턴",
+   "category": "인턴",
+   "no_test": false,
+   "process": "서류전형 → 과제전형 → 1차 실무진 면접(라이브 코딩 포함 가능, 사전 인성검사) → 2차 경영진 면접 → 최종합격",
+   "process_source": "https://recruit.kakaobank.com/jobs/274032",
+   "headcount": "미기재",
+   "salary": null,
+   "reason": "인터넷은행 1위 브랜드의 정규직 전환형 백엔드 인턴이고 Java/Spring 백엔드 프로젝트 경험이 필수 요건 그대로 맞음",
+   "caution": "현직을 그만두고 3개월 풀타임 인턴(2027-02-15 시작 예정) · 포트폴리오 필수 · 과제전형과 라이브 코딩 가능성 있음",
+   "desc": "판교, 신입 가능, 12/16 마감이에요. 카카오뱅크 Env기술팀이 사내 업무 도구와 AI 활용 지원 플랫폼을 만드는 백엔드 인턴이고, 3개월 뒤 정규직 전환을 보는 자리예요. 과제와 라이브 코딩이 있을 수 있어요.",
+   "ai_integration": false,
+   "tags": [],
+   "first_seen": "2026-12-03T09:16:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
+   "status": "open",
+   "new": true,
+   "new_today": true,
+   "never_seen": true,
+   "한줄설명": "판교, 신입 가능, 12/16 마감이에요. 카카오뱅크 Env기술팀이 사내 업무 도구와 AI 활용 지원 플랫폼을 만드는 백엔드 인턴이고, 3개월 뒤 정규직 전환을 보는 자리예요. 과제와 라이브 코딩이 있을 수 있어요.",
+   "position": "사내 서비스 백엔드 엔지니어 (채용연계형 인턴)",
+   "role": "사내 서비스 백엔드 엔지니어 (채용연계형 인턴)",
+   "link": "https://recruit.kakaobank.com/jobs/274032",
+   "change": null,
+   "deadline_kst": "2026-12-16T23:59:00+09:00",
+   "verify": "1203 신규 확인"
+  },
+  {
+   "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55734267",
+   "company": "테크빌교육",
+   "title": "테크빌교육 AX개발팀 신입사원 모집 (AI 개발·웹 개발)",
+   "job_id": "saramin-55734267",
+   "deadline_now": "2026-12-31",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "grade": "A",
+   "source": "사람인",
+   "exp_tier": "신입",
+   "exp_original": "경력무관(신입 지원 가능), 학력무관",
+   "region": "서울 강남구(언주로)",
+   "stack": "Java, Spring Boot, MyBatis, Vue.js, Python(교육 이수자 우대) · 웹·AI 서비스 개발",
+   "group": "중견",
+   "category": "중견",
+   "no_test": false,
+   "process": "서류전형 → 1차면접 → AI역량검사 → 경영진 면접",
+   "process_source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55734267",
+   "headcount": "미기재",
+   "salary": null,
+   "reason": "교육 회사의 정규직 신입 웹·AI 개발 자리로 Java/Spring Boot/MyBatis가 우대 스택에 그대로 들어 있고 AI 서비스(마이클) 연동이라 RAG 경험을 살리기 좋음",
+   "caution": "급여 면접 후 결정 · AI역량검사 있음 · 수습 3개월 · AI 개발 비중이 얼마나 되는지 면접에서 확인 필요",
+   "desc": "강남, 신입, 12/31 마감이에요. 교사 연수·에듀테크 회사 테크빌교육의 AX개발팀에서 자사 AI 서비스 마이클(Mycl)을 웹·AI로 개발하고 유지보수해요. Java·Spring Boot·MyBatis·Vue를 써 봤으면 우대해요.",
+   "ai_integration": true,
+   "tags": [],
+   "first_seen": "2026-12-03T09:16:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
+   "status": "open",
+   "new": true,
+   "new_today": true,
+   "never_seen": true,
+   "한줄설명": "강남, 신입, 12/31 마감이에요. 교사 연수·에듀테크 회사 테크빌교육의 AX개발팀에서 자사 AI 서비스 마이클(Mycl)을 웹·AI로 개발하고 유지보수해요. Java·Spring Boot·MyBatis·Vue를 써 봤으면 우대해요.",
+   "position": "테크빌교육 AX개발팀 신입사원 모집 (AI 개발·웹 개발)",
+   "role": "테크빌교육 AX개발팀 신입사원 모집 (AI 개발·웹 개발)",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55734267",
+   "change": null,
+   "deadline_kst": "2026-12-31T23:59:00+09:00",
+   "verify": "1203 신규 확인"
   },
   {
    "url": "https://amkor.recruiter.co.kr/career/jobs/135501",
@@ -368,10 +446,10 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-12-02T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
-   "new": true,
-   "new_today": true,
+   "new": false,
+   "new_today": false,
    "never_seen": true,
    "한줄설명": "인천, 신입, 12/6 마감이에요. 반도체 패키징 회사 앰코의 신입 공채로, IT 애플리케이션 직무는 MES·B2B·웹 시스템을 Java·Spring Boot 등으로 개발·운영해요. 영어 성적 기준과 AI역량검사가 있어요.",
    "position": "[신입] 2027년 상반기 신입사원 공채 — IT Engineer(Application 개발)",
@@ -379,7 +457,7 @@
    "link": "https://amkor.recruiter.co.kr/career/jobs/135501",
    "change": null,
    "deadline_kst": "2026-12-06T23:59:00+09:00",
-   "verify": "1202 신규 확인"
+   "verify": "1203 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55713450",
@@ -407,10 +485,10 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-12-02T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
-   "new": true,
-   "new_today": true,
+   "new": false,
+   "new_today": false,
    "never_seen": true,
    "한줄설명": "창원, 신입, 12/31 마감이에요. 어제 일찍 닫혔던 위미르 백엔드 신입 공고가 다시 올라왔고, Java·JPA·Spring Boot와 MariaDB를 쓰며 연봉 3,800만원이 적혀 있어요.",
    "position": "백엔드 개발자 신입 모집 (재등록)",
@@ -418,7 +496,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55713450",
    "change": null,
    "deadline_kst": "2026-12-31T23:59:00+09:00",
-   "verify": "1202 신규 확인"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55665508",
@@ -449,7 +527,7 @@
     "⚓ 경력연관"
    ],
    "first_seen": "2026-11-26T09:12:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -460,45 +538,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55665508",
    "change": null,
    "deadline_kst": "2026-12-25T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
-  },
-  {
-   "url": "https://recruit.ehyundai.com/recruit-info/announcement/view.nhd?hireId=2027008&regCoCd=HDHCN",
-   "company": "현대퓨처넷(현대백화점그룹)",
-   "title": "2027년 상반기 신입사원 채용 — 어플리케이션 및 ERP 운영 (신입)",
-   "job_id": "ehyundai-2027008",
-   "deadline_now": "2026-12-02",
-   "deadline": "2026-12-02T23:59:00+09:00",
-   "grade": "A",
-   "source": "현대백화점그룹 채용 홈페이지(공식)",
-   "exp_tier": "신입",
-   "exp_original": "신입(4년제 학사, 2027년 2월 졸업예정자·기졸업자)",
-   "region": "서울",
-   "stack": "우대: Java·JavaScript 웹 프로그래밍, Nexacro 어드민, Eclipse/IntelliJ, Oracle 연계 개발",
-   "group": "공채·대기업",
-   "category": "공채·대기업",
-   "no_test": false,
-   "process": "공고에 전형절차 미기재(임원면접 단계 있음)",
-   "process_source": "https://recruit.ehyundai.com/recruit-info/announcement/view.nhd?hireId=2027008&regCoCd=HDHCN",
-   "headcount": "0명(한 자릿수)",
-   "reason": "현대백화점그룹 IT 계열사 정규직 신입 공채로, Java·Oracle 우대라 그룹사 업무시스템·쇼핑몰 개발/운영 경험을 안정적으로 쌓을 수 있음",
-   "caution": "직무명이 '운영'이라 개발보다 운영·유지보수 비중이 클 수 있음 · Nexacro 기반 어드민 · 전형절차(인적성·코테 여부) 공고에 미기재 · 채용인원 0명(한 자릿수) · 급여 당사 기준",
-   "desc": "서울, 신입, 12/2 마감이에요. 현대백화점그룹 IT 계열사 현대퓨처넷이 현대백화점·현대홈쇼핑·한섬 등 계열사 업무시스템과 온라인 쇼핑몰을 운영·개발할 신입을 뽑아요. Java·Oracle·Nexacro 경험을 우대해요.",
-   "ai_integration": false,
-   "tags": [],
-   "first_seen": "2026-11-22T09:21:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
-   "status": "open",
-   "new": false,
-   "new_today": false,
-   "never_seen": true,
-   "한줄설명": "서울, 신입, 12/2 마감이에요. 현대백화점그룹 IT 계열사 현대퓨처넷이 현대백화점·현대홈쇼핑·한섬 등 계열사 업무시스템과 온라인 쇼핑몰을 운영·개발할 신입을 뽑아요. Java·Oracle·Nexacro 경험을 우대해요.",
-   "position": "2027년 상반기 신입사원 채용 — 어플리케이션 및 ERP 운영 (신입)",
-   "role": "2027년 상반기 신입사원 채용 — 어플리케이션 및 ERP 운영 (신입)",
-   "link": "https://recruit.ehyundai.com/recruit-info/announcement/view.nhd?hireId=2027008&regCoCd=HDHCN",
-   "change": null,
-   "deadline_kst": "2026-12-02T23:59:00+09:00",
-   "verify": "1202 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55617458",
@@ -524,7 +564,7 @@
    "deadline": "2026-12-06T23:59:00+09:00",
    "process_source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55617458",
    "first_seen": "2026-11-20T09:25:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -535,7 +575,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55617458",
    "change": null,
    "deadline_kst": "2026-12-06T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50380630",
@@ -563,12 +603,12 @@
    "desc": "강남 역삼, 신입~8년, 12/31 마감(채용 시 마감)이에요. F&F 디지털본부에서 Java·Spring Boot로 ERP 같은 사내 시스템과 AI 기능을 만들고 React 화면도 함께 하는 자리예요. 11/14에 닫힌 줄 알았던 공고가 잡코리아에 12/31까지로 올라와 있어요.",
    "headcount": "○명",
    "first_seen": "2026-10-24T09:27+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
    "never_seen": false,
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "change": null,
    "한줄설명": "강남 역삼, 신입~8년, 12/31 마감(채용 시 마감)이에요. F&F 디지털본부에서 Java·Spring Boot로 ERP 같은 사내 시스템과 AI 기능을 만들고 React 화면도 함께 하는 자리예요. 11/14에 닫힌 줄 알았던 공고가 잡코리아에 12/31까지로 올라와 있어요.",
    "position": "디지털본부 Java/Spring 백엔드 개발 (ERP/AI시스템) 신입/경력직 — 잡코리아판",
@@ -599,7 +639,7 @@
    "headcount": "미기재",
    "salary": "연봉 3,800만원(신입 기준 최대)",
    "first_seen": "2026-11-17T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -610,7 +650,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55584956",
    "change": null,
    "deadline_kst": "2026-12-16T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55396089",
@@ -639,11 +679,11 @@
    "new": false,
    "new_today": false,
    "never_seen": false,
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "headcount": "미기재",
    "first_seen": "2026-10-28T09:26+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55396089",
    "한줄설명": "용산, 신입 포함 경력무관, 12/11 마감이에요. 사이버보안 회사 스틸리언 WEB팀에서 앱 보안 솔루션의 웹 서비스와 탐지 로그 관제 서버를 Java/Spring Boot로 만들고, 프론트(React)도 같이 다뤄요. 금융권 고객사가 쓰는 제품이에요."
   },
@@ -676,13 +716,13 @@
    "new": false,
    "new_today": false,
    "never_seen": false,
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "headcount": "미기재",
    "tags": null,
    "no_test": false,
    "first_seen": "2026-11-04T09:24+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "한줄설명": "강남에 있는 바이오 AI 회사의 신입 백엔드 자리예요. Kotlin과 Spring Boot로 서버를 만들고, MSA·Kafka·AWS 같은 현업 기술을 쓰며, 전형에 과제가 있어요."
   },
   {
@@ -692,7 +732,7 @@
    "job_id": "groupby-12949",
    "deadline": "미기재",
    "first_seen": "2026-11-05T09:50+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "A",
    "source": "그룹바이",
@@ -708,7 +748,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "호텔 PMS·OTA 연동 예약/재고/결제 도메인을 API~화면까지 담당. 동시성·정합성 문제 다룸.",
-   "verify": "1202 그룹바이 목록·프리더스 기업페이지(WebFetch) 확인: 개발자 신규 공고 없음, 개별 공고는 재확인 불가 — 기존 상태 유지",
+   "verify": "1203 그룹바이 목록·프리더스 기업페이지(WebFetch) 확인: 개발자 신규 공고 없음, 개별 공고는 재확인 불가 — 기존 상태 유지",
    "ai_integration": false,
    "한줄설명": "호텔 PMS·OTA 연동 예약/재고/결제 도메인을 API~화면까지 담당. 동시성·정합성 문제 다룸.",
    "position": "Software Engineer",
@@ -732,7 +772,7 @@
    "reason": "식품 대기업 사내 플랫폼·ERP 개발, Java 포함, 서울 도심",
    "caution": "LLM/RAG 우대 · C#/Python 병행 가능성 · 원티드 필터와 본문 표기 불일치",
    "first_seen": "2026-10-08T10:24:56+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "exp_tier": "신입",
    "tags": [
@@ -743,7 +783,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "중구 충무로, 경력 무관(신입 가능), 상시 채용(채용되면 마감)이에요. 식품 대기업 샘표의 사내 플랫폼·ERP 개발 자리로 Java에 Python·C#도 섞여 있어요. LLM/RAG 우대가 있어요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": true,
    "한줄설명": "중구 충무로, 경력 무관(신입 가능), 상시 채용(채용되면 마감)이에요. 식품 대기업 샘표의 사내 플랫폼·ERP 개발 자리로 Java에 Python·C#도 섞여 있어요. LLM/RAG 우대가 있어요.",
    "new": false,
@@ -766,7 +806,7 @@
    "reason": "FLO 정규 신입(S)과 같은 팀 계열 인턴, Java/Kotlin 가능, 강남",
    "caution": "인턴(정규직 전환 여부는 공고 확인 필요)",
    "first_seen": "2026-10-08T10:24:56+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "exp_tier": "1년미만",
    "deadline_now": "상시",
@@ -774,7 +814,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "강남구 테헤란로14길, 신입부터 1년 차까지, 상시 채용(채용되면 마감)이에요. FLO 콘텐츠 플랫폼 백엔드 인턴으로 Java/Kotlin을 써요. 정규직 전환 여부는 공고에서 확인해야 해요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "강남구 테헤란로14길, 신입부터 1년 차까지, 상시 채용(채용되면 마감)이에요. FLO 콘텐츠 플랫폼 백엔드 인턴으로 Java/Kotlin을 써요. 정규직 전환 여부는 공고에서 확인해야 해요.",
    "new": false,
@@ -807,7 +847,7 @@
    "desc": "서울 중구 소공로, 경력 1~3년, 12/16 마감이에요. OCI 그룹 IT 계열사에서 사내 SCM(공급망) 업무시스템을 Java·React·Oracle로 개발하고 운영하는 자리예요.",
    "headcount": "미기재",
    "first_seen": "2026-11-17T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -818,7 +858,130 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55587432",
    "change": null,
    "deadline_kst": "2026-12-16T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
+  },
+  {
+   "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55733125",
+   "company": "메타코어글로벌",
+   "title": "SI/SM 프로젝트 신입/경력 JAVA 개발자 채용 공고",
+   "job_id": "saramin-55733125",
+   "deadline_now": "2026-12-23",
+   "deadline": "2026-12-23T23:59:00+09:00",
+   "grade": "B",
+   "source": "사람인(잡코리아 동시 게시)",
+   "exp_tier": "신입",
+   "exp_original": "신입·경력 3~10년, 대졸(4년제)↑(예정자 가능)",
+   "region": "서울 송파구(문정동)",
+   "stack": "Java, React, Vue · SI 구축·운영, 업무 시스템 설계·개발",
+   "group": "중견",
+   "category": "중견",
+   "no_test": true,
+   "process": "서류전형 → 1차면접 → 최종합격",
+   "process_source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55733125",
+   "headcount": "미기재",
+   "salary": null,
+   "reason": "Java SI/SM 신입 정규직이고 서류→면접 한 번으로 끝나 코테·필기 부담이 없음",
+   "caution": "50명 이하 SI·SM 회사(프로젝트 투입형) · 급여 면접 후 결정 · 수습 3개월",
+   "desc": "문정동, 신입, 12/23 마감이에요. SAP 모니터링 솔루션도 가진 IT 서비스 회사에서 고객사 SI·SM 프로젝트를 Java로 개발·운영하는 자리예요.",
+   "ai_integration": false,
+   "tags": [
+    "✅ 코테·필기 없음"
+   ],
+   "first_seen": "2026-12-03T09:16:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
+   "status": "open",
+   "new": true,
+   "new_today": true,
+   "never_seen": true,
+   "한줄설명": "문정동, 신입, 12/23 마감이에요. SAP 모니터링 솔루션도 가진 IT 서비스 회사에서 고객사 SI·SM 프로젝트를 Java로 개발·운영하는 자리예요.",
+   "position": "SI/SM 프로젝트 신입/경력 JAVA 개발자 채용 공고",
+   "role": "SI/SM 프로젝트 신입/경력 JAVA 개발자 채용 공고",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55733125",
+   "change": null,
+   "deadline_kst": "2026-12-23T23:59:00+09:00",
+   "verify": "1203 신규 확인"
+  },
+  {
+   "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55728279",
+   "company": "시야인사이트",
+   "title": "[원주] 기술연구소 개발자 채용",
+   "job_id": "saramin-55728279",
+   "deadline_now": "2027-01-01",
+   "deadline": "2027-01-01T23:59:00+09:00",
+   "grade": "B",
+   "source": "사람인",
+   "exp_tier": "신입",
+   "exp_original": "경력무관(신입 지원 가능), 대졸(2,3년제)↑(예정자 가능)",
+   "region": "강원 원주시",
+   "stack": "Java, Spring MVC(전자정부), Spring Boot, MySQL, Oracle, HTML/CSS/JavaScript, jQuery",
+   "group": "중견",
+   "category": "중견",
+   "no_test": true,
+   "process": "서류전형 → 면접전형 → 최종합격",
+   "process_source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55728279",
+   "headcount": "미기재",
+   "salary": null,
+   "reason": "Java/Spring Boot·Oracle 풀스택 신입 정규직이고 정보처리기사 우대, 서류→면접만 있어 코테·필기 부담 없음",
+   "caution": "원주 근무(비수도권) · SI·R&D 과제라 산출물 문서 작업 있음 · 신입은 포트폴리오 필수 · 정규직/계약직 혼재",
+   "desc": "원주, 신입, 1/1 마감이에요. 기술연구소에서 SI 프로젝트와 국가 R&D 과제를 Java·Spring(전자정부)·Oracle로 개발하고 문서도 쓰는 자리예요. 복지 항목이 많은 편이에요.",
+   "ai_integration": false,
+   "tags": [
+    "✅ 코테·필기 없음"
+   ],
+   "first_seen": "2026-12-03T09:16:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
+   "status": "open",
+   "new": true,
+   "new_today": true,
+   "never_seen": true,
+   "한줄설명": "원주, 신입, 1/1 마감이에요. 기술연구소에서 SI 프로젝트와 국가 R&D 과제를 Java·Spring(전자정부)·Oracle로 개발하고 문서도 쓰는 자리예요. 복지 항목이 많은 편이에요.",
+   "position": "[원주] 기술연구소 개발자 채용",
+   "role": "[원주] 기술연구소 개발자 채용",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55728279",
+   "change": null,
+   "deadline_kst": "2027-01-01T23:59:00+09:00",
+   "verify": "1203 신규 확인"
+  },
+  {
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50440300",
+   "company": "디와이(DY그룹)",
+   "title": "DY그룹 수시채용 신입/경력 — IT (Global WMS 유지보수·AMR 연계 API)",
+   "job_id": "jobkorea-50440300",
+   "deadline_now": "2026-12-10",
+   "deadline": "2026-12-10T23:59:00+09:00",
+   "grade": "B",
+   "source": "잡코리아",
+   "exp_tier": "신입",
+   "exp_original": "신입 또는 경력 3년 이내, 대졸(4년제)↑(27년 2월 졸업예정자 가능)",
+   "region": "인천 남동구(인천사옥)",
+   "stack": ".NET·Java, MS-SQL · WMS(창고관리) 유지보수, AMR-WMS 연계 API 개발·운영",
+   "group": "공채·대기업",
+   "category": "공채·대기업",
+   "no_test": true,
+   "process": "서류전형 → 1차면접 → 2차면접 → 채용검진 → 최종합격",
+   "process_source": "https://www.jobkorea.co.kr/Recruit/GI_Read/50440300",
+   "headcount": "미기재",
+   "salary": null,
+   "reason": "코스피 상장 DY그룹 IT 신입으로 AMR(자율이동로봇)과 WMS를 잇는 API 개발이라 현직 자동화 경험과 이어지고 코테·필기 없음",
+   "caution": "신입은 6개월 수습계약직 후 정규직 전환 면접 · .NET/MS-SQL 비중 있음(레거시 유지보수 성격) · 근무 08:00~16:50",
+   "desc": "인천 남동구, 신입~3년, 12/10 마감이에요. 자동차부품·유압기기 그룹 DY의 IT 부문에서 국내외 창고관리(WMS) 시스템을 유지보수하고 물류 로봇(AMR) 연계 API를 개발해요.",
+   "ai_integration": false,
+   "tags": [
+    "✅ 코테·필기 없음"
+   ],
+   "first_seen": "2026-12-03T09:16:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
+   "status": "open",
+   "new": true,
+   "new_today": true,
+   "never_seen": true,
+   "한줄설명": "인천 남동구, 신입~3년, 12/10 마감이에요. 자동차부품·유압기기 그룹 DY의 IT 부문에서 국내외 창고관리(WMS) 시스템을 유지보수하고 물류 로봇(AMR) 연계 API를 개발해요.",
+   "position": "DY그룹 수시채용 신입/경력 — IT (Global WMS 유지보수·AMR 연계 API)",
+   "role": "DY그룹 수시채용 신입/경력 — IT (Global WMS 유지보수·AMR 연계 API)",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50440300",
+   "change": null,
+   "deadline_kst": "2026-12-10T23:59:00+09:00",
+   "verify": "1203 신규 확인"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55718258",
@@ -846,10 +1009,10 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-12-02T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
-   "new": true,
-   "new_today": true,
+   "new": false,
+   "new_today": false,
    "never_seen": true,
    "한줄설명": "강남 도곡, 신입~3년, 12/31 마감이에요. 대학 성과관리·평가인증 시스템을 Java·Spring·Oracle로 개발하고 유지보수하는 솔루션 회사 자리예요.",
    "position": "JAVA / ORACLE / SPRING 개발자 모집 (신입/경력)",
@@ -857,7 +1020,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55718258",
    "change": null,
    "deadline_kst": "2026-12-31T23:59:00+09:00",
-   "verify": "1202 신규 확인"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55717534",
@@ -885,10 +1048,10 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-12-02T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
-   "new": true,
-   "new_today": true,
+   "new": false,
+   "new_today": false,
    "never_seen": true,
    "한줄설명": "마포, 신입, 12/31 마감이에요. 기업부설연구소에서 DB 구축과 웹 애플리케이션 개발, 통계 예측 모델 개발을 하는 자리이고 연봉 3,000만원이 적혀 있어요.",
    "position": "클라우드 백엔드 빅데이터관련 개발자 모집",
@@ -896,7 +1059,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55717534",
    "change": null,
    "deadline_kst": "2026-12-31T23:59:00+09:00",
-   "verify": "1202 신규 확인"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55721093",
@@ -924,10 +1087,10 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-12-02T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
-   "new": true,
-   "new_today": true,
+   "new": false,
+   "new_today": false,
    "never_seen": true,
    "한줄설명": "가산, 신입·경력, 12/31 마감이에요. 그동안 계약직으로만 올라오던 지구소프트 Java 웹 개발 공고가 정규직으로 올라왔고, Spring Boot·MyBatis에 React까지 다뤄요.",
    "position": "Java 웹 개발자 신입/경력 정규직 채용",
@@ -935,7 +1098,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55721093",
    "change": null,
    "deadline_kst": "2026-12-31T23:59:00+09:00",
-   "verify": "1202 신규 확인"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://jumpit.saramin.co.kr/position/55706180",
@@ -963,7 +1126,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-12-01T09:15:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -974,7 +1137,7 @@
    "link": "https://jumpit.saramin.co.kr/position/55706180",
    "change": null,
    "deadline_kst": "2026-12-29T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55704455",
@@ -1002,7 +1165,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-12-01T09:15:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1013,7 +1176,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55704455",
    "change": null,
    "deadline_kst": "2026-12-30T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50458609",
@@ -1041,7 +1204,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-12-01T09:15:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1052,7 +1215,7 @@
    "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50458609",
    "change": null,
    "deadline_kst": "2026-12-15T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55689552",
@@ -1082,7 +1245,7 @@
     "✅ 코테·필기 없음"
    ],
    "first_seen": "2026-11-28T09:29:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1093,7 +1256,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55689552",
    "change": null,
    "deadline_kst": "2026-12-27T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55670610",
@@ -1123,7 +1286,7 @@
     "✅ 코테·필기 없음"
    ],
    "first_seen": "2026-11-28T09:29:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1134,7 +1297,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55670610",
    "change": null,
    "deadline_kst": "2026-12-31T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55690818",
@@ -1164,7 +1327,7 @@
     "✅ 코테·필기 없음"
    ],
    "first_seen": "2026-11-28T09:29:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1175,7 +1338,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55690818",
    "change": null,
    "deadline_kst": "2026-12-27T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55686287",
@@ -1205,7 +1368,7 @@
     "✅ 코테·필기 없음"
    ],
    "first_seen": "2026-11-28T09:29:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1216,7 +1379,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55686287",
    "change": null,
    "deadline_kst": "2026-12-27T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55687351",
@@ -1246,7 +1409,7 @@
     "✅ 코테·필기 없음"
    ],
    "first_seen": "2026-11-28T09:29:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1257,7 +1420,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55687351",
    "change": null,
    "deadline_kst": "2026-12-27T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55690726",
@@ -1287,7 +1450,7 @@
     "✅ 코테·필기 없음"
    ],
    "first_seen": "2026-11-28T09:29:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1298,7 +1461,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55690726",
    "change": null,
    "deadline_kst": "2026-12-27T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55545460",
@@ -1326,7 +1489,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-11-27T09:24:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1337,7 +1500,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55545460",
    "change": null,
    "deadline_kst": "2027-01-10T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50428880",
@@ -1365,7 +1528,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-11-26T09:12:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1376,7 +1539,7 @@
    "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50428880",
    "change": null,
    "deadline_kst": "2026-12-25T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50430745",
@@ -1404,7 +1567,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-11-26T09:12:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1415,7 +1578,7 @@
    "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50430745",
    "change": null,
    "deadline_kst": "2026-12-25T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55671459",
@@ -1443,7 +1606,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-11-26T09:12:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1454,7 +1617,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55671459",
    "change": null,
    "deadline_kst": "2026-12-25T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55661374",
@@ -1482,7 +1645,7 @@
    "salary": "연봉 3,400만원",
    "tags": [],
    "first_seen": "2026-11-25T09:11:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1493,7 +1656,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55661374",
    "change": null,
    "deadline_kst": "2026-12-24T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://groupby.kr/positions/12999",
@@ -1522,7 +1685,7 @@
     "✅ 코테·필기 없음"
    ],
    "first_seen": "2026-11-23T09:12:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1533,7 +1696,7 @@
    "link": "https://groupby.kr/positions/12999",
    "change": null,
    "deadline_kst": "상시",
-   "verify": "1202 그룹바이 목록·프리더스 기업페이지(WebFetch) 확인: 개발자 신규 공고 없음, 개별 공고는 재확인 불가 — 기존 상태 유지"
+   "verify": "1203 그룹바이 목록·프리더스 기업페이지(WebFetch) 확인: 개발자 신규 공고 없음, 개별 공고는 재확인 불가 — 기존 상태 유지"
   },
   {
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50359324",
@@ -1562,7 +1725,7 @@
     "✅ 코테·필기 없음"
    ],
    "first_seen": "2026-11-22T09:21:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1573,7 +1736,7 @@
    "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50359324",
    "change": null,
    "deadline_kst": "2026-12-13T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://job.alio.go.kr/recruitview.do?idx=307238",
@@ -1602,7 +1765,7 @@
     "✅ 코테·필기 없음"
    ],
    "first_seen": "2026-11-22T09:21:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1613,7 +1776,7 @@
    "link": "https://job.alio.go.kr/recruitview.do?idx=307238",
    "change": null,
    "deadline_kst": "2026-12-04T18:00:00+09:00",
-   "verify": "1202 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지"
+   "verify": "1203 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지"
   },
   {
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50399716",
@@ -1639,7 +1802,7 @@
    "ai_integration": false,
    "process_source": "https://www.jobkorea.co.kr/Recruit/GI_Read/50399716",
    "first_seen": "2026-11-21T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1650,7 +1813,7 @@
    "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50399716",
    "change": null,
    "deadline_kst": "2026-12-19T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55633152",
@@ -1676,7 +1839,7 @@
    "ai_integration": false,
    "process_source": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55633152",
    "first_seen": "2026-11-21T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1687,7 +1850,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55633152",
    "change": null,
    "deadline_kst": "2026-12-20T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55633695",
@@ -1713,7 +1876,7 @@
    "ai_integration": false,
    "process_source": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55633695",
    "first_seen": "2026-11-21T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1724,7 +1887,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55633695",
    "change": null,
    "deadline_kst": "2026-12-20T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55617286",
@@ -1750,7 +1913,7 @@
    "deadline": "2027-01-18T23:59:00+09:00",
    "process_source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55617286",
    "first_seen": "2026-11-20T09:25:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1761,7 +1924,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55617286",
    "change": null,
    "deadline_kst": "2027-01-18T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55598731",
@@ -1787,7 +1950,7 @@
    "desc": "서울 또는 세종, 신입, 12/3 마감이에요. SK머티리얼즈 공장의 MES·SCM 같은 제조 시스템을 개발하고, 그 데이터를 LLM AI Agent가 쓸 수 있게 API·MCP로 연결하는 자리예요. 주로 C#/.NET을 쓰지만 Java 경험도 인정해요.",
    "headcount": "미기재",
    "first_seen": "2026-11-19T09:10:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1798,7 +1961,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55598731",
    "change": null,
    "deadline_kst": "2026-12-03T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55609967",
@@ -1824,7 +1987,7 @@
    "desc": "대전 유성, 신입~3년, 12/4 마감이에요. 공공기관·기업이 쓰는 ERP를 Java·SQL로 운영하고 기능을 고치거나 새로 만드는 자리예요.",
    "headcount": "미기재",
    "first_seen": "2026-11-19T09:10:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1833,9 +1996,9 @@
    "position": "ERP 시스템 운영 유지보수 및 개발자",
    "role": "ERP 시스템 운영 유지보수 및 개발자",
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55609967",
-   "change": "마감일 변경: 2026-12-18 → 2026-12-04",
+   "change": null,
    "deadline_kst": "2026-12-04T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50375326",
@@ -1861,7 +2024,7 @@
    "desc": "용산, 신입, 12/16 마감이에요. 토목 기술서비스 회사(직원 35명)에서 Java·Python 백엔드와 화면을 선배와 함께 만들고, 토목 AI 분석 서비스를 고도화하는 일에 참여해요.",
    "headcount": "미기재",
    "first_seen": "2026-11-19T09:10:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1872,7 +2035,7 @@
    "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50375326",
    "change": null,
    "deadline_kst": "2026-12-16T23:59:00+09:00",
-   "verify": "1202 재확인: 열림(잡코리아 재시도)"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55565094",
@@ -1898,7 +2061,7 @@
    "desc": "서울 중구, 신입 가능, 1/12 마감이에요. AI 음성봇·챗봇 상담 플랫폼의 백엔드 API를 Python·Java(Spring)로 만들고 RAG 검색엔진 같은 AI 모듈을 상담 앱에 연동하는 자리예요.",
    "headcount": "미기재",
    "first_seen": "2026-11-18T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1909,7 +2072,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55565094",
    "change": null,
    "deadline_kst": "2027-01-12T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55597382",
@@ -1936,7 +2099,7 @@
    "headcount": "미기재",
    "salary": "연봉 4,000만원(표기, 신입 초봉 불확실)",
    "first_seen": "2026-11-18T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1947,7 +2110,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55597382",
    "change": null,
    "deadline_kst": "2026-12-17T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55594623",
@@ -1973,7 +2136,7 @@
    "desc": "인천 부평, 신입, 1/16 마감이에요. 공장 현장에서 쓰는 MES(생산관리) 웹을 React 화면과 Java·Spring Boot API로 개발·유지보수하는 자리라 지금 하는 자동화 일과 이어져요.",
    "headcount": "미기재",
    "first_seen": "2026-11-18T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -1984,7 +2147,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55594623",
    "change": null,
    "deadline_kst": "2027-01-16T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55593798",
@@ -2010,7 +2173,7 @@
    "desc": "성수(성동), 경력무관(신입 가능), 12/17 마감이에요. 홈페이지·사내 업무시스템과 솔루션을 Java 웹으로 개선·개발하고 IT 인프라 운영도 같이 하는 자리예요.",
    "headcount": "미기재",
    "first_seen": "2026-11-18T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -2021,7 +2184,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55593798",
    "change": null,
    "deadline_kst": "2026-12-17T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55597029",
@@ -2047,7 +2210,7 @@
    "desc": "대구 수성구, 신입, 12/17 마감이에요. Java·Spring으로 AI 기반 업무 자동화 기능과 MES·ERP 플랫폼을 만드는 자리이고 신입 멘토링이 있다고 적혀 있어요. 다만 대구 근무이고 급여가 안 적혀 있어요.",
    "headcount": "미기재",
    "first_seen": "2026-11-18T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -2058,7 +2221,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55597029",
    "change": null,
    "deadline_kst": "2026-12-17T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50379640",
@@ -2088,7 +2251,7 @@
     "⚓ 경력연관"
    ],
    "first_seen": "2026-11-18T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -2099,7 +2262,7 @@
    "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50379640",
    "change": null,
    "deadline_kst": "2026-12-17T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림(잡코리아 재시도)"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55581132",
@@ -2125,7 +2288,7 @@
    "desc": "구로, 경력무관, 1/15 마감이에요. Java·Spring·JPA로 웹 시스템을 설계·구현하는 자리이고 정규직과 1년 계약직을 같이 뽑아요. 전형은 서류 뒤 면접 두 번이에요.",
    "headcount": "미기재",
    "first_seen": "2026-11-17T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -2136,7 +2299,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55581132",
    "change": null,
    "deadline_kst": "2027-01-15T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55591283",
@@ -2162,7 +2325,7 @@
    "desc": "구로디지털단지, 신입, 12/17 마감이에요. Java·Spring·MyBatis 위주 웹 개발에 .NET/ASP도 섞여 있는 회사이고 정보처리기사를 우대해요.",
    "headcount": "미기재",
    "first_seen": "2026-11-17T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -2173,7 +2336,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55591283",
    "change": null,
    "deadline_kst": "2026-12-17T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55567831",
@@ -2200,7 +2363,7 @@
    "headcount": "미기재",
    "salary": "연봉 3,000만 원 (사람인 표기)",
    "first_seen": "2026-11-14T09:40:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -2211,7 +2374,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55567831",
    "change": null,
    "deadline_kst": "2027-01-12T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50354817",
@@ -2237,7 +2400,7 @@
    "desc": "강남 논현, 신입, 12/11 마감이에요. Spring 기반 웹 애플리케이션과 배치·REST API 연동을 개발하는 신입 3명 자리이고, LLM/RAG·벡터DB 경험을 우대해요.",
    "headcount": "3명",
    "first_seen": "2026-11-13T09:21:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -2248,7 +2411,7 @@
    "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50354817",
    "change": null,
    "deadline_kst": "2026-12-11T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50341531",
@@ -2274,7 +2437,7 @@
    "desc": "서초, 신입, 1/9 마감이에요. 회사 자체 솔루션의 백엔드 설계·구현과 DB 연동을 Java·Spring으로 하는 자리이고, 웹 화면 개발도 함께 맡아요.",
    "headcount": "미기재",
    "first_seen": "2026-11-12T09:28:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -2285,7 +2448,7 @@
    "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50341531",
    "change": null,
    "deadline_kst": "2027-01-09T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55540906",
@@ -2311,7 +2474,7 @@
    "desc": "성남 야탑, 신입 가능, 12/11 마감이에요. Java·Python으로 기업용 생성형 AI 솔루션과 웹 기반 AI Agent, 데이터 대시보드를 만드는 자리이고 Spring·FastAPI 경험을 우대해요.",
    "headcount": "미기재",
    "first_seen": "2026-11-11T09:24:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -2322,7 +2485,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55540906",
    "change": null,
    "deadline_kst": "2026-12-11T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55538027",
@@ -2348,7 +2511,7 @@
    "desc": "대구 신서혁신도시, 신입, 12/10 마감이에요. 공공기관 웹 시스템을 Java·Spring으로 개발·유지보수하는 자리이고, 야근·회식 강요가 없다고 적혀 있어요.",
    "headcount": "미기재",
    "first_seen": "2026-11-11T09:24:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -2359,7 +2522,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55538027",
    "change": null,
    "deadline_kst": "2026-12-10T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55535808",
@@ -2385,7 +2548,7 @@
    "desc": "가산, 신입, 12/10 마감이에요. MLab 기술연구소에서 Java 백엔드 API와 DB를 맡는 자리이고, AI 도구로 개발하는 방식을 강조해요.",
    "headcount": "1명",
    "first_seen": "2026-11-11T09:24:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -2396,7 +2559,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55535808",
    "change": null,
    "deadline_kst": "2026-12-10T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55535035",
@@ -2422,7 +2585,7 @@
    "desc": "안양 관양동, 신입, 채용 시 마감이에요. 공공기관 대상 SI 개발과 SM 유지관리를 Java 웹으로 하는 자리이고 2명을 뽑아요.",
    "headcount": "2명",
    "first_seen": "2026-11-11T09:24:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -2433,7 +2596,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55535035",
    "change": null,
    "deadline_kst": "채용시",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55514651",
@@ -2459,7 +2622,7 @@
    "desc": "수원(서울·경기 근무), 신입 가능, 12/9 마감이에요. React와 Java로 프론트·백엔드를 같이 하는 SI/SM 자리이고 계약직·정규직 채용이 섞여 있어요.",
    "headcount": "미기재",
    "first_seen": "2026-11-10T09:22:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -2470,7 +2633,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55514651",
    "change": null,
    "deadline_kst": "2026-12-09T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55522356",
@@ -2496,7 +2659,7 @@
    "desc": "대구, 신입, 채용 시 마감이에요. MES·에너지관리(FEMS) 솔루션을 Java·전자정부프레임워크로 개발하고 장비 통신 프로그램도 다뤄요.",
    "headcount": "미기재",
    "first_seen": "2026-11-10T09:22:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -2507,7 +2670,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55522356",
    "change": null,
    "deadline_kst": "채용시",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55516810",
@@ -2533,7 +2696,7 @@
    "desc": "김천혁신도시, 신입 가능, 12/6 마감이에요. 2002년부터 맡아온 한국도로공사 시스템을 Java·웹스퀘어·Oracle로 유지관리하는 SM 자리예요.",
    "headcount": "미기재",
    "first_seen": "2026-11-10T09:22:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -2544,7 +2707,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55516810",
    "change": null,
    "deadline_kst": "2026-12-06T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55495029",
@@ -2571,7 +2734,7 @@
    "salary": "신입 계약연봉 3,500만원(수당/상여 포함)",
    "headcount": "1명",
    "first_seen": "2026-11-09T09:27:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -2582,7 +2745,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55495029",
    "change": null,
    "deadline_kst": "2027-01-04T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55568432",
@@ -2600,7 +2763,7 @@
    "reason": "✅ 코테·필기 없음 · 신입 포함 Java/Kotlin·Spring 서버 운영 개발, 서울",
    "caution": "상세 요강이 이미지라 업무 범위 미확인, 운영·유지보수·기술지원 비중 클 수 있음, 급여 면접 후 결정",
    "first_seen": "2026-10-18T09:38:49+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "category": "기타",
    "role": "시스템 운영 담당 개발자",
    "deadline_kst": "2026-12-13T23:59:00+09:00",
@@ -2614,7 +2777,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "영등포구, 경력 무관(신입 가능), 12/13 마감이에요. Java/Kotlin·Spring으로 서버를 운영·개발하는 자리예요. 상세가 이미지라 업무 범위는 확인이 안 됐고, 운영·기술지원 비중이 클 수 있어요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "영등포구, 경력 무관(신입 가능), 12/13 마감이에요. Java/Kotlin·Spring으로 서버를 운영·개발하는 자리예요. 상세가 이미지라 업무 범위는 확인이 안 됐고, 운영·기술지원 비중이 클 수 있어요.",
    "position": "시스템 운영 담당 개발자 채용공고",
@@ -2624,45 +2787,6 @@
    "no_test": true,
    "process": "서류→1차 유선면접→2차면접",
    "process_source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55568432"
-  },
-  {
-   "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55455964",
-   "company": "플리",
-   "title": "JAVA 서버 프로그래밍 개발자 채용 (신입/경력)",
-   "position": "JAVA 서버 프로그래밍 개발자 (신입/경력)",
-   "job_id": "saramin-55455964",
-   "deadline": "2026-12-02T19:00:00+09:00",
-   "deadline_now": "2026-12-02",
-   "grade": "B",
-   "source": "사람인",
-   "location": "서울 강남구 삼성로100길 23-7",
-   "region": "서울 강남구(삼성중앙역)",
-   "exp_tier": "신입",
-   "experience": "경력무관(신입 지원 가능)",
-   "exp_original": "경력 무관(신입 지원 가능), 학력무관",
-   "stack": "Java, Spring, Spring Boot, JPA, REST API, DB 설계, Git (우대: AWS/GCP, Spring Cloud, Docker, Kubernetes)",
-   "reason": "✅ 코테·필기 없음 · 신입 가능한 Spring Boot/JPA 서버 개발, 서류→면접만 있고 코테 언급 없음 (이전에 마감됐던 플리 공고 재등록)",
-   "caution": "SM/유지보수·기술지원 병행, 급여 면접 후 결정, 회사 규모·서비스 정보 거의 없음",
-   "process": "서류전형→1차면접→2차면접→최종합격",
-   "no_test": true,
-   "process_source": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55455964",
-   "group": "중견",
-   "category": "중견·공공",
-   "role": "JAVA 백엔드",
-   "desc": "강남 삼성중앙역 근처, 신입 가능, 12/2 마감이에요. Spring Boot·JPA로 서버를 개발하고 SM·유지보수와 기술지원도 같이 하는 자리예요. 전형은 서류에 면접 두 번이고 코딩테스트 얘기는 없어요.",
-   "status": "open",
-   "change": null,
-   "new": false,
-   "new_today": false,
-   "never_seen": false,
-   "verify": "1202 재확인: 열림",
-   "ai_integration": false,
-   "headcount": "미기재",
-   "tags": null,
-   "first_seen": "2026-11-03T09:20+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55455964",
-   "한줄설명": "강남 삼성중앙역 근처, 신입 가능, 12/2 마감이에요. Spring Boot·JPA로 서버를 개발하고 SM·유지보수와 기술지원도 같이 하는 자리예요. 전형은 서류에 면접 두 번이고 코딩테스트 얘기는 없어요."
   },
   {
    "company": "솔앤드",
@@ -2694,7 +2818,7 @@
    "new": false,
    "new_today": false,
    "never_seen": false,
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "headcount": "미기재",
    "role": "풀스택 개발자 (Frontend / Backend / Infra)",
    "experience": "경력 무관 (신입 지원 가능)",
@@ -2703,7 +2827,7 @@
    "deadline": "2026-12-03T23:59:00+09:00",
    "deadline_kst": "2026-12-03T23:59:00+09:00",
    "first_seen": "2026-11-06T09:28+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00"
+   "last_seen": "2026-12-03T09:16:00+09:00"
   },
   {
    "company": "유니유니",
@@ -2736,7 +2860,7 @@
    "new": false,
    "new_today": false,
    "never_seen": false,
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "headcount": "미기재",
    "role": "JAVA 백엔드 개발자",
    "experience": "신입 / 경력 2년 이상",
@@ -2745,7 +2869,7 @@
    "deadline": "2026-12-04T23:59:00+09:00",
    "deadline_kst": "2026-12-04T23:59:00+09:00",
    "first_seen": "2026-11-06T09:28+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00"
+   "last_seen": "2026-12-03T09:16:00+09:00"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55501831",
@@ -2754,7 +2878,7 @@
    "job_id": "saramin-55501831",
    "deadline": "2026-12-06T23:59:00+09:00",
    "first_seen": "2026-11-07T09:30:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "사람인",
@@ -2780,7 +2904,7 @@
    "ai_integration": false,
    "no_test": true,
    "change": null,
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55307102",
@@ -2789,7 +2913,7 @@
    "job_id": "saramin-55307102",
    "deadline": "2026-12-15T23:59:00+09:00",
    "first_seen": "2026-10-17T09:29:47+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "사람인",
@@ -2812,7 +2936,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "금천구(가산), 경력 무관(신입 가능), 12/15 마감이에요. Java/JSP·전자정부 프레임워크로 솔루션을 구축·유지보수하는 정규직 공채예요. 급여는 공고에 안 나와 있어요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "금천구(가산), 경력 무관(신입 가능), 12/15 마감이에요. Java/JSP·전자정부 프레임워크로 솔루션을 구축·유지보수하는 정규직 공채예요. 급여는 공고에 안 나와 있어요.",
    "position": "[2026 개발팀 공채] JAVA, JSP 개발자 신입·경력",
@@ -2830,7 +2954,7 @@
    "job_id": "saramin-55323607",
    "deadline": "2026-12-18",
    "first_seen": "2026-10-20T09:15:24+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "scan",
@@ -2849,7 +2973,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "부산, 신입·경력 모두, 12/18 마감이에요. 부산 북구에 있는 회사의 응용 SW 개발 공고를 다시 올린 거예요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "부산, 신입·경력 모두, 12/18 마감이에요. 부산 북구에 있는 회사의 응용 SW 개발 공고를 다시 올린 거예요.",
    "position": "응용 소프트웨어 개발자 신입/경력 (재등록)",
@@ -2869,7 +2993,7 @@
    "job_id": "50212208",
    "deadline": "2026-12-20T23:59:00+09:00",
    "first_seen": "2026-10-22T09:45:44+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "잡코리아",
@@ -2882,7 +3006,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "금천구, 신입, 12/20 마감이에요. 서울소프트 풀스택 공고의 잡코리아판으로 사람인 공고와 같은 자리예요.",
-   "verify": "1202 재확인: 열림(잡코리아 재시도)",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "금천구, 신입, 12/20 마감이에요. 서울소프트 풀스택 공고의 잡코리아판으로 사람인 공고와 같은 자리예요.",
    "new": false,
@@ -2902,7 +3026,7 @@
    "job_id": "55351990",
    "deadline": "2026-12-20",
    "first_seen": "2026-10-22T11:40:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "사람인",
@@ -2918,7 +3042,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "경북 포항시 남구, 신입·경력 모두, 12/20 마감이에요. 포항에서 AI·디지털트윈 SW를 만드는 정규직으로 신입 학사 4,000만원 이상이 명시돼 있어요. Java/Spring 명시는 없고 현장·해외 출장이 있어요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "경북 포항시 남구, 신입·경력 모두, 12/20 마감이에요. 포항에서 AI·디지털트윈 SW를 만드는 정규직으로 신입 학사 4,000만원 이상이 명시돼 있어요. Java/Spring 명시는 없고 현장·해외 출장이 있어요.",
    "new": false,
@@ -2960,7 +3084,7 @@
    "new": false,
    "new_today": false,
    "never_seen": false,
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "headcount": "미기재",
    "role": "WEB(백엔드/프론트엔드) 개발자 — 서울",
    "experience": "경력 무관 (신입 지원 가능)",
@@ -2969,7 +3093,7 @@
    "deadline": "2027-01-01T23:59:00+09:00",
    "deadline_kst": "2027-01-01T23:59:00+09:00",
    "first_seen": "2026-11-06T09:28+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00"
+   "last_seen": "2026-12-03T09:16:00+09:00"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55457467",
@@ -2998,11 +3122,11 @@
    "new": false,
    "new_today": false,
    "first_seen": "2026-11-03T08:45+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "change": null,
    "never_seen": false,
-   "verify": "1202 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55471297",
@@ -3035,12 +3159,12 @@
    "new": false,
    "new_today": false,
    "never_seen": false,
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "headcount": "미기재",
    "tags": null,
    "first_seen": "2026-11-04T09:24+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "한줄설명": "인천 서구에서 C#과 Java/Spring으로 소프트웨어를 개발하는 신입 자리예요. 서류와 면접만 있고 시험은 없어요."
   },
   {
@@ -3050,7 +3174,7 @@
    "job_id": "saramin-55491871",
    "deadline": "2027-01-04T23:59:00+09:00",
    "first_seen": "2026-11-07T09:30:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "사람인",
@@ -3076,7 +3200,7 @@
    "ai_integration": false,
    "no_test": true,
    "change": null,
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "company": "루나르트",
@@ -3109,7 +3233,7 @@
    "new": false,
    "new_today": false,
    "never_seen": false,
-   "verify": "1202 그룹바이 목록·프리더스 기업페이지(WebFetch) 확인: 개발자 신규 공고 없음, 개별 공고는 재확인 불가 — 기존 상태 유지",
+   "verify": "1203 그룹바이 목록·프리더스 기업페이지(WebFetch) 확인: 개발자 신규 공고 없음, 개별 공고는 재확인 불가 — 기존 상태 유지",
    "headcount": "미기재",
    "role": "AI 시스템 개발자 · AI Systems Development",
    "experience": "경력 3년 이하 (개인·팀 프로젝트 경험도 가능)",
@@ -3117,7 +3241,7 @@
    "category": "중견",
    "deadline": "상시",
    "first_seen": "2026-11-06T09:28+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00"
+   "last_seen": "2026-12-03T09:16:00+09:00"
   },
   {
    "company": "루나르트",
@@ -3151,7 +3275,7 @@
    "new": false,
    "new_today": false,
    "never_seen": false,
-   "verify": "1202 그룹바이 목록·프리더스 기업페이지(WebFetch) 확인: 개발자 신규 공고 없음, 개별 공고는 재확인 불가 — 기존 상태 유지",
+   "verify": "1203 그룹바이 목록·프리더스 기업페이지(WebFetch) 확인: 개발자 신규 공고 없음, 개별 공고는 재확인 불가 — 기존 상태 유지",
    "headcount": "미기재",
    "role": "AX 엔지니어 · AI Product Development",
    "experience": "경력 전체 (프론트 또는 백엔드 실무 역량)",
@@ -3159,7 +3283,7 @@
    "category": "중견",
    "deadline": "상시",
    "first_seen": "2026-11-06T09:28+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00"
+   "last_seen": "2026-12-03T09:16:00+09:00"
   },
   {
    "url": "https://www.wanted.co.kr/wd/390781",
@@ -3168,7 +3292,7 @@
    "job_id": "lumentera-be-junior-w390781",
    "deadline": "마감 미표기(상시)",
    "first_seen": "2026-10-12T09:35:18+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "원티드",
@@ -3183,7 +3307,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "강남구, 신입·경력 모두, 상시 채용(채용되면 마감)이에요. 주문·결제·정산 플랫폼 백엔드를 Node.js(NestJS)로 하는 신입 자리예요. Java가 아니고 운영 이슈 대응 비중이 커요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "강남구, 신입·경력 모두, 상시 채용(채용되면 마감)이에요. 주문·결제·정산 플랫폼 백엔드를 Node.js(NestJS)로 하는 신입 자리예요. Java가 아니고 운영 이슈 대응 비중이 커요.",
    "new": false,
@@ -3202,7 +3326,7 @@
    "job_id": "groupby-7244",
    "deadline": null,
    "first_seen": "2026-11-07T09:30:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "그룹바이",
@@ -3228,7 +3352,7 @@
    "ai_integration": true,
    "no_test": true,
    "change": null,
-   "verify": "1202 그룹바이 목록·프리더스 기업페이지(WebFetch) 확인: 개발자 신규 공고 없음, 개별 공고는 재확인 불가 — 기존 상태 유지"
+   "verify": "1203 그룹바이 목록·프리더스 기업페이지(WebFetch) 확인: 개발자 신규 공고 없음, 개별 공고는 재확인 불가 — 기존 상태 유지"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55457536",
@@ -3237,7 +3361,7 @@
    "job_id": "saramin-55457536",
    "deadline": null,
    "first_seen": "2026-11-07T09:30:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "사람인",
@@ -3263,7 +3387,7 @@
    "ai_integration": false,
    "no_test": true,
    "change": null,
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55210732",
@@ -3272,7 +3396,7 @@
    "job_id": "saramin-55210732",
    "deadline": null,
    "first_seen": "2026-11-07T09:30:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "사람인",
@@ -3298,7 +3422,7 @@
    "ai_integration": false,
    "no_test": true,
    "change": null,
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55413390",
@@ -3327,11 +3451,11 @@
    "new": false,
    "new_today": false,
    "never_seen": false,
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "headcount": "미기재",
    "first_seen": "2026-10-29T09:23+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55413390",
    "한줄설명": "강서구 본사, 신입 2명, 채용 시 마감이에요. 셀프체크인·셀프백드랍·공용여객처리 같은 공항 시스템을 Java/Spring Boot와 전자정부 프레임워크로 개발·유지보수하는 자리예요. 실제 근무는 한국공항공사·인천공항 같은 사업 현장이에요.",
    "no_test": true,
@@ -3347,7 +3471,7 @@
    "job_id": "greeting-whitecube-231969",
    "deadline": null,
    "first_seen": "2026-10-21T09:27:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "화이트큐브 채용(그리팅)/Pathsdog",
@@ -3368,7 +3492,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "강남구, 경력 무관(신입 가능), 상시 채용(채용되면 마감)이에요. 습관 챌린지 앱 챌린저스의 크롤링 백엔드 자리예요. Python·FastAPI·Playwright 중심이라 Java/Spring과는 거리가 있고 크롤러 경험을 원해요.",
-   "verify": "1202 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지",
+   "verify": "1203 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지",
    "ai_integration": false,
    "한줄설명": "강남구, 경력 무관(신입 가능), 상시 채용(채용되면 마감)이에요. 습관 챌린지 앱 챌린저스의 크롤링 백엔드 자리예요. Python·FastAPI·Playwright 중심이라 Java/Spring과는 거리가 있고 크롤러 경험을 원해요.",
    "position": "[챌린저스] 백엔드 개발자(Web Scraping)",
@@ -3386,7 +3510,7 @@
    "job_id": "humonlab-be-ai-saas-202607",
    "deadline": null,
    "first_seen": "2026-09-10T09:45:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "그룹바이/직행 집계",
@@ -3395,7 +3519,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "신입·경력 모두, 상시 채용(채용되면 마감)이에요. 교육용 AI SaaS를 만드는 회사로, Netflix DGS(GraphQL) 기반 API 설계·운영과 인증·트래픽 제어 같은 서비스 앞단을 맡아요. 자사 서비스 백엔드라 제품 개발 느낌이 강해요.",
-   "verify": "1202 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지",
+   "verify": "1203 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지",
    "ai_integration": false,
    "한줄설명": "신입·경력 모두, 상시 채용(채용되면 마감)이에요. 교육용 AI SaaS를 만드는 회사로, Netflix DGS(GraphQL) 기반 API 설계·운영과 인증·트래픽 제어 같은 서비스 앞단을 맡아요. 자사 서비스 백엔드라 제품 개발 느낌이 강해요.",
    "new": false,
@@ -3435,7 +3559,7 @@
    "deadline": "2026-12-19T23:59:00+09:00",
    "process_source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55621385",
    "first_seen": "2026-11-20T09:25:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -3446,7 +3570,48 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55621385",
    "change": null,
    "deadline_kst": "2026-12-19T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
+  },
+  {
+   "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55732770",
+   "company": "에스엠하이플러스",
+   "title": "[SMHIPLUS] 백엔드 엔지니어 (Back-end Engineer)",
+   "job_id": "saramin-55732770",
+   "deadline_now": "2026-12-09",
+   "deadline": "2026-12-09T23:59:00+09:00",
+   "grade": "B",
+   "source": "사람인(원티드 동시 게시)",
+   "exp_tier": "1~3년",
+   "exp_original": "경력 2~5년, 대졸(4년제)↑, 사원·대리",
+   "region": "서울 서대문구(신촌역)",
+   "stack": "Java/Kotlin, Spring Boot, PostgreSQL·Oracle, SQL 튜닝, 트랜잭션·동시성 제어, Kafka(우대), AWS",
+   "group": "금융",
+   "category": "금융",
+   "no_test": true,
+   "process": "서류전형 → 1차 면접 → 인성검사 → 2차 면접 → 처우협의 → 최종합격",
+   "process_source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55732770",
+   "headcount": "미기재",
+   "salary": null,
+   "reason": "SM그룹 하이패스 카드 1위 회사의 충전·결제 금융 백엔드로 Java/Spring Boot·동시성·정산 업무가 핀테크 방향과 딱 맞고 코테·필기 없음",
+   "caution": "경력 2년 이상 요구라 신입 지원 시 서류 필터 가능 · 인성검사 있음 · 급여 면접 후 결정",
+   "desc": "신촌, 경력 2~5년, 12/9 마감이에요. 하이패스 선불카드 1위 SM하이플러스의 모바일 앱 충전·결제·정산 백엔드를 Java·Spring Boot로 만들고 PG·금융기관 연동을 맡아요.",
+   "ai_integration": false,
+   "tags": [
+    "✅ 코테·필기 없음"
+   ],
+   "first_seen": "2026-12-03T09:16:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
+   "status": "open",
+   "new": true,
+   "new_today": true,
+   "never_seen": true,
+   "한줄설명": "신촌, 경력 2~5년, 12/9 마감이에요. 하이패스 선불카드 1위 SM하이플러스의 모바일 앱 충전·결제·정산 백엔드를 Java·Spring Boot로 만들고 PG·금융기관 연동을 맡아요.",
+   "position": "[SMHIPLUS] 백엔드 엔지니어 (Back-end Engineer)",
+   "role": "[SMHIPLUS] 백엔드 엔지니어 (Back-end Engineer)",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55732770",
+   "change": null,
+   "deadline_kst": "2026-12-09T23:59:00+09:00",
+   "verify": "1203 신규 확인"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55718794",
@@ -3474,10 +3639,10 @@
    "ai_integration": true,
    "tags": [],
    "first_seen": "2026-12-02T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
-   "new": true,
-   "new_today": true,
+   "new": false,
+   "new_today": false,
    "never_seen": true,
    "한줄설명": "판교·방배·정자 중 확정 예정, 경력 1년 이상, 12/31 마감이에요. Java·Spring으로 LLM 서비스 기능을 만들고 쿠버네티스 환경에서 배포·운영하는 자리인데 운영 업무 비중이 커요.",
    "position": "AI 서비스 개발·운영 담당자 모집 (경력 1년 이상)",
@@ -3485,7 +3650,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55718794",
    "change": null,
    "deadline_kst": "2026-12-31T23:59:00+09:00",
-   "verify": "1202 신규 확인"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55629898",
@@ -3511,7 +3676,7 @@
    "ai_integration": false,
    "process_source": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55629898",
    "first_seen": "2026-11-21T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -3522,44 +3687,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55629898",
    "change": null,
    "deadline_kst": "2026-12-31T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
-  },
-  {
-   "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55619582",
-   "company": "스마트코어",
-   "title": "백엔드 개발자 [경력 1년 이상 5년 이하]",
-   "job_id": "saramin-55619582",
-   "deadline_now": "2026-12-19",
-   "grade": "B",
-   "source": "사람인",
-   "exp_tier": "1~3년",
-   "exp_original": "경력 1~5년",
-   "region": "서울 금천구(가산 대륭포스트타워6차)",
-   "stack": "Java · Spring Boot · MyBatis/JPA · PostgreSQL/MariaDB/Oracle · REST API · Git · (우대) eGovFrame·Docker",
-   "group": "중견",
-   "no_test": true,
-   "process": "서류 → 1차면접 → 최종합격",
-   "reason": "공공기관·기업 웹시스템 Java/Spring Boot 백엔드, 스택이 현우 기술과 거의 같음",
-   "caution": "경력 1년↑ 요구(신입 지원 시 서류 필터 가능) · 공공 SI/SM 성격 · 급여 면접 후 결정",
-   "desc": "가산, 경력 1~5년, 12/19 마감이에요. 공공기관·기업용 웹 시스템을 Java·Spring Boot·MyBatis/JPA로 만들고 유지보수하는 작은 회사 백엔드 자리예요. 코딩테스트 없이 서류→면접이에요.",
-   "headcount": "미기재",
-   "ai_integration": false,
-   "category": "중견",
-   "deadline": "2026-12-19T23:59:00+09:00",
-   "process_source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55619582",
-   "first_seen": "2026-11-20T09:25:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
-   "status": "open",
-   "new": false,
-   "new_today": false,
-   "never_seen": true,
-   "한줄설명": "가산, 경력 1~5년, 12/19 마감이에요. 공공기관·기업용 웹 시스템을 Java·Spring Boot·MyBatis/JPA로 만들고 유지보수하는 작은 회사 백엔드 자리예요. 코딩테스트 없이 서류→면접이에요.",
-   "position": "백엔드 개발자 [경력 1년 이상 5년 이하]",
-   "role": "백엔드 개발자 [경력 1년 이상 5년 이하]",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55619582",
-   "change": null,
-   "deadline_kst": "2026-12-19T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55501794",
@@ -3585,7 +3713,7 @@
    "desc": "여의도, 경력 2~3년, 12/06 마감이에요. Java/Spring 자사 금융 플랫폼의 백엔드 API와 JSP 웹, Flutter 앱까지 맡는 풀스택이에요.",
    "headcount": "0명(미기재)",
    "first_seen": "2026-11-08T09:30:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -3596,7 +3724,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55501794",
    "change": null,
    "deadline_kst": "2026-12-06T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55481744",
@@ -3605,7 +3733,7 @@
    "job_id": "saramin-55481744",
    "deadline": "2026-12-04T23:59:00+09:00",
    "first_seen": "2026-11-07T09:30:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "사람인",
@@ -3631,7 +3759,7 @@
    "ai_integration": true,
    "no_test": true,
    "change": null,
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55504317",
@@ -3640,7 +3768,7 @@
    "job_id": "saramin-55504317",
    "deadline": "2026-12-06T23:59:00+09:00",
    "first_seen": "2026-11-07T09:30:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "사람인",
@@ -3666,7 +3794,7 @@
    "ai_integration": true,
    "no_test": true,
    "change": null,
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55342908",
@@ -3675,7 +3803,7 @@
    "job_id": "saramin-55342908",
    "deadline": "2026-12-19T23:59:00+09:00",
    "first_seen": "2026-11-07T09:30:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "사람인",
@@ -3701,7 +3829,7 @@
    "ai_integration": false,
    "no_test": true,
    "change": null,
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.wanted.co.kr/wd/37473",
@@ -3710,7 +3838,7 @@
    "job_id": "wanted-37473",
    "deadline": null,
    "first_seen": "2026-11-07T09:30:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "원티드",
@@ -3736,7 +3864,7 @@
    "ai_integration": false,
    "no_test": true,
    "change": null,
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.wanted.co.kr/wd/394480",
@@ -3762,13 +3890,13 @@
    "position": "커머스 백엔드 개발자 (Spring Boot, 2~4년)",
    "ai_integration": false,
    "first_seen": "2026-10-27T09:27+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "change": null,
    "new": false,
    "new_today": false,
    "never_seen": false,
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "link": "https://www.wanted.co.kr/wd/394480",
    "한줄설명": "구로, 2~4년, 상시 채용이에요. 해외 고객에게 한국 상품을 파는 역직구 커머스 Kfriday의 백엔드를 Spring Boot·AWS로 맡아요. 개발팀이 4명뿐이에요.",
    "no_test": true,
@@ -3782,7 +3910,7 @@
    "job_id": "bucketplace-168634",
    "deadline": "상시",
    "first_seen": "2026-10-24T09:50+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "공식 채용(그리팅)",
@@ -3799,7 +3927,7 @@
    "new_today": false,
    "new": false,
    "never_seen": false,
-   "verify": "1202 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지",
+   "verify": "1203 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지",
    "position": "Backend Engineer, Ads (전문연구요원 가능)",
    "link": "https://bucketplace.career.greetinghr.com/ko/o/168634",
    "region": "서울 서초구(삼성생명 서초타워)",
@@ -3832,7 +3960,7 @@
    "caution": "경력 1년↑ 요구라 신입 서류 필터 가능 · 계약직 3개월 후 정규 전환 · Python 비중도 큼 · 공고 이미지엔 '채용 시 마감' 표기",
    "desc": "과천, 경력 1년↑, 12/20 마감(재게시)이에요. 교육 플랫폼 기업 퍼브에서 Spring AI·Python으로 RAG 검색과 AI Agent 실행 API 같은 AI 서비스 백엔드를 만들어요.",
    "first_seen": "2026-11-08T09:30:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -3843,7 +3971,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55631788",
    "change": null,
    "deadline_kst": "2026-12-20T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55275885",
@@ -3861,13 +3989,13 @@
    "source": "사람인",
    "tag": "🤖 AI연동",
    "first_seen": "2026-10-22T16:25:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "tags": [
     "AI연동"
    ],
    "deadline_now": "2026-12-12",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "desc": "구로(재택 가능), 신입 가능(경력 3~10년 병기), 12/12 마감이에요. 케이비드와 같은 주소·같은 요강의 입찰·조달 데이터 웹서비스 자리로 Java/Spring·LLM 연동을 우대해요.",
    "new_today": false,
    "ai_integration": true,
@@ -3890,7 +4018,7 @@
    "job_id": "55363457",
    "deadline": "2026-12-21",
    "first_seen": "2026-10-22T11:40:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "사람인",
@@ -3906,7 +4034,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "영등포구(KB국민은행 여의도전산센터), 경력 무관(신입 가능), 12/21 마감이에요. KB국민은행 여의도 전산센터에 상주하며 금융 SI/SM을 Java 웹으로 해요. 정규·계약·프리랜서가 섞여 있고 경력자를 더 원하는 느낌이에요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "영등포구(KB국민은행 여의도전산센터), 경력 무관(신입 가능), 12/21 마감이에요. KB국민은행 여의도 전산센터에 상주하며 금융 SI/SM을 Java 웹으로 해요. 정규·계약·프리랜서가 섞여 있고 경력자를 더 원하는 느낌이에요.",
    "new": false,
@@ -3934,13 +4062,13 @@
    "caution": "서류에서 실무 Spring 경험 요구될 수 있음",
    "status": "open",
    "first_seen": "2026-10-09T10:28:27+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "deadline_now": "상시",
    "group": "중견",
    "new_today": false,
    "never_seen": false,
    "desc": "영등포구 여의도, 신입·경력 모두, 상시 채용(채용되면 마감)이에요. 여의도에서 Spring Boot(Kotlin/Java)·PostgreSQL로 백엔드를 해요. 실무 Spring 경험을 원하는 문구가 있어요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "영등포구 여의도, 신입·경력 모두, 상시 채용(채용되면 마감)이에요. 여의도에서 Spring Boot(Kotlin/Java)·PostgreSQL로 백엔드를 해요. 실무 Spring 경험을 원하는 문구가 있어요.",
    "new": false,
@@ -3951,6 +4079,84 @@
    "no_test": true,
    "process": "서류→실무면접→(필요시)2차면접",
    "process_source": "https://www.wanted.co.kr/wd/351104"
+  },
+  {
+   "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55732147",
+   "company": "투씨에스지",
+   "title": "[FE/BE] 개발자(신입,경력) 채용 (재등록)",
+   "job_id": "saramin-55732147",
+   "deadline_now": "2027-01-01",
+   "deadline": "2027-01-01T23:59:00+09:00",
+   "grade": "B",
+   "source": "사람인",
+   "exp_tier": "신입",
+   "exp_original": "신입·경력 10년↓(차장급 이하), 대졸(4년제)↑",
+   "region": "서울 구로구(구로디지털단지)",
+   "stack": "Java(Spring), Golang, Docker",
+   "group": "중견",
+   "category": "중견",
+   "no_test": false,
+   "process": "서류전형 → 코딩·문제해결 테스트 → 1차면접 → 2차면접 → 최종합격",
+   "process_source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55732147",
+   "headcount": "미기재",
+   "salary": null,
+   "reason": "Java/Spring 서버 개발이 있는 보안 솔루션(DLP/DRM) 신입 자리이고, 어제 닫힌 공고가 1/1 마감으로 다시 올라옴",
+   "caution": "적당한 수준의 코딩·문제해결 테스트 있음 · FE/BE 혼재 모집 · 급여 면접 후 결정",
+   "desc": "구로, 신입·경력, 1/1 마감이에요. 어제 일찍 닫혔던 투씨에스지 FE/BE 공고가 다시 올라왔고, DLP/DRM 보안 솔루션을 Java Spring·Golang으로 만들어요.",
+   "ai_integration": false,
+   "tags": [],
+   "first_seen": "2026-12-03T09:16:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
+   "status": "open",
+   "new": true,
+   "new_today": true,
+   "never_seen": true,
+   "한줄설명": "구로, 신입·경력, 1/1 마감이에요. 어제 일찍 닫혔던 투씨에스지 FE/BE 공고가 다시 올라왔고, DLP/DRM 보안 솔루션을 Java Spring·Golang으로 만들어요.",
+   "position": "[FE/BE] 개발자(신입,경력) 채용 (재등록)",
+   "role": "[FE/BE] 개발자(신입,경력) 채용 (재등록)",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55732147",
+   "change": null,
+   "deadline_kst": "2027-01-01T23:59:00+09:00",
+   "verify": "1203 신규 확인"
+  },
+  {
+   "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55731728",
+   "company": "아이비에스",
+   "title": "[청주] 웹(JAVA)개발자 (재등록)",
+   "job_id": "saramin-55731728",
+   "deadline_now": "2027-01-03",
+   "deadline": "2027-01-03T23:59:00+09:00",
+   "grade": "B",
+   "source": "사람인",
+   "exp_tier": "신입",
+   "exp_original": "경력무관(신입포함), 대졸(2,3년제)↑",
+   "region": "충북 청주시 흥덕구(SK하이닉스 등 상주, 본사 대전)",
+   "stack": "Java, Spring, Spring Boot, JPA, JavaScript, React, Redux, REST API, MSA, Jenkins",
+   "group": "중견",
+   "category": "중견",
+   "no_test": false,
+   "process": null,
+   "process_source": null,
+   "headcount": "미기재",
+   "salary": null,
+   "reason": "신입 가능 Spring Boot·REST API·MSA 풀스택 웹 개발이고, 어제 닫힌 공고가 1/3 마감으로 다시 올라옴",
+   "caution": "근무지 청주(비수도권)·고객사 상주/파견 성격 · 급여 미기재 · 전형 미기재",
+   "desc": "청주, 신입, 1/3 마감이에요. 어제 닫혔던 아이비에스 청주 웹 개발 공고가 다시 올라왔고, SK하이닉스 등 고객사에 상주하며 Java·Spring Boot·React로 웹 시스템을 만들어요. 기숙사와 식사를 줘요.",
+   "ai_integration": false,
+   "tags": [],
+   "first_seen": "2026-12-03T09:16:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
+   "status": "open",
+   "new": true,
+   "new_today": true,
+   "never_seen": true,
+   "한줄설명": "청주, 신입, 1/3 마감이에요. 어제 닫혔던 아이비에스 청주 웹 개발 공고가 다시 올라왔고, SK하이닉스 등 고객사에 상주하며 Java·Spring Boot·React로 웹 시스템을 만들어요. 기숙사와 식사를 줘요.",
+   "position": "[청주] 웹(JAVA)개발자 (재등록)",
+   "role": "[청주] 웹(JAVA)개발자 (재등록)",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55731728",
+   "change": null,
+   "deadline_kst": "2027-01-03T23:59:00+09:00",
+   "verify": "1203 신규 확인"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55718107",
@@ -3978,10 +4184,10 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-12-02T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
-   "new": true,
-   "new_today": true,
+   "new": false,
+   "new_today": false,
    "never_seen": true,
    "한줄설명": "가산, 신입, 12/11 마감이에요. 메일·클라우드 서비스 회사에서 Java 웹앱 개발과 서비스 운영·고객 기술지원을 같이 하는 자리이고 포트폴리오가 필수예요.",
    "position": "[신입/경력] 클라우드 서비스 개발·운영 엔지니어 (재등록)",
@@ -3989,7 +4195,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55718107",
    "change": null,
    "deadline_kst": "2026-12-11T23:59:00+09:00",
-   "verify": "1202 신규 확인"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55720070",
@@ -4017,10 +4223,10 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-12-02T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
-   "new": true,
-   "new_today": true,
+   "new": false,
+   "new_today": false,
    "never_seen": true,
    "한줄설명": "관악, 신입·경력, 1/30 마감이에요. 모바일 웹 솔루션을 유지보수하는 정규직 개발자 공고이고, 사람인 태그상 Java·Spring Boot·Node.js를 써요.",
    "position": "[신입/경력] 모바일 웹 솔루션 유지보수 개발자 정규직 채용",
@@ -4028,7 +4234,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55720070",
    "change": null,
    "deadline_kst": "2027-01-30T23:59:00+09:00",
-   "verify": "1202 신규 확인"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55715692",
@@ -4056,10 +4262,10 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-12-02T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
-   "new": true,
-   "new_today": true,
+   "new": false,
+   "new_today": false,
    "never_seen": true,
    "한줄설명": "강동, 신입·경력, 12/31 마감이에요. SI 회사의 2027년 상반기 웹개발자 공채이고 Java·React·SQL을 쓰는 것으로 태그돼 있어요. 재택근무 가능이라고 적혀 있어요.",
    "position": "2027년 상반기 SI사업본부 웹개발자 공채 [정규직] [신입/경력]",
@@ -4067,7 +4273,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55715692",
    "change": null,
    "deadline_kst": "2026-12-31T23:59:00+09:00",
-   "verify": "1202 신규 확인"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.wanted.co.kr/wd/401302",
@@ -4095,10 +4301,10 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-12-02T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
-   "new": true,
-   "new_today": true,
+   "new": false,
+   "new_today": false,
    "never_seen": true,
    "한줄설명": "강남 삼성동, 신입~3년, 12/31 마감이에요. 건강검진 관리 앱·웹 서비스의 REST API 서버를 Java·Spring Boot·JPA로 개발하고 운영하는 자리예요.",
    "position": "백엔드 (Backend)개발자 (재등록)",
@@ -4106,7 +4312,7 @@
    "link": "https://www.wanted.co.kr/wd/401302",
    "change": null,
    "deadline_kst": "2026-12-31T23:59:00+09:00",
-   "verify": "1202 신규 확인"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55718582",
@@ -4134,10 +4340,10 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-12-02T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
-   "new": true,
-   "new_today": true,
+   "new": false,
+   "new_today": false,
    "never_seen": true,
    "한줄설명": "판교, 신입 가능, 1/30 마감이에요. 공장 설비 데이터를 모으고 AI와 연결하는 제조 AI 스타트업이고 연봉 3,500만원이 적혀 있어요. Java보다는 Python 계열이에요.",
    "position": "[SW Engineer] 함께 성장할 동료를 구합니다 (재등록)",
@@ -4145,7 +4351,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55718582",
    "change": null,
    "deadline_kst": "2027-01-30T23:59:00+09:00",
-   "verify": "1202 신규 확인"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55706416",
@@ -4173,7 +4379,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-12-01T09:15:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -4184,7 +4390,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55706416",
    "change": null,
    "deadline_kst": "2026-12-13T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55681041",
@@ -4212,7 +4418,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-12-01T09:15:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -4223,7 +4429,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55681041",
    "change": null,
    "deadline_kst": "2026-12-08T17:00:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50448220",
@@ -4251,7 +4457,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-12-01T09:15:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -4262,7 +4468,7 @@
    "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50448220",
    "change": null,
    "deadline_kst": "채용 시 마감",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50455729",
@@ -4290,7 +4496,7 @@
    "ai_integration": true,
    "tags": [],
    "first_seen": "2026-12-01T09:15:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -4301,7 +4507,7 @@
    "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50455729",
    "change": null,
    "deadline_kst": "2026-12-30T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55700241",
@@ -4329,7 +4535,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-11-30T09:17:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -4340,7 +4546,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55700241",
    "change": null,
    "deadline_kst": "2026-12-13T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55699745",
@@ -4368,7 +4574,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-11-30T09:17:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -4379,7 +4585,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55699745",
    "change": null,
    "deadline_kst": "2026-12-29T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55687021",
@@ -4407,7 +4613,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-11-28T09:29:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -4418,7 +4624,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55687021",
    "change": null,
    "deadline_kst": "2026-12-31T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55687743",
@@ -4446,7 +4652,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-11-28T09:29:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -4457,7 +4663,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55687743",
    "change": null,
    "deadline_kst": "2026-12-31T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55693764",
@@ -4485,7 +4691,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-11-28T09:29:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -4496,7 +4702,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55693764",
    "change": null,
    "deadline_kst": "채용시 마감",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55693260",
@@ -4524,7 +4730,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-11-28T09:29:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -4535,46 +4741,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55693260",
    "change": null,
    "deadline_kst": "2026-12-17T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
-  },
-  {
-   "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55687086",
-   "company": "강릉아산병원",
-   "title": "강릉아산병원 2027년 의료정보개발팀 사무직(전산) 모집(정규직)",
-   "job_id": "saramin-55687086",
-   "deadline_now": "2026-12-02",
-   "deadline": "2026-12-02T23:59:00+09:00",
-   "grade": "B",
-   "source": "사람인",
-   "exp_tier": "신입",
-   "exp_original": "경력무관(신입포함), 대졸↑",
-   "region": "강원 강릉시",
-   "stack": "사람인 직무태그: Java, .NET, C#, OracleDB (상세는 이미지)",
-   "group": "공채·대기업",
-   "category": "공채·대기업",
-   "no_test": false,
-   "process": null,
-   "process_source": null,
-   "headcount": "미기재",
-   "salary": null,
-   "reason": "아산병원 계열 의료정보개발팀 정규직 전산, 신입 가능",
-   "caution": "강릉 근무(지방, 연봉 미기재) · .NET/C# 혼재 · 12/2(수) 10:00 마감 · 상세 원문 이미지 확인 필요",
-   "desc": "강릉, 신입 가능, 12/2 오전 10시 마감이에요. 아산병원 계열 병원의 의료정보(병원 전산) 개발팀 정규직이고, Java·.NET·Oracle을 써요.",
-   "ai_integration": false,
-   "tags": [],
-   "first_seen": "2026-11-28T09:29:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
-   "status": "open",
-   "new": false,
-   "new_today": false,
-   "never_seen": true,
-   "한줄설명": "강릉, 신입 가능, 12/2 오전 10시 마감이에요. 아산병원 계열 병원의 의료정보(병원 전산) 개발팀 정규직이고, Java·.NET·Oracle을 써요.",
-   "position": "강릉아산병원 2027년 의료정보개발팀 사무직(전산) 모집(정규직)",
-   "role": "강릉아산병원 2027년 의료정보개발팀 사무직(전산) 모집(정규직)",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55687086",
-   "change": null,
-   "deadline_kst": "2026-12-02T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55682424",
@@ -4602,7 +4769,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-11-27T09:24:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -4613,7 +4780,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55682424",
    "change": null,
    "deadline_kst": "2026-12-18T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55678358",
@@ -4641,7 +4808,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-11-27T09:24:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -4652,7 +4819,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55678358",
    "change": null,
    "deadline_kst": "상시",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55641236",
@@ -4680,7 +4847,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-11-27T09:24:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -4691,7 +4858,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55641236",
    "change": null,
    "deadline_kst": "2026-12-23T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55668945",
@@ -4719,7 +4886,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-11-26T09:12:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -4730,7 +4897,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55668945",
    "change": null,
    "deadline_kst": "2026-12-31T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.wanted.co.kr/wd/399854",
@@ -4760,7 +4927,7 @@
     "신입가능(경력성향)"
    ],
    "first_seen": "2026-11-25T09:11:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -4771,7 +4938,7 @@
    "link": "https://www.wanted.co.kr/wd/399854",
    "change": null,
    "deadline_kst": "2026-12-09T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55655395",
@@ -4799,7 +4966,7 @@
    "salary": "연봉 3,000만원",
    "tags": [],
    "first_seen": "2026-11-25T09:11:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -4810,7 +4977,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55655395",
    "change": null,
    "deadline_kst": "2026-12-24T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50413585",
@@ -4838,7 +5005,7 @@
    "salary": null,
    "tags": [],
    "first_seen": "2026-11-25T09:11:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -4849,7 +5016,7 @@
    "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50413585",
    "change": null,
    "deadline_kst": "2026-12-23T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55642236",
@@ -4877,7 +5044,7 @@
    "salary": null,
    "tags": [],
    "first_seen": "2026-11-24T09:26:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -4888,7 +5055,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55642236",
    "change": null,
    "deadline_kst": "2026-12-06T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55636599",
@@ -4915,7 +5082,7 @@
    "ai_integration": false,
    "process_source": "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=55636599",
    "first_seen": "2026-11-21T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -4926,7 +5093,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55636599",
    "change": null,
    "deadline_kst": null,
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55619868",
@@ -4953,7 +5120,7 @@
    "deadline": "2026-12-19T23:59:00+09:00",
    "process_source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55619868",
    "first_seen": "2026-11-20T09:25:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -4964,7 +5131,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55619868",
    "change": null,
    "deadline_kst": "2026-12-19T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55615207",
@@ -4990,7 +5157,7 @@
    "desc": "동탄, 신입 가능, 12/19 마감이에요. 웹 서비스를 프론트부터 백엔드·배포까지 만드는 풀스택 자리이고 Spring Boot·JPA·AWS 경험을 우대해요. 외주 프로젝트 경험을 우대하는 걸 보면 에이전시 성격이 있을 수 있어요.",
    "headcount": "미기재",
    "first_seen": "2026-11-19T09:10:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -5001,7 +5168,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55615207",
    "change": null,
    "deadline_kst": "2026-12-19T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55609662",
@@ -5027,7 +5194,7 @@
    "desc": "경남 양산, 신입, 12/4 마감이에요. 사내 ERP를 Java·Spring으로 개발하고 IT 운영도 함께 맡는 자리예요. 상세 내용은 이미지라 원문을 열어 봐야 해요.",
    "headcount": "미기재",
    "first_seen": "2026-11-19T09:10:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -5038,7 +5205,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55609662",
    "change": null,
    "deadline_kst": "2026-12-04T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55611588",
@@ -5066,12 +5233,12 @@
    "desc": "마포, 경력무관(신입 가능), 채용 시 마감이에요. 호텔 운영 시스템(PMS)과 여러 예약 채널을 잇는 예약·재고·결제 서비스를 Kotlin/Java Spring Boot로 API부터 화면까지 만드는 자리예요. 11/18에 닫혔던 사람인 공고가 다시 올라왔어요.",
    "headcount": "미기재",
    "first_seen": "2026-09-23T09:20:30+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
    "never_seen": false,
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "change": null,
    "한줄설명": "마포, 경력무관(신입 가능), 채용 시 마감이에요. 호텔 운영 시스템(PMS)과 여러 예약 채널을 잇는 예약·재고·결제 서비스를 Kotlin/Java Spring Boot로 API부터 화면까지 만드는 자리예요. 11/18에 닫혔던 사람인 공고가 다시 올라왔어요.",
    "position": "[바카티오] Software Engineer — 사람인 재게시",
@@ -5101,7 +5268,7 @@
    "desc": "서초, 신입, 12/17 마감이에요. EAI·FEP·Tibco 같은 시스템 연계 솔루션을 다루는 신입 엔지니어 자리이고 Java 개발 경험을 우대해요. 상세 내용이 이미지라 원문 확인이 필요해요.",
    "headcount": "미기재",
    "first_seen": "2026-11-18T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -5112,7 +5279,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55597240",
    "change": null,
    "deadline_kst": "2026-12-17T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55586954",
@@ -5139,7 +5306,7 @@
    "headcount": "미기재",
    "salary": "연봉 4,000만원",
    "first_seen": "2026-11-17T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -5150,7 +5317,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55586954",
    "change": null,
    "deadline_kst": "2026-12-16T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.wanted.co.kr/wd/398542",
@@ -5176,7 +5343,7 @@
    "desc": "영등포, 0~4년, 상시 채용이에요. 개인사업자 AI 세금신고 앱 쌤157의 서버를 Java·RDBMS로 개발·운영하는 자리예요. 투자 127억 원 핀테크 스타트업이고 포트폴리오·GitHub 제출이 필수예요.",
    "headcount": "미기재",
    "first_seen": "2026-11-17T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -5187,7 +5354,7 @@
    "link": "https://www.wanted.co.kr/wd/398542",
    "change": null,
    "deadline_kst": "상시",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55582044",
@@ -5213,7 +5380,7 @@
    "desc": "과천, 신입, 12/16 마감이에요. 제목은 AI 개발자인데 실제로는 Java로 웹 애플리케이션과 업무 시스템을 만들고 유지보수하는 SI 자리예요. 실무 테스트가 있어요.",
    "headcount": "미기재",
    "first_seen": "2026-11-17T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -5224,7 +5391,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55582044",
    "change": null,
    "deadline_kst": "2026-12-16T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50356618",
@@ -5250,7 +5417,7 @@
    "desc": "가산, 신입·경력, 12/18 마감이에요. 공군 훈련기 훈련체계 개발로 시작한 국방 SI·항공 IT 회사(51~300명)에서 Java 웹을 개발하는 자리예요. 세부 업무는 원문에서 확인이 필요해요.",
    "headcount": "미기재",
    "first_seen": "2026-11-16T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -5261,7 +5428,7 @@
    "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50356618",
    "change": null,
    "deadline_kst": "2026-12-18T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55548373",
@@ -5287,7 +5454,7 @@
    "desc": "구로, 신입, 채용 시 마감이에요. 개발사업본부에서 자산관리솔루션 프로젝트의 Java(Spring) 웹 애플리케이션을 개발하는 사원 자리예요.",
    "headcount": "미기재",
    "first_seen": "2026-11-12T09:28:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -5298,7 +5465,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55548373",
    "change": null,
    "deadline_kst": "채용시",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55518455",
@@ -5325,7 +5492,7 @@
    "headcount": "미기재",
    "salary": "신입 계약연봉 3,500만원(수당/상여 포함)",
    "first_seen": "2026-11-10T09:22:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -5336,7 +5503,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55518455",
    "change": null,
    "deadline_kst": "2027-01-08T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55517895",
@@ -5363,7 +5530,7 @@
    "headcount": "미기재",
    "salary": "연봉 3,000만원",
    "first_seen": "2026-11-10T09:22:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -5374,7 +5541,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55517895",
    "change": null,
    "deadline_kst": "2026-12-09T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55517722",
@@ -5400,7 +5567,7 @@
    "desc": "문정, 신입 가능, 12/9 마감이에요. Spring·MySQL 백엔드와 React 프론트를 함께 하는 솔루션 풀스택 자리이고, AI Agent 프로젝트 경험을 우대해요.",
    "headcount": "미기재",
    "first_seen": "2026-11-10T09:22:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -5411,7 +5578,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55517722",
    "change": null,
    "deadline_kst": "2026-12-09T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55525772",
@@ -5437,7 +5604,7 @@
    "desc": "용인 수지, 신입, 채용 시 마감이에요. 제조·제약 스마트팩토리 MES 솔루션을 Java/Spring과 Vue로 개발하는 자리예요.",
    "headcount": "미기재",
    "first_seen": "2026-11-10T09:22:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -5448,80 +5615,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55525772",
    "change": null,
    "deadline_kst": "채용시",
-   "verify": "1202 재확인: 열림"
-  },
-  {
-   "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55471057",
-   "company": "아이비에스",
-   "title": "[청주] 웹(JAVA)개발자 (재등록)",
-   "job_id": "saramin-55471057",
-   "deadline": "2026-12-06T23:59:00+09:00",
-   "deadline_now": "2026-12-06",
-   "grade": "B",
-   "source": "사람인",
-   "exp_tier": "신입",
-   "exp_original": "경력무관(신입포함), 전문학사 이상",
-   "region": "충북 청주시 흥덕구(SK하이닉스 등 상주)",
-   "stack": "Java, Spring, Spring Boot, JavaScript, React, Redux, REST API, MSA, Jenkins, Ajax",
-   "group": "중견",
-   "category": "중견",
-   "no_test": false,
-   "ai_integration": false,
-   "reason": "신입 가능 · Spring Boot·REST API·MSA 풀스택 웹 개발",
-   "caution": "근무지 청주(비수도권)·고객사 상주/파견 성격 · 급여 미기재 · 본사 대전",
-   "desc": "청주, 신입 가능, 12/6 마감이에요. SK하이닉스 등 청주 현장에서 Java/Spring Boot·React로 웹 시스템을 풀스택 개발하는 자리예요. 기숙사 제공이 적혀 있어요.",
-   "headcount": "미기재",
-   "first_seen": "2026-11-09T09:27:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
-   "status": "open",
-   "new": false,
-   "new_today": false,
-   "never_seen": true,
-   "한줄설명": "청주, 신입 가능, 12/6 마감이에요. SK하이닉스 등 청주 현장에서 Java/Spring Boot·React로 웹 시스템을 풀스택 개발하는 자리예요. 기숙사 제공이 적혀 있어요.",
-   "position": "[청주] 웹(JAVA)개발자 (재등록)",
-   "role": "[청주] 웹(JAVA)개발자 (재등록)",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55471057",
-   "change": null,
-   "deadline_kst": "2026-12-06T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
-  },
-  {
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50362575",
-   "company": "아람북스",
-   "title": "[신입] Java/Spring 웹 개발자",
-   "job_id": "jobkorea-50362575",
-   "deadline": "2026-12-13T23:59:00+09:00",
-   "first_seen": "2026-10-17T09:29:47+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
-   "status": "open",
-   "grade": "B",
-   "source": "잡코리아",
-   "location": "경기 광주시",
-   "experience": "신입",
-   "exp_tier": "신입",
-   "stack": "Spring Boot, MyBatis, MySQL/MariaDB, JSP/jQuery, PHP",
-   "reason": "자사 ERP Spring Boot·MyBatis 백엔드 신입",
-   "caution": "1명, PHP 홈페이지 병행, 경기 광주",
-   "category": "기타",
-   "role": "[신입] Java/Spring 웹 개발자",
-   "deadline_kst": "2026-12-13T23:59:00+09:00",
-   "note": "10/17 아침 수집, 오늘 미재확인",
-   "new": false,
-   "headcount": "미기재",
-   "group": "중견",
-   "verified_1021": "2026-10-21 17:2x KST 재확인: 열림",
-   "deadline_now": "2026-12-13",
-   "new_today": false,
-   "never_seen": false,
-   "desc": "경기 광주시, 신입, 12/13 마감이에요. 자사 ERP를 Spring Boot·MyBatis로 개발하는 1명 채용이에요. PHP 홈페이지도 같이 봐야 해요.",
-   "verify": "1202 재확인: 열림",
-   "ai_integration": false,
-   "한줄설명": "경기 광주시, 신입, 12/13 마감이에요. 자사 ERP를 Spring Boot·MyBatis로 개발하는 1명 채용이에요. PHP 홈페이지도 같이 봐야 해요.",
-   "position": "[신입] Java/Spring 웹 개발자",
-   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50362575",
-   "region": "경기 광주시",
-   "change": null,
-   "process_source": "https://www.jobkorea.co.kr/Recruit/GI_Read/50362575"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55419424",
@@ -5530,7 +5624,7 @@
    "job_id": "saramin-55419424",
    "deadline": "2026-12-18T23:59:00+09:00",
    "first_seen": "2026-09-21T09:11:33+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "사람인",
@@ -5547,7 +5641,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "강서구 마곡, 신입·경력(1~3년), 12/18 마감이에요. 10/30 마감이던 씨에스쉐어링 AX 본부 주니어 개발자 공고가 다시 올라와 마감이 11/27로 늘었어요. Java/Spring 태그가 붙어 있고 포트폴리오를 같이 내야 해요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": true,
    "한줄설명": "강서구 마곡, 신입·경력(1~3년), 12/18 마감이에요. 10/30 마감이던 씨에스쉐어링 AX 본부 주니어 개발자 공고가 다시 올라와 마감이 11/27로 늘었어요. Java/Spring 태그가 붙어 있고 포트폴리오를 같이 내야 해요.",
    "new": false,
@@ -5575,13 +5669,13 @@
    "caution": "Java 여부 미표기, C/C++ 가능성 확인",
    "status": "open",
    "first_seen": "2026-10-11T09:18:10+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "deadline_now": "2026-12-31",
    "group": "금융",
    "new_today": false,
    "never_seen": false,
    "desc": "영등포구, 경력 무관(신입 가능), 12/31 마감이에요. 증권 금융IT 서버를 개발하는 정규직 공고예요. Java인지는 안 적혀 있고 C/C++일 수 있어요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "영등포구, 경력 무관(신입 가능), 12/31 마감이에요. 증권 금융IT 서버를 개발하는 정규직 공고예요. Java인지는 안 적혀 있고 C/C++일 수 있어요.",
    "new": false,
@@ -5597,9 +5691,9 @@
    "company": "위니언",
    "title": "풀스택 개발자 (경력무관)",
    "job_id": "saramin-55465768",
-   "deadline": "2026-12-03T23:59:00+09:00",
+   "deadline": "2027-01-02T23:59:00+09:00",
    "first_seen": "2026-11-07T09:30:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "사람인",
@@ -5607,7 +5701,7 @@
    "role": "풀스택 개발자 (경력무관)",
    "position": "풀스택 개발자 (경력무관)",
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55465768",
-   "deadline_kst": "2026-12-03T23:59:00+09:00",
+   "deadline_kst": "2027-01-02T23:59:00+09:00",
    "new": false,
    "new_today": false,
    "never_seen": false,
@@ -5617,15 +5711,15 @@
    "exp_original": "경력무관(신입포함)",
    "reason": "경력무관 SpringBoot 풀스택",
    "caution": "상세 요강(iframe) 일부 미확인 — 지원 전 본문 확인",
-   "deadline_now": "2026-12-03",
+   "deadline_now": "2027-01-02",
    "desc": "강남, 경력무관, 12/03 마감. SpringBoot 풀스택.",
    "한줄설명": "강남, 경력무관, 12/03 마감. SpringBoot 풀스택.",
    "stack": "Java/SpringBoot/JPA/Redis/AWS",
    "region": "서울 강남구",
    "ai_integration": false,
    "no_test": false,
-   "change": null,
-   "verify": "1202 재확인: 열림"
+   "change": "마감일 변경: 2026-12-03 → 2027-01-02",
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55466712",
@@ -5656,13 +5750,13 @@
    "new": false,
    "new_today": false,
    "never_seen": false,
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "headcount": "미기재",
    "tags": null,
    "no_test": false,
    "first_seen": "2026-11-04T09:24+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "한줄설명": "Java로 회사 시스템끼리 데이터를 주고받게 연결하는 EAI를 개발하는 신입 자리예요. 상반기에 마감됐던 공고가 하반기로 다시 올라왔어요."
   },
   {
@@ -5695,12 +5789,12 @@
    "new": false,
    "new_today": false,
    "never_seen": false,
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "headcount": "미기재",
    "tags": null,
    "no_test": false,
    "first_seen": "2026-11-05T09:19+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "한줄설명": "도봉구에 있는 XR 운영 플랫폼 스타트업의 신입 백엔드 자리예요. Spring과 Node로 XR 기기와 AI 모듈을 연결하는 서버를 만들고, 한 명만 뽑아요. 회사가 TIPS 과제에 선정된 R&D 중심 팀이에요."
   },
   {
@@ -5708,7 +5802,7 @@
    "company": "정연엔터테인먼트",
    "title": "AI 음악 플랫폼 주니어 개발자",
    "job_id": "saramin-55480457",
-   "deadline_now": "2026-12-04",
+   "deadline_now": "2027-01-03",
    "grade": "B",
    "source": "사람인",
    "location": "경기 의정부시",
@@ -5725,61 +5819,22 @@
    "role": "AI 음악 플랫폼 백엔드",
    "process": "서류전형→1차면접→2차면접→최종합격",
    "desc": "의정부에 있는 AI 음악 플랫폼 회사의 주니어 백엔드 자리예요. 서비스 API를 만들고 AI 모델을 서비스에 연결하며 Python이나 Java 중 편한 걸로 지원해요. 연봉 4,200만원이 적혀 있지만 경력 조건이 섞여 있어요.",
-   "deadline": "2026-12-04T23:59:00+09:00",
+   "deadline": "2027-01-03T23:59:00+09:00",
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55480457",
    "position": "AI 음악 플랫폼 주니어 개발자",
    "status": "open",
-   "change": null,
+   "change": "마감일 변경: 2026-12-04 → 2027-01-03",
    "new": false,
    "new_today": false,
    "never_seen": false,
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "headcount": "미기재",
    "tags": null,
    "no_test": false,
    "first_seen": "2026-11-05T09:19+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "한줄설명": "의정부에 있는 AI 음악 플랫폼 회사의 주니어 백엔드 자리예요. 서비스 API를 만들고 AI 모델을 서비스에 연결하며 Python이나 Java 중 편한 걸로 지원해요. 연봉 4,200만원이 적혀 있지만 경력 조건이 섞여 있어요."
-  },
-  {
-   "company": "투씨에스지",
-   "position": "[FE/BE] 개발자 — DLP/DRM BSOne",
-   "title": "[FE/BE] 개발자(신입,경력) 채용(매주 금요일 Refresh Day)",
-   "source": "사람인",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55484600",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55484600",
-   "job_id": "saramin-55484600",
-   "region": "서울 구로디지털단지",
-   "exp_tier": "신입",
-   "exp_original": "신입/경력 (차장급 이하)",
-   "stack": "Java(Spring), Golang, Docker",
-   "deadline_now": "2026-12-04",
-   "grade": "B",
-   "reason": "Java/Spring·Golang FE/BE · DLP 솔루션 · 신입 가능",
-   "caution": "이메일·현장 코딩/문제해결 테스트 있음(코테 태그 없음), 스택·급여 상세 면접 확인",
-   "desc": "구로, 신입·경력, 12/4 마감이에요. DLP/DRM 솔루션 BSOne의 FE/BE를 Java Spring·Golang으로 만들어요. 서류 뒤 코딩·문제해결 테스트가 있어요.",
-   "한줄설명": "구로, 신입·경력, 12/4 마감이에요. DLP/DRM 솔루션 BSOne의 FE/BE를 Java Spring·Golang으로 만들어요. 서류 뒤 코딩·문제해결 테스트가 있어요.",
-   "group": "중견",
-   "ai_integration": false,
-   "no_test": false,
-   "process": "이력서→이메일 코딩/문제해결 테스트→현장 코딩+실무면접→임원면접",
-   "tags": [],
-   "status": "open",
-   "change": null,
-   "new": false,
-   "new_today": false,
-   "never_seen": false,
-   "verify": "1202 재확인: 열림",
-   "headcount": "미기재",
-   "role": "[FE/BE] 개발자 — DLP/DRM BSOne",
-   "experience": "신입/경력 (차장급 이하)",
-   "location": "서울 구로디지털단지",
-   "category": "중견",
-   "deadline": "2026-12-04T23:59:00+09:00",
-   "deadline_kst": "2026-12-04T23:59:00+09:00",
-   "first_seen": "2026-11-06T09:28+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55494254",
@@ -5788,7 +5843,7 @@
    "job_id": "saramin-55494254",
    "deadline": "2026-12-05T23:59:00+09:00",
    "first_seen": "2026-11-07T09:30:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "사람인",
@@ -5814,7 +5869,7 @@
    "ai_integration": false,
    "no_test": false,
    "change": null,
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55210365",
@@ -5823,7 +5878,7 @@
    "job_id": "zetalux-java-spring-55210365",
    "deadline": "2026-12-05T23:59:00+09:00",
    "first_seen": "2026-10-07T09:23:29+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "사람인",
@@ -5837,7 +5892,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "경기 성남시 수정구, 신입·경력 모두, 12/5 마감이에요. Java/Spring 백엔드를 신입·경력 모두 뽑는 공고예요. 정규직·기간제가 섞여 있고 상세가 이미지라 회사·업무는 확인이 필요해요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "경기 성남시 수정구, 신입·경력 모두, 12/5 마감이에요. Java/Spring 백엔드를 신입·경력 모두 뽑는 공고예요. 정규직·기간제가 섞여 있고 상세가 이미지라 회사·업무는 확인이 필요해요.",
    "new": false,
@@ -5854,7 +5909,7 @@
    "job_id": "saramin-55503841",
    "deadline": "2026-12-06T23:59:00+09:00",
    "first_seen": "2026-11-07T09:30:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "사람인",
@@ -5880,7 +5935,7 @@
    "ai_integration": false,
    "no_test": false,
    "change": null,
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50132731",
@@ -5889,7 +5944,7 @@
    "job_id": "linesoft-mes-mcs-50132731",
    "deadline": "2026-12-07",
    "first_seen": "2026-10-12T09:35:18+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "잡코리아",
@@ -5904,7 +5959,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "경기 화성시, 신입·경력 모두, 12/7 마감이에요. 화성에서 스마트팩토리 MES/MCS를 C#·Java로 만드는 12명 규모 회사예요. 지방·해외 근무 가능자를 우대해요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "경기 화성시, 신입·경력 모두, 12/7 마감이에요. 화성에서 스마트팩토리 MES/MCS를 C#·Java로 만드는 12명 규모 회사예요. 지방·해외 근무 가능자를 우대해요.",
    "new": false,
@@ -5920,7 +5975,7 @@
    "job_id": "jobkorea-50178635",
    "deadline": "2026-12-14T23:59:00+09:00",
    "first_seen": "2026-10-17T09:29:47+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "잡코리아",
@@ -5935,7 +5990,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "성동구, 신입·경력 모두, 12/14 마감이에요. 오픈시스 전자정부 Java 웹 공고의 잡코리아판으로 사람인 공고와 같은 자리예요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "성동구, 신입·경력 모두, 12/14 마감이에요. 오픈시스 전자정부 Java 웹 공고의 잡코리아판으로 사람인 공고와 같은 자리예요.",
    "new": false,
@@ -5951,7 +6006,7 @@
    "job_id": "saramin-55364035",
    "deadline": "2026-12-21T23:59:00+09:00",
    "first_seen": "2026-10-23T09:40:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "잡코리아",
@@ -5970,7 +6025,7 @@
    "never_seen": false,
    "ai_integration": false,
    "한줄설명": "송파, 신입·경력, 12/21 마감이에요. 문서중앙화(DCS) 솔루션 회사에서 Java/Spring 웹으로 솔루션 커스터마이징·기능 개발·운영지원을 하고, 연봉 4,000만원 이상이 적혀 있어요. 고객사 프로젝트 성격이 있고 예전 공고엔 손코딩 필기가 있었어요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "new": false,
    "position": "DCS개발/운영지원본부 (신입/경력) 개발자 모집",
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55364035",
@@ -5983,7 +6038,7 @@
    "job_id": "ahnlab-lab-always-2026",
    "deadline": "2026-12-31T23:59:00+09:00",
    "first_seen": "2026-10-22T11:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "Pathsdog/잡코리아",
@@ -5996,7 +6051,7 @@
    "reason": "안랩 연구소 상시채용(백엔드 포함)",
    "caution": "상시 풀 채용, 포지션별 요건 원문 확인",
    "desc": "신입·경력 모두, 12/31 마감이에요. 안랩 연구소 상시채용으로 백엔드 개발이 포함돼 있어요. 포지션별 요건은 원문을 확인하세요.",
-   "verify": "1202 재확인: 열림(잡코리아 재시도)",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "신입·경력 모두, 12/31 마감이에요. 안랩 연구소 상시채용으로 백엔드 개발이 포함돼 있어요. 포지션별 요건은 원문을 확인하세요.",
    "new": false,
@@ -6033,11 +6088,11 @@
    "new": false,
    "new_today": false,
    "first_seen": "2026-11-03T08:45+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "change": null,
    "never_seen": false,
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55480829",
@@ -6068,13 +6123,13 @@
    "new": false,
    "new_today": false,
    "never_seen": false,
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "headcount": "미기재",
    "tags": null,
    "no_test": false,
    "first_seen": "2026-11-05T09:19+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "한줄설명": "서초에 있는 회사의 신입·주니어 백엔드 자리예요. HTTP, DB, 비동기 같은 기본기와 직접 만들어 배포한 프로젝트를 중요하게 봐요. 쓰는 언어는 공고 이미지 안에 있어요."
   },
   {
@@ -6093,14 +6148,14 @@
    "alt_url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55172932",
    "exp_raw": "경력무관",
    "first_seen": "2026-10-13T09:31:16+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "deadline_now": "상시",
    "group": "중견",
    "new_today": false,
    "never_seen": false,
    "desc": "영등포구, 신입, 10/31 마감이에요. 협업툴 플로우의 웹 기능 개발과 엔터프라이즈 고객사 구축을 같이 해요. Java·REST를 쓰고 프론트·백 겸업에 고객 이슈 대응이 있어요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "영등포구, 신입, 10/31 마감이에요. 협업툴 플로우의 웹 기능 개발과 엔터프라이즈 고객사 구축을 같이 해요. Java·REST를 쓰고 프론트·백 겸업에 고객 이슈 대응이 있어요.",
    "new": false,
@@ -6124,13 +6179,13 @@
    "source": "메가존 Careers",
    "tag": "🤖 AI연동",
    "first_seen": "2026-10-22T16:25:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "tags": [
     "AI연동"
    ],
    "deadline_now": "채용시 마감",
-   "verify": "1202 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지",
+   "verify": "1203 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지",
    "desc": "경기 과천, 경력 무관(신입 가능), 채용 시 마감이에요. 메가존클라우드 관계사 알파코드에서 LLM·Vision AI API를 연동한 서비스를 Java·Node 등으로 개발해요. 3개월 평가 계약직 뒤 정규직 전환 구조예요.",
    "new_today": false,
    "ai_integration": true,
@@ -6174,7 +6229,7 @@
    "new": false,
    "new_today": false,
    "never_seen": false,
-   "verify": "1202 그룹바이 목록·프리더스 기업페이지(WebFetch) 확인: 개발자 신규 공고 없음, 개별 공고는 재확인 불가 — 기존 상태 유지",
+   "verify": "1203 그룹바이 목록·프리더스 기업페이지(WebFetch) 확인: 개발자 신규 공고 없음, 개별 공고는 재확인 불가 — 기존 상태 유지",
    "headcount": "미기재",
    "role": "Full Stack Developer (신입/경력/전문연구요원 가능)",
    "experience": "제목 신입/경력 · 목록 경력 1~10년",
@@ -6182,7 +6237,7 @@
    "category": "중견",
    "deadline": "상시",
    "first_seen": "2026-11-06T09:28+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00"
+   "last_seen": "2026-12-03T09:16:00+09:00"
   },
   {
    "grade": "B",
@@ -6200,7 +6255,7 @@
    "caution": "울산·인턴, 채용시 마감",
    "status": "open",
    "first_seen": "2026-10-11T09:18:10+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "new_today": false,
    "new": false,
    "change": null,
@@ -6213,7 +6268,7 @@
    "한줄설명": "울산, 인턴, 채용 시 마감이에요. 고려아연 계열 IT 회사에서 Spring·MySQL로 제조 현장 시스템을 개발하는 인턴이에요. 제조·자동화 경험과 잘 맞지만 근무지가 울산이에요.",
    "never_seen": false,
    "ai_integration": false,
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55253733",
@@ -6242,11 +6297,11 @@
    "new": false,
    "new_today": false,
    "first_seen": "2026-11-03T08:45+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "change": null,
    "never_seen": false,
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.wanted.co.kr/wd/182714",
@@ -6255,7 +6310,7 @@
    "job_id": "eglobal-be-server-182714",
    "deadline": null,
    "first_seen": "2026-09-17T09:25:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "원티드",
@@ -6269,7 +6324,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "강남구, 신입, 상시 채용(채용되면 마감)이에요. 금융·공공 암호화 제품을 만드는 회사의 신입 서버 개발자예요. Java와 C/C++로 암복호화 모듈을 다뤄서 Spring 웹서비스와는 결이 달라요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "강남구, 신입, 상시 채용(채용되면 마감)이에요. 금융·공공 암호화 제품을 만드는 회사의 신입 서버 개발자예요. Java와 C/C++로 암복호화 모듈을 다뤄서 Spring 웹서비스와는 결이 달라요.",
    "new": false,
@@ -6308,13 +6363,13 @@
    "new": false,
    "new_today": false,
    "never_seen": false,
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "headcount": "미기재",
    "tags": null,
    "no_test": false,
    "first_seen": "2026-11-05T09:19+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "한줄설명": "송파에 있는 회사의 신입 가능 백엔드 자리예요. IoT 플랫폼과 B2B 시스템 API, 구매·판매 주문 관리 기능을 개발해요. 쓰는 언어는 공고에 안 나와 있어요."
   },
   {
@@ -6332,14 +6387,14 @@
    "region": "서울 종로구",
    "exp_raw": "New Grad (2026·2027 졸업)",
    "first_seen": "2026-10-13T09:31:16+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "deadline_now": "상시",
    "group": "공채·대기업",
    "new_today": false,
    "never_seen": false,
    "desc": "종로구, 신입, 상시 채용(채용되면 마감)이에요. 팔란티어의 고객사 배치형 엔지니어(FDE) 신입 자리예요. Java 등 언어 하나면 되지만 비즈니스 영어가 필수고 Spring 백엔드와는 결이 달라요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "종로구, 신입, 상시 채용(채용되면 마감)이에요. 팔란티어의 고객사 배치형 엔지니어(FDE) 신입 자리예요. Java 등 언어 하나면 되지만 비즈니스 영어가 필수고 Spring 백엔드와는 결이 달라요.",
    "new": false,
@@ -6378,7 +6433,7 @@
    "new": false,
    "new_today": false,
    "never_seen": false,
-   "verify": "1202 그룹바이 목록·프리더스 기업페이지(WebFetch) 확인: 개발자 신규 공고 없음, 개별 공고는 재확인 불가 — 기존 상태 유지",
+   "verify": "1203 그룹바이 목록·프리더스 기업페이지(WebFetch) 확인: 개발자 신규 공고 없음, 개별 공고는 재확인 불가 — 기존 상태 유지",
    "headcount": "미기재",
    "role": "AI 개발자 · AX 담당자",
    "experience": "경력무관",
@@ -6386,7 +6441,7 @@
    "category": "중견",
    "deadline": "채용시",
    "first_seen": "2026-11-06T09:28+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00"
+   "last_seen": "2026-12-03T09:16:00+09:00"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55481683",
@@ -6395,7 +6450,7 @@
    "job_id": "saramin-55481683",
    "deadline": null,
    "first_seen": "2026-11-07T09:30:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "사람인",
@@ -6421,7 +6476,7 @@
    "ai_integration": true,
    "no_test": false,
    "change": null,
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://jobs.lever.co/zoyi/fbe11a2f-63e3-4cae-b2e5-68f94886cb06",
@@ -6439,7 +6494,7 @@
    "reason": "탄탄한 B2B SaaS, Java 레거시 API 운영·개선 + CS 기본기 중시",
    "caution": "신규 서비스는 Go 기본, 사전기술·라이브코딩 포함 다단계 인터뷰, 신입 명시 아님",
    "first_seen": "2026-10-18T09:38:49+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "category": "기타",
    "role": "Software Engineer(Backend)",
    "deadline_kst": "상시",
@@ -6452,13 +6507,52 @@
    "new_today": false,
    "never_seen": false,
    "desc": "강남구, 경력, 상시 채용(채용되면 마감)이에요. 채널톡을 만드는 B2B SaaS 회사로, Java 레거시 API를 운영·개선하고 신규 서비스는 Go로 만들어요. 라이브코딩 포함 인터뷰가 여러 단계고 신입 명시 공고는 아니에요.",
-   "verify": "1202 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지",
+   "verify": "1203 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지",
    "ai_integration": false,
    "한줄설명": "강남구, 경력, 상시 채용(채용되면 마감)이에요. 채널톡을 만드는 B2B SaaS 회사로, Java 레거시 API를 운영·개선하고 신규 서비스는 Go로 만들어요. 라이브코딩 포함 인터뷰가 여러 단계고 신입 명시 공고는 아니에요.",
    "position": "Software Engineer (Backend 포함, 주니어~시니어)",
    "link": "https://jobs.lever.co/zoyi/fbe11a2f-63e3-4cae-b2e5-68f94886cb06",
    "region": "서울 강남구",
    "change": null
+  },
+  {
+   "url": "https://www.wanted.co.kr/wd/401505",
+   "company": "한국신용데이터(KCD)",
+   "title": "[탐색플랫폼실] Product Engineer",
+   "job_id": "wanted-401505",
+   "deadline_now": "상시",
+   "deadline": "상시",
+   "grade": "B",
+   "source": "원티드",
+   "exp_tier": "1~3년",
+   "exp_original": "서비스 개발 실무 경력 1~5년",
+   "region": "서울 강남구(테헤란로)",
+   "stack": "Java, Kotlin, Spring Framework, MySQL, AWS · 검색·추천·알림·LLM 기반 기능",
+   "group": "금융",
+   "category": "금융",
+   "no_test": false,
+   "process": null,
+   "process_source": null,
+   "headcount": "미기재",
+   "salary": null,
+   "reason": "캐시노트 운영사의 탐색 플랫폼 PE로 Java/Kotlin·Spring 스택에 LLM 기반 기능까지 붙이는 자리라 AI연동 백엔드 방향과 맞음",
+   "caution": "실무 경력 1년 이상 요구(신입 지원 시 서류 필터 가능) · 기획·프론트까지 넘나드는 PE 역할 · 전형·급여 미기재",
+   "desc": "강남, 경력 1~5년, 상시 채용이에요. 소상공인 앱 캐시노트의 지원사업·점포거래 탐색 서비스를 Java·Kotlin·Spring으로 만들고 검색·추천·LLM 기능을 붙이는 제품 개발자 자리예요.",
+   "ai_integration": true,
+   "tags": [],
+   "first_seen": "2026-12-03T09:16:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
+   "status": "open",
+   "new": true,
+   "new_today": true,
+   "never_seen": true,
+   "한줄설명": "강남, 경력 1~5년, 상시 채용이에요. 소상공인 앱 캐시노트의 지원사업·점포거래 탐색 서비스를 Java·Kotlin·Spring으로 만들고 검색·추천·LLM 기능을 붙이는 제품 개발자 자리예요.",
+   "position": "[탐색플랫폼실] Product Engineer",
+   "role": "[탐색플랫폼실] Product Engineer",
+   "link": "https://www.wanted.co.kr/wd/401505",
+   "change": null,
+   "deadline_kst": "상시",
+   "verify": "1203 신규 확인"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55718818",
@@ -6486,10 +6580,10 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-12-02T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
-   "new": true,
-   "new_today": true,
+   "new": false,
+   "new_today": false,
    "never_seen": true,
    "한줄설명": "인천 남동구, 경력 1~5년, 12/31 마감이에요. 공장 자율주행 로봇과 상위 관제·MES 시스템을 MQTT·REST로 잇는 소프트웨어를 만드는 자리라 지금 하는 자동화 일과 가까워요.",
    "position": "스마트팩토리 로봇관제 S/W 개발자",
@@ -6497,7 +6591,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55718818",
    "change": null,
    "deadline_kst": "2026-12-31T23:59:00+09:00",
-   "verify": "1202 신규 확인"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55718251",
@@ -6525,10 +6619,10 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-12-02T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
-   "new": true,
-   "new_today": true,
+   "new": false,
+   "new_today": false,
    "never_seen": true,
    "한줄설명": "수원 영통, 경력 2년 이상, 12/31 마감이에요. MES·대시보드 같은 제조 솔루션을 Spring Boot와 React로 기획부터 배포까지 맡는 자리예요.",
    "position": "Product Engineer (2년 이상)",
@@ -6536,7 +6630,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55718251",
    "change": null,
    "deadline_kst": "2026-12-31T23:59:00+09:00",
-   "verify": "1202 신규 확인"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55692390",
@@ -6564,7 +6658,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-11-28T09:29:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -6575,7 +6669,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55692390",
    "change": null,
    "deadline_kst": "2027-01-26T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55682727",
@@ -6603,7 +6697,7 @@
    "ai_integration": true,
    "tags": [],
    "first_seen": "2026-11-27T09:24:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -6614,7 +6708,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55682727",
    "change": null,
    "deadline_kst": "2027-01-25T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.wanted.co.kr/wd/399567",
@@ -6639,7 +6733,7 @@
    "ai_integration": false,
    "tags": [],
    "first_seen": "2026-11-23T09:12:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -6650,7 +6744,7 @@
    "link": "https://www.wanted.co.kr/wd/399567",
    "change": null,
    "deadline_kst": "상시",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55606889",
@@ -6676,7 +6770,7 @@
    "desc": "여의도, 경력 1~5년, 12/17 마감이에요. 상장회사용 IR·주주관리 SaaS와 주주우대 서비스를 Java·Spring Boot와 Vue로 만들고 증권사·PG사 API를 연동하는 자리예요.",
    "headcount": "미기재",
    "first_seen": "2026-11-19T09:10:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -6687,7 +6781,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55606889",
    "change": null,
    "deadline_kst": "2026-12-17T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.wanted.co.kr/wd/396993",
@@ -6711,7 +6805,7 @@
    "desc": "가산, 경력 1~4년, 12/31 마감이에요. 방문요양 ERP를 운영하면서 Spring Boot·Vue.js 차세대 버전으로 옮기는 풀스택 자리예요.",
    "headcount": "미기재",
    "first_seen": "2026-11-09T09:27:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -6722,7 +6816,7 @@
    "link": "https://www.wanted.co.kr/wd/396993",
    "change": null,
    "deadline_kst": "2026-12-31T23:59:00+09:00",
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://groupby.kr/positions/11621",
@@ -6731,7 +6825,7 @@
    "job_id": "groupby-11621",
    "deadline": "미기재",
    "first_seen": "2026-11-05T09:50+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "그룹바이",
@@ -6747,7 +6841,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "교육용 AI SaaS의 GraphQL API·인증·데이터 처리 백엔드 고도화·운영.",
-   "verify": "1202 그룹바이 목록·프리더스 기업페이지(WebFetch) 확인: 개발자 신규 공고 없음, 개별 공고는 재확인 불가 — 기존 상태 유지",
+   "verify": "1203 그룹바이 목록·프리더스 기업페이지(WebFetch) 확인: 개발자 신규 공고 없음, 개별 공고는 재확인 불가 — 기존 상태 유지",
    "ai_integration": false,
    "한줄설명": "교육용 AI SaaS의 GraphQL API·인증·데이터 처리 백엔드 고도화·운영.",
    "position": "[신입/경력] 백엔드 개발자 (교육용 AI SaaS)",
@@ -6780,20 +6874,20 @@
    "role": "백엔드 개발자",
    "position": "백엔드 개발자(1~3년)",
    "first_seen": "2026-10-26T09:15+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "change": null,
    "new": false,
    "new_today": false,
    "never_seen": false,
    "ai_integration": false,
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55625795",
    "한줄설명": "강서구 외, 1~3년, 12/22 마감이에요. 10/23에 마감됐던 에스피코리아 백엔드 자리가 다시 올라왔어요. Java/Kotlin·MySQL·AWS로 서비스를 만들고, 정보처리기사가 필수예요."
   },
   {
    "first_seen": "2026-10-15T09:26:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "url": "https://www.wanted.co.kr/wd/392217",
    "company": "더즌(dozn)",
@@ -6808,7 +6902,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "경력 1~3년, 12/31 마감이에요. 펌뱅킹·가상계좌 같은 금융 연동 서비스를 하는 회사로, 금융기관 연동 개발·어드민·배치 운영을 맡아요. Java/Spring 기반인데 관련 경력 1년 이상을 요구해요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "경력 1~3년, 12/31 마감이에요. 펌뱅킹·가상계좌 같은 금융 연동 서비스를 하는 회사로, 금융기관 연동 개발·어드민·배치 운영을 맡아요. Java/Spring 기반인데 관련 경력 1년 이상을 요구해요.",
    "new": false,
@@ -6822,51 +6916,13 @@
    "change": null
   },
   {
-   "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55470736",
-   "company": "에프디(주) (만나컴퍼니)",
-   "title": "커머스 백엔드 개발자 (Spring Boot)",
-   "job_id": "saramin-55470736",
-   "deadline_now": "2026-12-02",
-   "grade": "B",
-   "source": "사람인(점핏)",
-   "location": "서울 구로구",
-   "region": "서울 구로구",
-   "exp_tier": "1~3년",
-   "experience": "2~4년 요구(신입 지원 가능 여부 불명)",
-   "exp_original": "경력 2~4년",
-   "stack": "Java, Spring Boot, Spring Security, JUnit, MariaDB, PostgreSQL, TypeScript",
-   "reason": "현재 쓰는 Java/Spring Boot 스택과 거의 같은 커머스 백엔드",
-   "caution": "경력 2년 이상 요구라 신입은 서류 통과가 어려울 수 있음",
-   "group": "중견",
-   "category": "중견·공공",
-   "role": "커머스 백엔드",
-   "process": "미확인",
-   "desc": "구로에서 커머스 서비스의 백엔드를 Java·Spring Boot로 개발하는 자리예요. 경력 2~4년을 찾고 있어서 신입에게는 문턱이 있어요.",
-   "deadline": "2026-12-02T23:59:00+09:00",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55470736",
-   "position": "커머스 백엔드 개발자 (Spring Boot)",
-   "status": "open",
-   "change": null,
-   "new": false,
-   "new_today": false,
-   "never_seen": false,
-   "verify": "1202 재확인: 열림",
-   "ai_integration": false,
-   "headcount": "미기재",
-   "tags": null,
-   "no_test": false,
-   "first_seen": "2026-11-04T09:24+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
-   "한줄설명": "구로에서 커머스 서비스의 백엔드를 Java·Spring Boot로 개발하는 자리예요. 경력 2~4년을 찾고 있어서 신입에게는 문턱이 있어요."
-  },
-  {
    "url": "https://jumpit.saramin.co.kr/position/55485311",
    "company": "네비웍스",
    "title": "웹 어플리케이션 개발자",
    "job_id": "jumpit-55485311",
    "deadline": "2026-12-04T23:59:00+09:00",
    "first_seen": "2026-11-07T09:30:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "점핏",
@@ -6892,7 +6948,7 @@
    "ai_integration": false,
    "no_test": false,
    "change": null,
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://groupby.kr/positions/5401",
@@ -6901,7 +6957,7 @@
    "job_id": "groupby-5401",
    "deadline": "미기재",
    "first_seen": "2026-11-05T09:50+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "그룹바이",
@@ -6917,7 +6973,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "클라우드 서버 운영과 Kotlin/Java Spring 백엔드 개발·운영.",
-   "verify": "1202 그룹바이 목록·프리더스 기업페이지(WebFetch) 확인: 개발자 신규 공고 없음, 개별 공고는 재확인 불가 — 기존 상태 유지",
+   "verify": "1203 그룹바이 목록·프리더스 기업페이지(WebFetch) 확인: 개발자 신규 공고 없음, 개별 공고는 재확인 불가 — 기존 상태 유지",
    "ai_integration": false,
    "한줄설명": "클라우드 서버 운영과 Kotlin/Java Spring 백엔드 개발·운영.",
    "position": "AI서비스 백엔드 자바 개발자",
@@ -6934,7 +6990,7 @@
    "job_id": "saramin-55331959",
    "deadline": "채용시",
    "first_seen": "2026-10-20T09:15:24+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "scan",
@@ -6953,7 +7009,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "안성, 경력, 상시 채용(채용되면 마감)이에요. 안성에서 ERP·MES 시스템을 개발하는 자리고 연봉 4,100만원이 명시돼 있어요. 경력 1년 이상이 조건이에요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "안성, 경력, 상시 채용(채용되면 마감)이에요. 안성에서 ERP·MES 시스템을 개발하는 자리고 연봉 4,100만원이 명시돼 있어요. 경력 1년 이상이 조건이에요.",
    "position": "ERP·MES 시스템 개발자 (경력1년↑, 4,100만, 안성)",
@@ -6977,7 +7033,7 @@
    "reason": "Java/Kotlin Spring, 헬스케어",
    "caution": "신입 지원 시 서류 필터 가능",
    "first_seen": "2026-10-08T10:24:56+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "exp_tier": "1~3년",
    "deadline_now": "상시",
@@ -6985,7 +7041,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "서초구, 상시 채용(채용되면 마감)이에요. 디지털 헬스케어 회사의 Java/Kotlin Spring 백엔드로 1년 이상 경력을 원해요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "서초구, 상시 채용(채용되면 마감)이에요. 디지털 헬스케어 회사의 Java/Kotlin Spring 백엔드로 1년 이상 경력을 원해요.",
    "new": false,
@@ -7001,7 +7057,7 @@
    "job_id": "gccompany-channel-be",
    "deadline": "상시(채용 시 마감)",
    "first_seen": "2026-10-22T11:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "Pathsdog/그리팅",
@@ -7015,7 +7071,7 @@
    "reason": "Pathsdog·그리팅 기준 0~3년 백엔드(채널연동)",
    "caution": "0~3년이라 신입 서류 필터 가능, 채용 시 조기마감",
    "desc": "강남구, 경력 0~3년, 상시 채용(채용되면 마감)이에요. 여행·숙박 플랫폼 여기어때의 채널연동 백엔드로 신입부터 3년 차까지 받아요. 채용되면 일찍 닫혀요.",
-   "verify": "1202 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지",
+   "verify": "1203 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지",
    "ai_integration": false,
    "한줄설명": "강남구, 경력 0~3년, 상시 채용(채용되면 마감)이에요. 여행·숙박 플랫폼 여기어때의 채널연동 백엔드로 신입부터 3년 차까지 받아요. 채용되면 일찍 닫혀요.",
    "new": false,
@@ -7032,7 +7088,7 @@
    "job_id": "wanted-394434",
    "deadline": "상시",
    "first_seen": "2026-10-24T09:50+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "원티드",
@@ -7049,7 +7105,7 @@
    "new_today": false,
    "new": false,
    "never_seen": false,
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "position": "백엔드 엔지니어(1~3년)",
    "link": "https://www.wanted.co.kr/wd/394434",
    "region": "서울 강남구(강남역)",
@@ -7063,7 +7119,7 @@
    "job_id": "wanted-392770",
    "deadline": "마감 미표기(상시)",
    "first_seen": "2026-10-17T09:29:47+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "원티드",
@@ -7085,7 +7141,7 @@
    "new_today": false,
    "never_seen": false,
    "desc": "서초구, 경력 1~3년, 상시 채용(채용되면 마감)이에요. 공공 SI에서 Java/Spring·MyBatis·Oracle을 쓰는 주니어 자리예요. 실무 1년 이상이 필수예요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "서초구, 경력 1~3년, 상시 채용(채용되면 마감)이에요. 공공 SI에서 Java/Spring·MyBatis·Oracle을 쓰는 주니어 자리예요. 실무 1년 이상이 필수예요.",
    "position": "백엔드 개발자 (Junior/1~3년)",
@@ -7120,11 +7176,11 @@
    "new": false,
    "new_today": false,
    "never_seen": false,
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "headcount": "미기재",
    "first_seen": "2026-10-29T09:23+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "link": "https://www.wanted.co.kr/wd/395027",
    "한줄설명": "강남, 경력 2년 이상, 상시 채용이에요. 이메일·문자·알림톡·푸시를 대량 발송하는 메시징 플랫폼을 Java/Spring Boot·Kafka·Redis·Netty로 개발·운영해요. 스택은 잘 맞지만 경력 2년 이상을 요구해요."
   },
@@ -7140,7 +7196,7 @@
    "deadline_kst": "상시",
    "deadline_now": "상시(채용 시 조기마감)",
    "first_seen": "2026-10-11T09:18:10+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "카카오페이 공식 채용(그리팅)",
@@ -7161,7 +7217,7 @@
    "new_today": false,
    "never_seen": false,
    "change": null,
-   "verify": "1202 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지",
+   "verify": "1203 재확인 불가(봇 차단/응답 없음/수동) — 마감일 기준 유지",
    "한줄설명": "판교, 서버 경력 1년 이상, 상시 채용이에요. 카카오페이 전사 데이터 플랫폼과 고성능 데이터 API를 Kotlin·Spring Boot로 만드는 자리이고, 1차 면접에서 라이브 코딩을 해요.",
    "desc": "판교, 서버 경력 1년 이상, 상시 채용이에요. 카카오페이 전사 데이터 플랫폼과 고성능 데이터 API를 Kotlin·Spring Boot로 만드는 자리이고, 1차 면접에서 라이브 코딩을 해요."
   },
@@ -7189,7 +7245,7 @@
    "desc": "강서구, 경력 2~5년, 채용 시 마감이에요. DB 모니터링 솔루션 맥스게이지를 만드는 상장사에서 Java 서버와 TCP/WebSocket·API를 개발하는 자리예요.",
    "headcount": "미기재",
    "first_seen": "2026-11-17T09:20:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "new": false,
    "new_today": false,
@@ -7200,7 +7256,7 @@
    "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55628716",
    "change": null,
    "deadline_kst": null,
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55503822",
@@ -7209,7 +7265,7 @@
    "job_id": "saramin-55503822",
    "deadline": null,
    "first_seen": "2026-11-07T09:30:00+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "status": "open",
    "grade": "B",
    "source": "사람인",
@@ -7235,7 +7291,7 @@
    "ai_integration": false,
    "no_test": false,
    "change": null,
-   "verify": "1202 재확인: 열림"
+   "verify": "1203 재확인: 열림"
   },
   {
    "grade": "B",
@@ -7253,13 +7309,13 @@
    "caution": "신입 서류 탈락 위험 큼(쿼리 최적화·DDD·MSA 실무 문구)",
    "status": "open",
    "first_seen": "2026-10-09T10:28:27+09:00",
-   "last_seen": "2026-12-02T09:20:00+09:00",
+   "last_seen": "2026-12-03T09:16:00+09:00",
    "deadline_now": "상시",
    "group": "금융",
    "new_today": false,
    "never_seen": false,
    "desc": "강남구, 상시 채용(채용되면 마감)이에요. 스마트오더 패스오더의 결제 플랫폼을 Kotlin/Spring·MSA로 만들어요. 쿼리 최적화·DDD 실무 문구가 있어 신입은 서류 통과가 쉽지 않아요.",
-   "verify": "1202 재확인: 열림",
+   "verify": "1203 재확인: 열림",
    "ai_integration": false,
    "한줄설명": "강남구, 상시 채용(채용되면 마감)이에요. 스마트오더 패스오더의 결제 플랫폼을 Kotlin/Spring·MSA로 만들어요. 쿼리 최적화·DDD 실무 문구가 있어 신입은 서류 통과가 쉽지 않아요.",
    "new": false,

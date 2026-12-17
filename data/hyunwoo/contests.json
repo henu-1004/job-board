@@ -1,22 +1,6 @@
 {
- "as_of": "2026-12-14T09:40+09:00",
+ "as_of": "2026-12-17T09:35+09:00",
  "items": [
-  {
-   "id": "smartcity-ai",
-   "title": "국가시범도시 AI 아이디어·기술 공모전",
-   "url": "https://smartcity-ai.kr/",
-   "host": "",
-   "category": "IT·해커톤",
-   "deadline": "2026-12-14",
-   "prize": "총 1,000만원",
-   "eligibility": "트랙1 아이디어는 누구나",
-   "region_limit": "없음",
-   "grade": "S",
-   "reason": "트랙1은 아이디어만 내면 되고 마감까지 여유 있음",
-   "source": "공식 사이트",
-   "first_seen": "2026-11-18",
-   "new_today": false
-  },
   {
    "id": "chest-idea",
    "title": "사랑의열매 배분사업 아이디어 공모전",
@@ -84,22 +68,6 @@
    "new_today": false
   },
   {
-   "id": "kwangseok-again-2027",
-   "title": "2027 광석이 다시 만나기 (김광석 31주기 경연)",
-   "url": "https://www.newsis.com/view/NISX20261118_0003873828",
-   "host": "김광석추모사업회",
-   "category": "음악",
-   "deadline": "2026-12-14",
-   "prize": "김광석상(창작지원금 200만 원·마틴 기타 등), 다시부르기상·작사상·작곡상·편곡상·연주상·가창상(각 창작지원금 100만 원·파크우드 기타 등)",
-   "eligibility": "13세 이상 솔로 또는 팀 누구나. 김광석 노래 1곡 + 미발표 창작곡 1곡을 12/14 14:00까지 이메일 제출. 본선 2027-01-06 대학로 아르코꿈밭극장",
-   "region_limit": "없음 (본선은 서울 대학로 오프라인)",
-   "grade": "A",
-   "reason": "누구나 되지만 창작곡 필요하고 본선이 오프라인이야",
-   "source": "뉴시스 보도(추모사업회 발표, 2026-11-18) 확인. 별도 공식 공고 페이지는 못 찾음",
-   "first_seen": "2026-11-19",
-   "new_today": false
-  },
-  {
    "id": "sjcu-ai-bulssi-2026",
    "title": "세종사이버대 전 국민 AI 공모전 'AI 불씨'",
    "url": "https://www.sjcu.ac.kr/aispark/main/index.asp",
@@ -112,22 +80,6 @@
    "grade": "S",
    "reason": "트랙2는 내가 만든 AI 자동화·웹앱을 3분 영상으로 소개하면 돼서 사이드 프로젝트 재활용 가능",
    "source": "씽유·공식 사이트",
-   "first_seen": "2026-11-23",
-   "new_today": false
-  },
-  {
-   "id": "qnx-global-2026",
-   "title": "QNX Global Hackathon",
-   "url": "https://qnx.devpost.com/",
-   "host": "QNX",
-   "category": "IT·해커톤",
-   "deadline": "2026-12-16",
-   "prize": "총 $50,000",
-   "eligibility": "만 18세 이상 개인·팀·조직",
-   "region_limit": "없음(제재국 제외)",
-   "grade": "A",
-   "reason": "상금 크고 QEMU로 가능하지만 실시간 OS·C 쪽이라 Spring과 거리 있음(마감 12/15 EST)",
-   "source": "Devpost",
    "first_seen": "2026-11-23",
    "new_today": false
   },
@@ -160,38 +112,6 @@
    "grade": "A",
    "reason": "마감 넉넉하고 상금 큼, 단 만 34세 이하만",
    "source": "링커리어",
-   "first_seen": "2026-11-26",
-   "new_today": false
-  },
-  {
-   "id": "tongil-song-2026",
-   "title": "2026 통일공감 창작노래 공모전",
-   "url": "https://edu.donga.com/news/articleView.html?idxno=113998",
-   "host": "한국융합예술심리학회",
-   "category": "음악",
-   "deadline": "2026-12-15",
-   "prize": "총 800만원(대상 200만원)",
-   "eligibility": "청년·일반 부문(2010년 이전 출생 비전문가)",
-   "region_limit": "없음",
-   "grade": "A",
-   "reason": "비전문가 부문 있음, 곡 만드는 부담 큼",
-   "source": "동아 기사",
-   "first_seen": "2026-11-26",
-   "new_today": false
-  },
-  {
-   "id": "missing-child-shortform-2026",
-   "title": "제1회 장기실종아동찾기 숏폼 영상 공모전",
-   "url": "https://www.aigongmomoa.com/p/linkareer-362124.html",
-   "host": "실종아동찾기협회",
-   "category": "디자인·영상",
-   "deadline": "2026-12-15",
-   "prize": "총 120만원(5팀)",
-   "eligibility": "일반 국민, 4인 이하 팀",
-   "region_limit": "없음",
-   "grade": "B",
-   "reason": "40~90초 세로 숏폼, 상금 작음",
-   "source": "AI공모모아",
    "first_seen": "2026-11-26",
    "new_today": false
   },
@@ -288,22 +208,6 @@
    "grade": "B",
    "reason": "2분 이내 AI 예고편, 중복 출품 허용이라 다른 AI 영상 작업 재활용용",
    "source": "씽유·공식 사이트",
-   "first_seen": "2026-11-30",
-   "new_today": false
-  },
-  {
-   "id": "naksi-culture-content-2026",
-   "title": "2026 건전한 낚시문화 콘텐츠 공모전(영상·수필)",
-   "url": "https://thinkyou.co.kr/contest/68279/",
-   "host": "해양수산부",
-   "category": "글쓰기·수기",
-   "deadline": "2026-12-14",
-   "prize": "총 2,000만원 (부문별 대상 500만원)",
-   "eligibility": "건전한 낚시문화·수산자원 보호에 관심 있는 국민",
-   "region_limit": "없음",
-   "grade": "S",
-   "reason": "수필 부문은 글 한 편이면 되고 부문당 3점만 뽑아 상금이 큼",
-   "source": "씽유",
    "first_seen": "2026-11-30",
    "new_today": false
   },
@@ -408,22 +312,6 @@
    "new_today": false
   },
   {
-   "id": "koreg-character-2026",
-   "title": "신용보증재단중앙회 캐릭터 공모전",
-   "url": "https://thinkyou.co.kr/contest/68355/",
-   "host": "신용보증재단중앙회",
-   "category": "디자인·영상",
-   "deadline": "2026-12-14",
-   "prize": "총 400만원 (대상 200만원·최우수 100만원·우수 50만원×2)",
-   "eligibility": "대한민국 국민 누구나(개인·팀), 최대 3작품",
-   "region_limit": "없음 (구글폼 접수)",
-   "grade": "A",
-   "reason": "정면·측면·후면+표정 3종 캐릭터 디자인이라 그림 작업 부담 큼",
-   "source": "씽유(68355)",
-   "first_seen": "2026-12-03",
-   "new_today": false
-  },
-  {
    "id": "positive-life-literature-22",
    "title": "좋은생각 제22회 생활문예대상",
    "url": "https://thinkyou.co.kr/contest/68430/",
@@ -506,22 +394,6 @@
    "recommend_reason": "에이전트+백엔드 연동 포트폴리오로 딱, 마감 12-21이라 이번 주 승부"
   },
   {
-   "id": "seonbom-ai-expo-1",
-   "title": "제1회 선봄 AI 박람회 (AI로 만든 서비스·부업 상품 공모전)",
-   "url": "https://seonbom.com/expo?f=ct",
-   "host": "선봄",
-   "category": "IT·해커톤",
-   "deadline": "2026-12-14",
-   "prize": "총 20만원 (1등 10만원), 수상 배지",
-   "eligibility": "AI로 직접 만든 서비스·상품 보유자, 별도 자격 제한 언급 없음",
-   "region_limit": "없음",
-   "grade": "A",
-   "reason": "이미 만든 서비스 링크만 내면 돼서 부담 적지만 마감 1주, 투표제",
-   "source": "씽유 68398 + 선봄 공식 페이지",
-   "first_seen": "2026-12-07",
-   "new_today": false
-  },
-  {
    "id": "eobooks-logo-2026",
    "title": "㈜이오북스 로고 디자인 공모전",
    "url": "https://thinkyou.co.kr/contest/68444/",
@@ -586,38 +458,6 @@
    "new_today": false
   },
   {
-   "id": "kaloclip-ai-shortform-2026",
-   "title": "칼로클립 AI 숏폼 공모전",
-   "url": "https://thinkyou.co.kr/contest/68497/",
-   "host": "숏만연구소",
-   "category": "디자인·영상",
-   "deadline": "2026-12-15",
-   "prize": "1등 100만원, 2등 50만원, 3등 20만원",
-   "eligibility": "대한민국 국민 누구나",
-   "region_limit": "없음",
-   "grade": "A",
-   "reason": "15초~1분 AI 제품광고 숏폼인데 마감 5일 남음",
-   "source": "씽유",
-   "first_seen": "2026-12-10",
-   "new_today": false
-  },
-  {
-   "id": "ugreen-ai-nas-2026",
-   "title": "UGREEN Hackathon 2026 on AI NAS",
-   "url": "https://ugreenhackathon.devpost.com/",
-   "host": "UGREEN",
-   "category": "IT·해커톤",
-   "deadline": "2026-12-16",
-   "prize": "총 $46,000",
-   "eligibility": "성인 개인(기업 단위 제외), 한국 참가 가능",
-   "region_limit": "없음(일부 국가 제외, 한국은 가능)",
-   "grade": "A",
-   "reason": "온라인·상금 큼, 근데 마감 12/16 16:45 KST라 빠듯함",
-   "source": "Devpost",
-   "first_seen": "2026-12-10",
-   "new_today": false
-  },
-  {
    "id": "pico-space-program-2027",
    "title": "Build with AI - PICO Space Program",
    "url": "https://pico-space-program.devpost.com/",
@@ -650,22 +490,6 @@
    "new_today": false
   },
   {
-   "id": "gyeongnam-tour-ai-content-2026",
-   "title": "경남관광 AI콘텐츠 사진·영상 공모전",
-   "url": "https://thinkyou.co.kr/contest/68438/",
-   "host": "경상남도·디지틀조선일보",
-   "category": "디자인·영상",
-   "deadline": "2026-12-14",
-   "prize": "1차 10편 10만원 쿠폰, 2차 1등 50만원 상당 쿠폰",
-   "eligibility": "자격 제한 언급 없음(인스타 업로드 응모)",
-   "region_limit": "없음(경남 촬영물 원본 필요)",
-   "grade": "B",
-   "reason": "함양 등 경남 사진 있으면 릴스 하나로 가능, 상품은 쿠폰",
-   "source": "씽유",
-   "first_seen": "2026-12-10",
-   "new_today": false
-  },
-  {
    "id": "ntoday-worker-sinchun-12",
    "title": "투데이신문 제12회 직장인 신춘문예",
    "url": "https://thinkyou.co.kr/contest/68543/",
@@ -679,9 +503,7 @@
    "reason": "직장인만 내는 신춘문예라 경쟁 좁고 마감까지 7주, 혼자 퇴근 후 쓰기 가능",
    "source": "씽유 68543",
    "first_seen": "2026-12-14",
-   "new_today": true,
-   "recommended": true,
-   "recommend_reason": "직장인 전용 신춘문예, 회사 생활 소재로 수필 하나 써볼 만함"
+   "new_today": false
   },
   {
    "id": "com2us-zeus-aidea-2026",
@@ -697,7 +519,7 @@
    "reason": "AI로 이미지·4컷·짧은 영상 하나 만들어 게시판에 올리면 끝, 2주 넘게 남음",
    "source": "씽유 68536",
    "first_seen": "2026-12-14",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "jongno-council-character-2026",
@@ -713,7 +535,7 @@
    "reason": "누구나 가능하지만 캐릭터 디자인 작업물 필요",
    "source": "씽유 68542",
    "first_seen": "2026-12-14",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "hackthefashion-global-26",
@@ -729,10 +551,112 @@
    "reason": "온라인·개인 참가 가능하지만 패션 테크 주제라 관심 맞을 때만",
    "source": "Devpost 공식 규정",
    "first_seen": "2026-12-14",
+   "new_today": false
+  },
+  {
+   "id": "adoba-ai-shortform-2027",
+   "title": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
+   "url": "https://thinkyou.co.kr/contest/68574/",
+   "host": "아도바 · 텐센트클라우드",
+   "category": "디자인·영상",
+   "deadline": "2027-01-10",
+   "prize": "총 500만원 규모 상금·혜택",
+   "eligibility": "AI 콘텐츠 제작에 관심 있는 국내 성인 누구나",
+   "region_limit": "없음",
+   "grade": "S",
+   "reason": "adobaRo AIGC Studio로 혼자 만드는 AI 숏폼, 3주 넘게 남음",
+   "source": "씽유 68574",
+   "first_seen": "2026-12-17",
+   "new_today": true,
+   "recommended": true,
+   "recommend_reason": "AI 툴로 퇴근 후 혼자 끝낼 수 있는 숏폼, 상금 규모 괜찮음"
+  },
+  {
+   "id": "kriss-60s-shortform-2027",
+   "title": "2027 KRISS 60초 숏폼 공모전 '측정으로 소개해요'",
+   "url": "https://thinkyou.co.kr/contest/68577/",
+   "host": "한국표준과학연구원",
+   "category": "디자인·영상",
+   "deadline": "2027-01-29",
+   "prize": "총 200만원 (대상 100만원)",
+   "eligibility": "대한민국 국민 누구나, 개인·팀",
+   "region_limit": "없음",
+   "grade": "A",
+   "reason": "마감 여유 있지만 일상 측정 영상 직접 촬영·편집 필요",
+   "source": "씽유 68577",
+   "first_seen": "2026-12-17",
+   "new_today": true
+  },
+  {
+   "id": "ai-coscientist-korea-2027",
+   "title": "AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)",
+   "url": "https://thinkyou.co.kr/contest/68590/",
+   "host": "과학기술정보통신부 · NST · KIST",
+   "category": "IT·해커톤",
+   "deadline": "2027-01-07",
+   "prize": "Track1 총상금 1,200만원 (대상 장관상 500만원)",
+   "eligibility": "Track1 대표는 신진연구자 또는 이공계 학·석·박사, Track2는 도메인 연구자+AI 전문가 팀",
+   "region_limit": "없음 (대표는 한국 국적)",
+   "grade": "B",
+   "reason": "연구자 중심이라 자격·과제 맞을 때만 의미 있음",
+   "source": "씽유 68590 + AIFactory 9332/9333",
+   "first_seen": "2026-12-17",
+   "new_today": true
+  },
+  {
+   "id": "eggdino-refairytale-2027",
+   "title": "계란공룡 동화 리메이크 스토리 공모전",
+   "url": "https://thinkyou.co.kr/contest/68581/",
+   "host": "극단 계란공룡",
+   "category": "글쓰기·수기",
+   "deadline": "2027-01-15",
+   "prize": "수상자 경품 (상세 미기재)",
+   "eligibility": "누구나 (나이·전공·경험 무관)",
+   "region_limit": "없음",
+   "grade": "B",
+   "reason": "3줄 스토리로 인스타 DM 접수라 가볍게 참고",
+   "source": "씽유 68581",
+   "first_seen": "2026-12-17",
+   "new_today": true
+  },
+  {
+   "id": "woholmate-shortform-2026",
+   "title": "워홀메이트 홍보영상 공모전",
+   "url": "https://thinkyou.co.kr/contest/68595/",
+   "host": "워홀메이트",
+   "category": "디자인·영상",
+   "deadline": "2026-12-31",
+   "prize": "총 50만원 (1등 30만원)",
+   "eligibility": "개인 또는 팀 누구나",
+   "region_limit": "없음",
+   "grade": "B",
+   "reason": "40초 릴스, 상금 작아 참고용",
+   "source": "씽유 68595",
+   "first_seen": "2026-12-17",
+   "new_today": true
+  },
+  {
+   "id": "yangdong-market-slogan-2026",
+   "title": "양동시장 브랜드슬로건 공모전",
+   "url": "https://thinkyou.co.kr/contest/68596/",
+   "host": "광주광역시경제진흥상생일자리재단",
+   "category": "지자체·기관 공모",
+   "deadline": "2026-12-21",
+   "prize": "최우수 온누리상품권 5만원 외",
+   "eligibility": "전 국민 누구나 (개별 응모)",
+   "region_limit": "없음",
+   "grade": "B",
+   "reason": "슬로건 한 줄이라 쉽지만 상품 작고 마감 4일",
+   "source": "씽유 68596",
+   "first_seen": "2026-12-17",
    "new_today": true
   }
  ],
  "top5": [
+  {
+   "id": "adoba-ai-shortform-2027",
+   "why": "AI 툴로 퇴근 후 혼자 끝낼 수 있는 숏폼, 상금 규모 괜찮음"
+  },
   {
    "id": "langchain-personal-agent-2026",
    "why": "에이전트+백엔드 연동 포트폴리오로 딱, 마감 12-21이라 이번 주 승부"
@@ -748,10 +672,6 @@
   {
    "id": "cloud9-jetbrains-2026",
    "why": "JetBrains 툴 기반 온라인 해커톤, 마감 1/12로 여유"
-  },
-  {
-   "id": "ntoday-worker-sinchun-12",
-   "why": "직장인 전용 신춘문예, 회사 생활 소재로 수필 하나 써볼 만함"
   }
  ]
 }

@@ -4,7 +4,7 @@ const CATS=['IT·해커톤','창업·지원사업','지자체·기관 공모','�
 const CST=['관심','참가함','제출함','패스'],CICON={'관심':'⭐','참가함':'🙋','제출함':'📤','패스':'⏭️'};
 const CKEY='contest-status-'+P,MKEY='jobboard-mode-'+P;let cs=JSON.parse(localStorage.getItem(CKEY)||'{}');
 let C=[],CA=null,ctab='open',asOf=null,CTOPSRC=null,ctopOpen=localStorage.getItem('contestboard-top')!=='0';const box=$('contest');
-let hasContests=false,hasSidegigs=false;
+let hasContests=false,hasSidegigs=false,hasBenefits=false;
 function cn(j,i){const d=dday(j.deadline);return{...j,_i:i,_id:j.id||j.url||('c'+i),_d:d,_g:({S:0,A:1,B:2}[j.grade]??3),_closed:d!==null&&d<0,
  _hay:[j.title,j.host,j.category,j.prize,j.eligibility,j.reason,j.recommend_reason,j.source].join(' ').toLowerCase()}}
 function dl(d,s){return d===null?esc(s||'기한 미기재'):d<0?'마감':d===0?'오늘 마감':d===1?'내일 마감':'D-'+d}
@@ -114,29 +114,103 @@ function srender(){const el=$('slist');if(!el)return;renderSTop();
 function sinfo(){const O=S.filter(j=>!j._closed),g=k=>O.filter(j=>j.grade===k).length,w=O.filter(j=>j._d!==null&&j._d<=7).length;
  $('cinfo').innerHTML=`<div>마지막 업데이트: ${sasOf?esc(new Date(sasOf).toLocaleString('ko-KR',{timeZone:'Asia/Seoul'}))+' (KST)':'알 수 없음'}</div><div>진행 중 ${O.length}건 · S${g('S')} / A${g('A')} / B${g('B')} · 7일 내 마감 ${w}</div>`}
 
-function setMode(m){if(m==='contest'&&!hasContests)m='job';if(m==='sidegig'&&!hasSidegigs)m='job';
- window.MODE=m;localStorage.setItem(MKEY,m);const con=m==='contest',side=m==='sidegig',extra=con||side;
+/* ───── 🏛️ 지원사업 모드 (data/<P>/benefits.json) ───── */
+const BST=['관심','확인함','신청함','패스'],BICON={'관심':'⭐','확인함':'👀','신청함':'✅','패스':'⏭️'};
+const BAPT={'개인':'ind','회사':'corp','개인→회사':'both'},BSB={'확정':'ok','예상':'est','미확정':'unk'},BTM={'지금 바로':0,'회사 문의':1,'2027 예정':2,'조건부·주거':3};
+const BKEY=id=>'benefit-status-'+id;
+let B=[],BA=null,btab='open',basOf=null,BTOPSRC=null,btopOpen=localStorage.getItem('benefitboard-top')!=='0';const bbox=$('benefit');
+function bstat(id){return localStorage.getItem(BKEY(id))||''}
+function bset(id,v){if(v)localStorage.setItem(BKEY(id),v);else localStorage.removeItem(BKEY(id))}
+function bn(j,i){const d=dday(j.deadline);return{...j,_i:i,_id:j.id||('b'+i),_d:d,_g:({S:0,A:1,B:2}[j.grade]??3),_t:(BTM[j.timing]??9),
+ _hay:[j.title,j.category,j.applicant_type,j.status_badge,j.timing,j.benefit,j.reason,j.check_needed,j.overlap,j.how_to,j.what,j.deadline,j.note].join(' ').toLowerCase()}}
+function bshell(){if(!bbox)return;
+ bbox.innerHTML=`<nav class="ctabs"><button type="button" data-bt="open" class="on">진행 중·예정</button><button type="button" data-bt="arch">지난·종료</button></nav>
+<div class="cfil"><input id="bq" type="search" placeholder="사업명·혜택·확인 요건 검색">
+<div class="row"><select id="bapt"><option value="">전체 주체</option><option>개인</option><option>회사</option><option>개인→회사</option></select>
+<select id="btm"><option value="">전체 시점</option><option>지금 바로</option><option value="2027 예정">2027·예정</option><option>조건부·주거</option><option>회사 문의</option></select>
+<select id="bsb"><option value="">전체 상태</option><option>확정</option><option>예상</option><option>미확정</option></select></div>
+<div class="row"><select id="bmy"><option value="">전체 내 상태</option><option value="none">미분류</option>${BST.map(s=>`<option>${s}</option>`).join('')}</select>
+<select id="bsort"><option value="pri">우선순위순</option><option value="dl">마감 임박순</option><option value="name">가나다순</option></select></div></div>
+<section id="btop5"></section><main id="blist"></main>`;
+ ['bapt','btm','bsb','bmy','bsort'].forEach(id=>$(id).addEventListener('input',bcrender));let t;$('bq').addEventListener('input',()=>{clearTimeout(t);t=setTimeout(bcrender,200)});
+ bbox.querySelector('.ctabs').addEventListener('click',e=>{const b=e.target.closest('[data-bt]');if(!b)return;btab=b.dataset.bt;bbox.querySelectorAll('[data-bt]').forEach(x=>x.classList.toggle('on',x===b));
+  ['bmy','bsort','bsb'].forEach(x=>$(x).style.display=btab==='arch'?'none':'');
+  if(btab==='arch'&&!BA){$('blist').textContent='지난 지원사업 불러오는 중…';fetch('data/'+P+'/benefits-archive.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{items:[]}).then(d=>{BA=(d.items||[]).map((j,i)=>({...bn(j,3e4+i),_ca:j.closed_at||'',_ar:j.archive_reason||''}));bcrender()}).catch(()=>{BA=[];bcrender()})}else bcrender()});
+ $('blist').addEventListener('click',e=>{const c=e.target.closest('[data-bi]');if(!c)return;const j=B.find(x=>x._i===+c.dataset.bi);if(!j)return;
+  const sb=e.target.closest('[data-bs]');if(sb){const s=sb.dataset.bs;bset(j._id,bstat(j._id)===s?'':s);bcrender();return}
+  if(e.target.closest('a'))return;
+  if(e.target.closest('.bfold')){open.has(j._id)?open.delete(j._id):open.add(j._id);bcrender()}});
+ $('btop5').addEventListener('click',e=>{if(e.target.closest('.toph')){btopOpen=!btopOpen;localStorage.setItem('benefitboard-top',btopOpen?'1':'0');renderBTop();return}
+  const row=e.target.closest('.ti5');if(!row||e.target.closest('a'))return;bgoTo(+row.dataset.bi)})}
+function bmatch(j){const q=$('bq').value.trim().toLowerCase(),a=$('bapt').value,tm=$('btm').value,s=$('bsb').value;
+ return(!a||j.applicant_type===a)&&(!tm||j.timing===tm)&&(!s||j.status_badge===s)&&(!q||j._hay.includes(q))}
+function bcard(j){const st=bstat(j._id),op=open.has(j._id);
+ const f=[['금액·혜택',j.benefit],['신청 주체',j.applicant_type],['시기·마감',j.deadline],['판단 근거',j.reason]].filter(([k,v])=>v&&!MISS.test(String(v)));
+ return `<div class="card" id="bc${j._i}" data-bi="${j._i}"><div class="top"><span class="b g-${esc(j.grade)}">${esc(j.grade)}</span><span class="b sb-${BSB[j.status_badge]||'unk'}">${esc(j.status_badge)}</span><span class="b apt-${BAPT[j.applicant_type]||'ind'}">${esc(j.applicant_type)}</span><span class="b tm">${esc(j.timing)}</span>${j.category?'<span class="b cat">'+esc(j.category)+'</span>':''}${st?'<span class="b myb">'+BICON[st]+' '+esc(st)+'</span>':''}</div>
+ <div class="ti"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)} ↗</a></div>
+ <dl>${f.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
+ ${op?`<div class="bdet"><ol class="b8">`+
+  `<li><b>사업명·지원 내용</b> ${esc(j.what||j.title)}</li>`+
+  `<li><b>금액·혜택</b> ${esc(j.benefit)}</li>`+
+  `<li><b>판단 근거</b> ${esc(j.reason)}</li>`+
+  `<li><b>추가 확인 요건</b> ${esc(j.check_needed)}</li>`+
+  `<li><b>신청 기간·마감</b> ${esc(j.deadline)}</li>`+
+  `<li><b>신청 방법·공식 링크</b> ${esc(j.how_to)} <a href="${esc(j.url)}" target="_blank" rel="noopener">공식 안내 열기 ↗</a></li>`+
+  `<li><b>중복 수혜 여부</b> ${esc(j.overlap)}</li>`+
+  `<li><b>개인/회사 신청</b> ${esc(j.applicant_type)} 신청</li></ol>${j.note?'<div class="bnote">※ '+esc(j.note)+'</div>':''}</div>`:''}
+ <button type="button" class="fold bfold">${op?'필수 8항목 접기 ▲':'필수 8항목 자세히 ▼'}</button>
+ <div class="st">${BST.map(s=>`<button type="button" data-bs="${s}" class="${st===s?'on':''}">${s}</button>`).join('')}</div></div>`}
+function bautoWhy(j){const p=[];if(j.grade==='S')p.push('S급');p.push(j.status_badge);if(j.timing)p.push(j.timing);return p.join('·')}
+function btopList(){const ok=j=>!['패스','신청함'].includes(bstat(j._id));
+ if(BTOPSRC&&BTOPSRC.length){const L=[];for(const t of BTOPSRC){const k=t.id||t.link||t.url;const j=B.find(x=>x.id===k||x._id===k||x.url===k);if(j&&ok(j)&&!L.some(y=>y.j===j))L.push({j,why:t.why||bautoWhy(j)})}if(L.length)return L.slice(0,5)}
+ return B.filter(ok).sort((a,b)=>a._g-b._g||a._t-b._t).slice(0,5).map(j=>({j,why:bautoWhy(j)}))}
+function renderBTop(){const el=$('btop5');if(!el)return;if(btab==='arch'){el.hidden=true;el.innerHTML='';return}
+ const L=btopList();el.hidden=!L.length;if(!L.length){el.innerHTML='';return}
+ el.innerHTML=`<button type="button" class="toph">🔥 지금 우선 확인 TOP ${L.length} <span>${btopOpen?'접기 ▲':'펼치기 ▼'}</span></button>`+(btopOpen?L.map(({j,why},n)=>
+  `<div class="ti5" data-bi="${j._i}"><span class="rk">${n+1}</span><span class="b g-${esc(j.grade)}">${esc(j.grade)}</span><span class="b sb-${BSB[j.status_badge]||'unk'}">${esc(j.status_badge)}</span>
+ <div class="rm"><div class="rt"><b>${esc(j.title)}</b></div><div class="rs why">${esc(why)}</div></div>
+ <a class="rl" href="${esc(j.url)}" target="_blank" rel="noopener">↗</a></div>`).join(''):'')}
+function bgoTo(i){const j=B.find(x=>x._i===i);if(!j)return;if(btab!=='open'){btab='open';bbox.querySelectorAll('[data-bt]').forEach(x=>x.classList.toggle('on',x.dataset.bt==='open'));['bmy','bsort','bsb'].forEach(x=>$(x).style.display='');bcrender()}
+ const vis=()=>$('blist').querySelector('[data-bi="'+i+'"]');
+ if(!vis()){$('bq').value='';$('bapt').value='';$('btm').value='';$('bsb').value='';$('bmy').value='';bcrender()}
+ const el=vis();if(el){el.style.contentVisibility='visible';el.scrollIntoView({block:'start'});requestAnimationFrame(()=>requestAnimationFrame(()=>el.scrollIntoView({block:'start'})));setTimeout(()=>{el.scrollIntoView({block:'start'});el.style.contentVisibility=''},350);el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1500)}}
+function bcrender(){const el=$('blist');if(!el)return;renderBTop();
+ if(btab==='arch'){const L=BA||[];el.innerHTML=`<p class="ainfo">지난·종료 지원사업 ${L.length}건</p>`+(L.length?L.map(j=>
+  `<div class="rowc closedrow"><span class="b g-${esc(j.grade||'B')}">${esc(j.grade||'-')}</span><div class="rm"><div class="rt"><b>${esc(j.title)}</b></div><div class="rs">${esc(j.category||'')} · ${esc(j.deadline||'')}${j._ar?' · '+esc(j._ar):''}</div></div><a class="rl" href="${esc(j.url)}" target="_blank" rel="noopener">↗</a></div>`).join(''):'<div class="empty">📭 아직 종료·보관된 지원사업이 없어요</div>');return}
+ const st=$('bmy').value,so=$('bsort').value;
+ const L=B.filter(j=>bmatch(j)&&(!st||(st==='none'?!bstat(j._id):bstat(j._id)===st)))
+  .sort(so==='name'?(a,b)=>a.title.localeCompare(b.title,'ko'):so==='dl'?((a,b)=>((a._d===null?1e5:a._d<0?9e4:a._d)-(b._d===null?1e5:b._d<0?9e4:b._d))||a._g-b._g):((a,b)=>a._g-b._g||a._t-b._t||a.title.localeCompare(b.title,'ko')));
+ el.innerHTML=L.length?L.map(bcard).join(''):'<p>조건에 맞는 지원사업이 없어요.</p>'}
+function binfo(){const g=k=>B.filter(j=>j.grade===k).length,c=s=>B.filter(j=>j.status_badge===s).length;
+ $('cinfo').innerHTML=`<div>마지막 업데이트: ${basOf?esc(new Date(basOf).toLocaleString('ko-KR',{timeZone:'Asia/Seoul'}))+' (KST)':'알 수 없음'}</div><div>지원사업 ${B.length}건 · S${g('S')} / A${g('A')} / B${g('B')} · 확정 ${c('확정')} / 예상 ${c('예상')} / 미확정 ${c('미확정')}</div>`}
+
+function setMode(m){if(m==='contest'&&!hasContests)m='job';if(m==='sidegig'&&!hasSidegigs)m='job';if(m==='benefit'&&!hasBenefits)m='job';
+ window.MODE=m;localStorage.setItem(MKEY,m);const con=m==='contest',side=m==='sidegig',ben=m==='benefit',extra=con||side||ben;
  $('m-job').classList.toggle('on',!extra);$('m-job').setAttribute('aria-pressed',!extra);
  if($('m-con')){$('m-con').classList.toggle('on',con);$('m-con').setAttribute('aria-pressed',con)}
  if($('m-side')){$('m-side').classList.toggle('on',side);$('m-side').setAttribute('aria-pressed',side)}
- document.body.classList.toggle('cmode',extra);document.body.classList.toggle('smode',side);
- box.hidden=!con;if(sbox)sbox.hidden=!side;$('cinfo').hidden=!extra;$('updated').hidden=$('counts').hidden=extra;document.querySelector('.vt').style.display=extra?'none':'';
- const h=document.querySelector('header h1');h.textContent=con?'대회 보드':side?'부업 보드':'채용 공고 보드';document.title=document.title.replace(/채용 공고 보드|대회 보드|부업 보드/,con?'대회 보드':side?'부업 보드':'채용 공고 보드');
- const u=new URL(location.href);if(con)u.searchParams.set('m','contest');else if(side)u.searchParams.set('m','sidegig');else u.searchParams.delete('m');history.replaceState(null,'',u);
- if(con){info();crender()}if(side){sinfo();srender()}}
+ if($('m-ben')){$('m-ben').classList.toggle('on',ben);$('m-ben').setAttribute('aria-pressed',ben)}
+ document.body.classList.toggle('cmode',extra);document.body.classList.toggle('smode',side);document.body.classList.toggle('bmode',ben);
+ box.hidden=!con;if(sbox)sbox.hidden=!side;if(bbox)bbox.hidden=!ben;$('cinfo').hidden=!extra;$('updated').hidden=$('counts').hidden=extra;document.querySelector('.vt').style.display=extra?'none':'';
+ const h=document.querySelector('header h1'),ttl=con?'대회 보드':side?'부업 보드':ben?'지원사업 보드':'채용 공고 보드';h.textContent=ttl;
+ document.title=document.title.replace(/채용 공고 보드|대회 보드|부업 보드|지원사업 보드/,ttl);
+ const u=new URL(location.href);if(con)u.searchParams.set('m','contest');else if(side)u.searchParams.set('m','sidegig');else if(ben)u.searchParams.set('m','benefit');else u.searchParams.delete('m');history.replaceState(null,'',u);
+ if(con){info();crender()}if(side){sinfo();srender()}if(ben){binfo();bcrender()}}
 
 fetch('data/people.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(L=>{
- const person=L.find(x=>x.id===P)||{};hasContests=!!person.contests;hasSidegigs=!!person.sidegigs;
- if(!hasContests&&!hasSidegigs)return Promise.reject('no extra modes');
+ const person=L.find(x=>x.id===P)||{};hasContests=!!person.contests;hasSidegigs=!!person.sidegigs;hasBenefits=!!person.benefits;
+ if(!hasContests&&!hasSidegigs&&!hasBenefits)return Promise.reject('no extra modes');
  const tasks=[];
  if(hasContests)tasks.push(fetch('data/'+P+'/contests.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{asOf=d.as_of||null;C=(d.items||[]).map(cn);CTOPSRC=Array.isArray(d.top5)?d.top5:null;return 'c'}).catch(()=>{hasContests=false;C=[];CTOPSRC=null;return null}));
  if(hasSidegigs)tasks.push(fetch('data/'+P+'/sidegigs.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{sasOf=d.as_of||null;S=(d.items||[]).map(sn);STOPSRC=Array.isArray(d.top5)?d.top5:null;return 's'}).catch(()=>{hasSidegigs=false;S=[];STOPSRC=null;return null}));
+ if(hasBenefits)tasks.push(fetch('data/'+P+'/benefits.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{basOf=d.as_of||null;B=(d.items||[]).map(bn);BTOPSRC=Array.isArray(d.top5)?d.top5:null;return 'b'}).catch(()=>{hasBenefits=false;B=[];BTOPSRC=null;return null}));
  return Promise.all(tasks)}).then(()=>{
- if(!hasContests&&!hasSidegigs)return;
+ if(!hasContests&&!hasSidegigs&&!hasBenefits)return;
  if(hasContests){shell();info()}
  if(hasSidegigs)sshell();
- $('modes').hidden=false;if($('m-con'))$('m-con').hidden=!hasContests;if($('m-side'))$('m-side').hidden=!hasSidegigs;
- $('m-job').onclick=()=>setMode('job');if(hasContests)$('m-con').onclick=()=>setMode('contest');if(hasSidegigs)$('m-side').onclick=()=>setMode('sidegig');
+ if(hasBenefits)bshell();
+ $('modes').hidden=false;if($('m-con'))$('m-con').hidden=!hasContests;if($('m-side'))$('m-side').hidden=!hasSidegigs;if($('m-ben'))$('m-ben').hidden=!hasBenefits;
+ $('m-job').onclick=()=>setMode('job');if(hasContests)$('m-con').onclick=()=>setMode('contest');if(hasSidegigs)$('m-side').onclick=()=>setMode('sidegig');if(hasBenefits)$('m-ben').onclick=()=>setMode('benefit');
  const want=new URLSearchParams(location.search).get('m')||localStorage.getItem(MKEY);
- if(want==='contest'&&hasContests)setMode('contest');else if(want==='sidegig'&&hasSidegigs)setMode('sidegig');else setMode('job')}).catch(()=>{});
+ if(want==='contest'&&hasContests)setMode('contest');else if(want==='sidegig'&&hasSidegigs)setMode('sidegig');else if(want==='benefit'&&hasBenefits)setMode('benefit');else setMode('job')}).catch(()=>{});
 })();

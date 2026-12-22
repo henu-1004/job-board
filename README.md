@@ -13,6 +13,9 @@
 
 ## ✨ 주요 기능
 
+- **☀️ 오늘 탭 (기본 진입)** — 마감 임박(D-3, 최대 8건) · 최근 3일 수집 공고 · 자주 보이는 스택 칩(→ study-deck 딥링크) · study-deck 바로가기를 한 화면에 모은 오늘의 브리핑. 항목을 탭하면 진행 중 탭의 해당 카드로 이동
+- **⏱ 신선도 경고 배너** — `as_of` 가 지금보다 48시간 넘게 오래되면 상단에 빨간 배너로 알림 (예: `?now=2026-12-25T00:00:00+09:00` 처럼 `now` 파라미터로 시점을 바꿔 확인 가능)
+- **🏷️ 스킬 태그 + study-deck 딥링크** — 각 카드의 스택을 `skills.json` 사전(63태그)으로 정규화해 칩으로 표시하고, `https://henu-1004.github.io/study-deck/?skills=java,spring-boot…` 링크로 연결
 - **🔥 오늘 꼭 볼 TOP 5** — 등급·마감 임박·신규·AI연동 점수로 고른 5건 (탭하면 해당 카드로 이동)
 - **🗂️ 지난 공고 탭** — 마감·목록에서 빠진 공고를 영구 보관, 마감 월별로 묶어 검색·등급·🤖 필터 (내 지원 상태도 표시)
 - **등급 정렬** — S → A → B, 같은 등급 안에서는 마감 임박 순
@@ -186,14 +189,22 @@ GitHub Pages     정적 사이트 자동 배포 (빌드 단계 없음)
 
 **`data/<id>/sidegigs-archive.json`**: `{"updated": "...", "items": [ ...위와 같은 필드 + "closed_at": "YYYY-MM-DD", "archive_reason": "마감" ]}` — 지난 부업 누적 보관(삭제 없음). 새 보고를 넣을 때는 `sidegigs.json`의 `as_of`를 `YYYY-MM-DDTHH:MM+09:00`(한국 시간)으로 바꾸고, 마감·제외 건은 archive로 옮긴다. 추천 5개를 바꿀 때는 `top5`만 고치면 된다.
 
+## ☀️ 오늘 탭 · 스킬 태그 · 신선도 배너
+
+- `jobs.json` 최상위 `as_of` 가 현재 시각보다 48시간 넘게 지나면 `#freshness` 배너가 표시됩니다. `as_of` 가 없거나 해석할 수 없으면 배너 없음.
+- 스킬 태그는 `jobs.json`의 `skills[]`(있으면)를 우선하고, 없으면 `stack`·`제목`·`tags`에서 `skills.json`의 별칭(단어 경계 정규식, `java`가 `javascript`에 걸리지 않음)으로 찾습니다. 카드에는 최대 8개(+N)를 칩으로 보여주고 `study-deck/?skills=…` 딥링크를 붙입니다.
+- 오늘 탭 구성: ① 마감 임박(D-3 이내, 최대 8건, `지원함·탈락·패스` 제외) ② 최근 3일 수집 공고(최대 8건) ③ 자주 보이는 스택 Top 8 + Study Deck 바로가기
+- 테스트용 시점 고정: `?now=2026-12-25T00:00:00%2B09:00` (D-day 계산과 신선도 배너 판정에 사용)
+
 ## 📁 파일 구조
 
 ```
 job-board/
-├── index.html        # 페이지 골격
-├── app.js            # 데이터 로딩 · 정렬 · 필터 · 상태 저장
+├── index.html        # 페이지 골격 (오늘 / 진행 중 / 지난 공고 탭)
+├── app.js            # 데이터 로딩 · 오늘 탭 · 신선도 배너 · 스킬 태그 · 상태 저장
 ├── contest.js        # 대회·부업 탭 (contests/sidegigs 플래그가 있는 사람만)
 ├── style.css         # 모바일 우선 스타일
+├── skills.json       # 스킬 태그 사전 (job-collector-public/config/skills.json 과 같은 계약)
 ├── version.json      # 캐시 무효화용 에셋 버전
 ├── data/people.json            # 사람 목록 [{id, name, contests?, sidegigs?}]
 ├── data/<id>/jobs.json         # 사람별 진행 중 공고

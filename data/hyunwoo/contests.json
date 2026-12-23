@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-17T09:35+09:00",
+ "as_of": "2026-12-23T09:28+09:00",
  "items": [
   {
    "id": "chest-idea",
@@ -49,7 +49,7 @@
    "first_seen": "2026-11-19",
    "new_today": false,
    "recommended": true,
-   "recommend_reason": "JetBrains 툴 기반 온라인 해커톤, 마감 1/12로 여유"
+   "recommend_reason": "JetBrains 툴 기반 온라인 해커톤, 상금 2.5만달러·마감 1/13"
   },
   {
    "id": "cognizant-open-agentic-web",
@@ -65,38 +65,6 @@
    "reason": "에이전트 웹 오픈소스 만들면 되고 기간 넉넉해. 마감 1/11 16:00 UTC, 한국시간 1/12 01:00",
    "source": "devpost.com 공식 페이지 직접 확인",
    "first_seen": "2026-11-19",
-   "new_today": false
-  },
-  {
-   "id": "sjcu-ai-bulssi-2026",
-   "title": "세종사이버대 전 국민 AI 공모전 'AI 불씨'",
-   "url": "https://www.sjcu.ac.kr/aispark/main/index.asp",
-   "host": "세종사이버대학교",
-   "category": "IT·해커톤",
-   "deadline": "2026-12-20",
-   "prize": "총 1,500만원, 트랙별 대상 200만원",
-   "eligibility": "국내 거주자 누구나(개인·팀)",
-   "region_limit": "없음(국내 거주)",
-   "grade": "S",
-   "reason": "트랙2는 내가 만든 AI 자동화·웹앱을 3분 영상으로 소개하면 돼서 사이드 프로젝트 재활용 가능",
-   "source": "씽유·공식 사이트",
-   "first_seen": "2026-11-23",
-   "new_today": false
-  },
-  {
-   "id": "wisdomhouse-fantasy-2026",
-   "title": "제5회 위즈덤하우스 어린이청소년 판타지문학상",
-   "url": "https://www.wisdomhouse.co.kr/contest/info/8",
-   "host": "위즈덤하우스",
-   "category": "글쓰기·수기",
-   "deadline": "2026-12-20",
-   "prize": "부문별 대상 2,000만원·우수 500만원, 단행본 출간",
-   "eligibility": "성인 누구나",
-   "region_limit": "없음",
-   "grade": "A",
-   "reason": "상금 크지만 미발표 장편 판타지 원고가 필요해서 부담 큼",
-   "source": "씽유",
-   "first_seen": "2026-11-23",
    "new_today": false
   },
   {
@@ -116,22 +84,6 @@
    "new_today": false
   },
   {
-   "id": "jejueo-ai-music-2026",
-   "title": "제1회 제주어 AI 음악 경진대회",
-   "url": "https://aimusicstudio.store/contest.html",
-   "host": "AI Sound Lab",
-   "category": "음악",
-   "deadline": "2026-12-20",
-   "prize": "총상금 600만원",
-   "eligibility": "제한 명시 없음(AI 보컬 곡 3~5분)",
-   "region_limit": "없음",
-   "grade": "B",
-   "reason": "AI 생성 음원 하나로 접수, 주최 정보는 적음",
-   "source": "공식 사이트",
-   "first_seen": "2026-11-26",
-   "new_today": false
-  },
-  {
    "id": "polarbear-marathon-2027",
    "title": "2027 북극곰 마라톤(서울, 1/23)",
    "url": "https://runfinder.kr/race_view.php?id=23516",
@@ -145,22 +97,6 @@
    "reason": "겨울 러닝 대회, 접수 1/17까지",
    "source": "런파인더",
    "first_seen": "2026-11-26",
-   "new_today": false
-  },
-  {
-   "id": "danjong-slogan-2027",
-   "title": "2027 제60회 단종문화제 슬로건 공모전",
-   "url": "https://www.ywcf.or.kr/notices/3542",
-   "host": "영월문화관광재단",
-   "category": "기타",
-   "deadline": "2026-12-17",
-   "prize": "총 200만원 (대상 100만원)",
-   "eligibility": "단종문화제에 관심 있는 국민 누구나",
-   "region_limit": "없음",
-   "grade": "S",
-   "reason": "10자 이내 슬로건+300자 설명이면 끝, 퇴근 후 30분짜리",
-   "source": "씽유·공식 공지",
-   "first_seen": "2026-11-30",
    "new_today": false
   },
   {
@@ -243,23 +179,7 @@
    "first_seen": "2026-12-03",
    "new_today": false,
    "recommended": true,
-   "recommend_reason": "상금 3만달러, 서버 연동 위주라 Spring 백엔드 역량 살리기 좋음"
-  },
-  {
-   "id": "aladdinx-ai-startup-2026",
-   "title": "매경 AladdinX AI 창업경진대회",
-   "url": "https://challenge.aladdinx.app/abouts",
-   "host": "매일경제 · 고투엑스(GotoX)",
-   "category": "창업·지원사업",
-   "deadline": "2026-12-20",
-   "prize": "총 1,700만원 (1위 1,000만원·2위 500만원·3위 200만원) + 앱 제작 크레딧·투자 피칭 기회",
-   "eligibility": "나이·직업·전공·개발 경험 무관 누구나, 개인 참가, 선착순 1,000명",
-   "region_limit": "없음 (온라인)",
-   "grade": "S",
-   "reason": "AI로 내 아이디어를 앱으로 만들어 출시하는 대회, 개인 참가·무료. 1차 1/4~1/17, 2차 2/1~2/14, 파이널 3/12",
-   "source": "씽유(68386)·공식 사이트",
-   "first_seen": "2026-12-03",
-   "new_today": false
+   "recommend_reason": "상금 3만달러, 서버·API 연동 위주라 Spring 백엔드 역량 살리기 좋음(마감 1/26)"
   },
   {
    "id": "dacon-human-in-the-loop-2027",
@@ -275,9 +195,7 @@
    "reason": "AI·바이브코딩으로 대회 서비스 개선 기획→UX→프로토타입까지 단계별 제출이라 1월 내내 손이 감, 최종 발표 오프라인. 접수 1/4 10:00",
    "source": "씽유(68418)·공식 페이지",
    "first_seen": "2026-12-03",
-   "new_today": false,
-   "recommended": true,
-   "recommend_reason": "누구나 가능, 우수 참가자 데이콘 채용 전형 연계"
+   "new_today": false
   },
   {
    "id": "kvic-startup-ai-video-2026",
@@ -328,22 +246,6 @@
    "new_today": false
   },
   {
-   "id": "yeosu-marine-marathon-2027",
-   "title": "2027 제21회 여수해양마라톤",
-   "url": "https://runraider.co.kr/race/408",
-   "host": "여수신문",
-   "category": "운동",
-   "deadline": "2026-12-18",
-   "prize": "참가비 풀 6만·하프 4만·10km 3만·5km 2만원",
-   "eligibility": "누구나 (종목별 선착순)",
-   "region_limit": "대회 장소 여수 진남경기장 (1/10)",
-   "grade": "B",
-   "reason": "1/10 여수 대회라 이동 부담, 선착순이라 정원 차면 조기 마감",
-   "source": "런레이더(공식 사이트 최종 확인 필요)",
-   "first_seen": "2026-12-03",
-   "new_today": false
-  },
-  {
    "id": "gifthada-slogan-2026",
    "title": "제1회 기프트하다 슬로건 공모전",
    "url": "https://thinkyou.co.kr/contest/68341/",
@@ -373,40 +275,6 @@
    "reason": "원고지 300매 장편동화라 분량 부담 크고 당선 1편뿐",
    "source": "씽유(68426)",
    "first_seen": "2026-12-03",
-   "new_today": false
-  },
-  {
-   "id": "langchain-personal-agent-2026",
-   "title": "2026 LangChain Personal Agent Hackathon",
-   "url": "https://aifactory.space/ko/competitions/9326",
-   "host": "LangChain KR · AIFactory",
-   "category": "IT·해커톤",
-   "deadline": "2026-12-21",
-   "prize": "상금·크레딧 추후 확정, 수상작 기술 세미나 발표",
-   "eligibility": "LangChain·AI 에이전트에 관심 있는 누구나(개인·팀)",
-   "region_limit": "없음",
-   "grade": "S",
-   "reason": "온라인·개인 참가 가능, 2주 남아 퇴근 후 에이전트 하나 만들 만함",
-   "source": "씽유 68464 + AIFactory 대회 페이지",
-   "first_seen": "2026-12-07",
-   "new_today": false,
-   "recommended": true,
-   "recommend_reason": "에이전트+백엔드 연동 포트폴리오로 딱, 마감 12-21이라 이번 주 승부"
-  },
-  {
-   "id": "eobooks-logo-2026",
-   "title": "㈜이오북스 로고 디자인 공모전",
-   "url": "https://thinkyou.co.kr/contest/68444/",
-   "host": "주식회사 이오북스",
-   "category": "디자인·영상",
-   "deadline": "2026-12-18",
-   "prize": "최우수 50만원 외",
-   "eligibility": "전 국민 누구나(개인 또는 3인 이하 팀)",
-   "region_limit": "없음",
-   "grade": "B",
-   "reason": "누구나 가능하지만 디자인 작업물 필요",
-   "source": "씽유 68444",
-   "first_seen": "2026-12-07",
    "new_today": false
   },
   {
@@ -567,9 +435,7 @@
    "reason": "adobaRo AIGC Studio로 혼자 만드는 AI 숏폼, 3주 넘게 남음",
    "source": "씽유 68574",
    "first_seen": "2026-12-17",
-   "new_today": true,
-   "recommended": true,
-   "recommend_reason": "AI 툴로 퇴근 후 혼자 끝낼 수 있는 숏폼, 상금 규모 괜찮음"
+   "new_today": false
   },
   {
    "id": "kriss-60s-shortform-2027",
@@ -585,7 +451,7 @@
    "reason": "마감 여유 있지만 일상 측정 영상 직접 촬영·편집 필요",
    "source": "씽유 68577",
    "first_seen": "2026-12-17",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "ai-coscientist-korea-2027",
@@ -601,7 +467,7 @@
    "reason": "연구자 중심이라 자격·과제 맞을 때만 의미 있음",
    "source": "씽유 68590 + AIFactory 9332/9333",
    "first_seen": "2026-12-17",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "eggdino-refairytale-2027",
@@ -617,7 +483,7 @@
    "reason": "3줄 스토리로 인스타 DM 접수라 가볍게 참고",
    "source": "씽유 68581",
    "first_seen": "2026-12-17",
-   "new_today": true
+   "new_today": false
   },
   {
    "id": "woholmate-shortform-2026",
@@ -633,45 +499,179 @@
    "reason": "40초 릴스, 상금 작아 참고용",
    "source": "씽유 68595",
    "first_seen": "2026-12-17",
+   "new_today": false
+  },
+  {
+   "id": "nebius-ai-builder-hackathon-2027",
+   "title": "Nebius AI Builder Hackathon",
+   "url": "https://nebiusaibuilderhackathon.devpost.com/",
+   "host": "Nebius",
+   "category": "IT·해커톤",
+   "deadline": "2027-03-11",
+   "prize": "총 $50,000 + 참가자 $75 크레딧",
+   "eligibility": "성인 누구나 (한국 포함, 개인·팀)",
+   "region_limit": "없음 (온라인, 한국 포함)",
+   "grade": "S",
+   "reason": "AI 앱·에이전트·시스템 개발 해커톤, 상금 5만달러·크레딧 제공·마감 여유 충분",
+   "source": "Devpost",
+   "first_seen": "2026-12-23",
+   "new_today": true,
+   "recommended": true,
+   "recommend_reason": "상금 5만달러+크레딧 $75, AI 에이전트·백엔드 시스템 구현이라 사이드 프로젝트·포트폴리오로 최고"
+  },
+  {
+   "id": "learn-ar-with-specs-r3-2027",
+   "title": "Learn AR with SPECS (Round 3)",
+   "url": "https://learn-specs.devpost.com/",
+   "host": "Devpost (Snap SPECS)",
+   "category": "IT·해커톤",
+   "deadline": "2027-01-25",
+   "prize": "총 $2,500",
+   "eligibility": "성인 누구나 (개인·팀)",
+   "region_limit": "없음 (온라인)",
+   "grade": "S",
+   "reason": "기기 없이 노트북+코딩 에이전트로 AR 앱 제작, 퇴근 후 혼자 도전 가능",
+   "source": "Devpost",
+   "first_seen": "2026-12-23",
+   "new_today": true,
+   "recommended": true,
+   "recommend_reason": "코딩 에이전트로 노트북에서 바로 AR 앱 제작, 퇴근 후 혼자 도전하기 좋음(마감 1/25)"
+  },
+  {
+   "id": "daesung-ai-ad-2027",
+   "title": "대성 AI영상광고 공모전",
+   "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=113011",
+   "host": "대성쎌틱에너시스 × 대성히트에너시스",
+   "category": "디자인·영상",
+   "deadline": "2027-01-17",
+   "prize": "총 2,000만원 (종합대상 1,000만원, 총 9편)",
+   "eligibility": "만 14세 이상 누구나 (개인·팀·제작사)",
+   "region_limit": "없음",
+   "grade": "S",
+   "reason": "AI 영상광고 제작, 상금 2,000만원 규모에 1월 중순 마감으로 여유",
+   "source": "위비티 113011",
+   "first_seen": "2026-12-23",
+   "new_today": true,
+   "recommended": true,
+   "recommend_reason": "상금 2,000만원(대상 1,000만원) AI 영상광고, 1/17 마감이라 퇴근 후 가볍게 노려볼 만함"
+  },
+  {
+   "id": "vivid-replay-25-ai-2027",
+   "title": "비비드(VIVID) RE:PLAY 2.5 AI 영상 창작 공모전",
+   "url": "https://thinkyou.co.kr/contest/68666/",
+   "host": "(주)아캐인, 비비드(VIVID)",
+   "category": "디자인·영상",
+   "deadline": "2027-01-11",
+   "prize": "총 800만원 (1등 250만원 외)",
+   "eligibility": "만 15세 이상 누구나 (개인·팀)",
+   "region_limit": "없음",
+   "grade": "S",
+   "reason": "드라마 한 장면 AI 리메이크 숏폼, 상금 800만원·퇴근 후 혼자 가능",
+   "source": "씽유 68666",
+   "first_seen": "2026-12-23",
    "new_today": true
   },
   {
-   "id": "yangdong-market-slogan-2026",
-   "title": "양동시장 브랜드슬로건 공모전",
-   "url": "https://thinkyou.co.kr/contest/68596/",
-   "host": "광주광역시경제진흥상생일자리재단",
+   "id": "jeju-fire-festival-idea-2027",
+   "title": "2027 제주들불축제 전국 아이디어 공모",
+   "url": "https://thinkyou.co.kr/contest/68664/",
+   "host": "제주들불축제사무국",
    "category": "지자체·기관 공모",
-   "deadline": "2026-12-21",
-   "prize": "최우수 온누리상품권 5만원 외",
-   "eligibility": "전 국민 누구나 (개별 응모)",
+   "deadline": "2026-12-28",
+   "prize": "총 200만원 (최우수 100만원 외 4명)",
+   "eligibility": "전 국민 누구나",
+   "region_limit": "없음",
+   "grade": "A",
+   "reason": "이메일로 아이디어만 제출 가능하지만 마감 5일 남음",
+   "source": "씽유 68664",
+   "first_seen": "2026-12-23",
+   "new_today": true
+  },
+  {
+   "id": "spacepeople-webtoon-naming-2027",
+   "title": "'18만원-돈의 설계자 시즌1' 웹툰 캐릭터 & 네이밍 공모전",
+   "url": "https://thinkyou.co.kr/contest/68655/",
+   "host": "(주)스페이스피플",
+   "category": "디자인·영상",
+   "deadline": "2027-02-25",
+   "prize": "총 2,000만원 (캐릭터 대상 1,000만원, 네이밍 1명 500만원)",
+   "eligibility": "제한없음",
    "region_limit": "없음",
    "grade": "B",
-   "reason": "슬로건 한 줄이라 쉽지만 상품 작고 마감 4일",
-   "source": "씽유 68596",
-   "first_seen": "2026-12-17",
+   "reason": "네이밍 부문 상금 500만원·마감 여유 크지만 1명만 수상이라 참고용",
+   "source": "씽유 68655",
+   "first_seen": "2026-12-23",
+   "new_today": true
+  },
+  {
+   "id": "yeongwol-ci-logo-2027",
+   "title": "(재)영월문화관광재단 CI 로고 디자인 공모전",
+   "url": "https://thinkyou.co.kr/contest/68665/",
+   "host": "(재)영월문화관광재단",
+   "category": "지자체·기관 공모",
+   "deadline": "2027-01-12",
+   "prize": "대상 300만원 (1명)",
+   "eligibility": "대한민국 국내 거주 누구나",
+   "region_limit": "없음",
+   "grade": "B",
+   "reason": "상금 300만원이지만 전문 CI 디자인 작업 + 1명만 시상",
+   "source": "씽유 68665",
+   "first_seen": "2026-12-23",
+   "new_today": true
+  },
+  {
+   "id": "wanggeon-curry-ai-shortform-2027",
+   "title": "왕건카레 AI 숏폼 공모전",
+   "url": "https://thinkyou.co.kr/contest/68619/",
+   "host": "왕건카레",
+   "category": "디자인·영상",
+   "deadline": "2027-01-11",
+   "prize": "총 200만원 (대상 100만원 외)",
+   "eligibility": "누구나 참여 가능",
+   "region_limit": "없음",
+   "grade": "B",
+   "reason": "AI 숏폼이지만 개인 SNS 공개 게시·조회수 집계 조건",
+   "source": "씽유 68619",
+   "first_seen": "2026-12-23",
+   "new_today": true
+  },
+  {
+   "id": "namiseom-ai-winter-shortform-2027",
+   "title": "남이섬 AI 영상 광고 숏폼 겨울 공모전",
+   "url": "https://thinkyou.co.kr/contest/68648/",
+   "host": "(주)남이섬",
+   "category": "디자인·영상",
+   "deadline": "2027-01-31",
+   "prize": "남이섬 이용권·호텔 숙박권·식음료 이용권 등",
+   "eligibility": "만 14세 이상 누구나",
+   "region_limit": "없음",
+   "grade": "B",
+   "reason": "AI 숏폼이지만 현금 상금 없이 이용권·숙박권 혜택",
+   "source": "씽유 68648",
+   "first_seen": "2026-12-23",
    "new_today": true
   }
  ],
  "top5": [
   {
-   "id": "adoba-ai-shortform-2027",
-   "why": "AI 툴로 퇴근 후 혼자 끝낼 수 있는 숏폼, 상금 규모 괜찮음"
-  },
-  {
-   "id": "langchain-personal-agent-2026",
-   "why": "에이전트+백엔드 연동 포트폴리오로 딱, 마감 12-21이라 이번 주 승부"
+   "id": "nebius-ai-builder-hackathon-2027",
+   "why": "상금 5만달러+크레딧 $75, AI 에이전트·백엔드 시스템 구현이라 사이드 프로젝트·포트폴리오로 최고"
   },
   {
    "id": "twilio-voice-ai-2027",
-   "why": "상금 3만달러, 서버 연동 위주라 Spring 백엔드 역량 살리기 좋음"
-  },
-  {
-   "id": "dacon-human-in-the-loop-2027",
-   "why": "누구나 가능, 우수 참가자 데이콘 채용 전형 연계"
+   "why": "상금 3만달러, 서버·API 연동 위주라 Spring 백엔드 역량 살리기 좋음(마감 1/26)"
   },
   {
    "id": "cloud9-jetbrains-2026",
-   "why": "JetBrains 툴 기반 온라인 해커톤, 마감 1/12로 여유"
+   "why": "JetBrains 툴 기반 온라인 해커톤, 상금 2.5만달러·마감 1/13"
+  },
+  {
+   "id": "learn-ar-with-specs-r3-2027",
+   "why": "코딩 에이전트로 노트북에서 바로 AR 앱 제작, 퇴근 후 혼자 도전하기 좋음(마감 1/25)"
+  },
+  {
+   "id": "daesung-ai-ad-2027",
+   "why": "상금 2,000만원(대상 1,000만원) AI 영상광고, 1/17 마감이라 퇴근 후 가볍게 노려볼 만함"
   }
  ]
 }
